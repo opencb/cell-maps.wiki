@@ -1,4 +1,4 @@
-[[_TOC_]]
+[TOC]
 
 Welcome to the **CellBrowser** wiki!
 
