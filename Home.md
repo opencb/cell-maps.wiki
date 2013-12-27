@@ -23,7 +23,7 @@ Most modern applications are being developed following the new _cloud_ paradigm.
 This approach has some benefits when compared to other desktop solutions like Cytoscape: users are always updated and no local installation is needed, they can save session in the cloud and open in any other computer or mobile device, users can share data and work collaboratively, is very easy to integrate CellBrowser in a web page, everything is run in a remote server o cloud so users must not worry about high CPU analysis, ...
 
 ## Tutorial
-In the Tutorial you will learn how to use CellBrowser web application. Tutorial covers main functionality such as:
+In the [Tutorial](tutorial) you will learn how to use CellBrowser web application. Tutorial covers main functionality such as:
 * creating an account
 * user interface functionality
 * importing an existing network
