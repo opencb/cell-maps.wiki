@@ -17,11 +17,24 @@ CellBrowser has been designed with these goals in mind:
 * to provide to the community with a web-based, open and embeddable solution to visualize biological networks, so researchers can focus in their analysis and methodologies
 * to license the code as GPLv2 and open the source code to the community through a Gitorius server
 
-Why CellBrowser
+## Why CellBrowser
+Most modern applications are being developed following the new _cloud_ paradigm. Typical desktop applications lack of many interesting features that new technologies can offer. CellBrowser has been developed following this new paradigm, data and analysis lies in the cloud, meanwhile client application runs in the web browser.
 
+This approach has some benefits when compared to other desktop solutions like Cytoscape: users are always updated and no local installation is needed, they can save session in the cloud and open in any other computer or mobile device, users can share data and work collaboratively, is very easy to integrate CellBrowser in a web page, everything is run in a remote server o cloud so users must not worry about high CPU analysis, ...
 
-Tutorial
+## Tutorial
+In the Tutorial you will learn how to use CellBrowser web application. Tutorial covers main functionality such as:
+* creating an account
+* user interface functionality
+* importing an existing network
+* how to build a custom network
+* importing an attribute file
+* running analysis plugins
+A worked example has been developed...
 
-
-Plugins
-
+## Plugins
+A plugin framework has been developed to be able to add new analysis to CellBrowser. A complete plugin list can be found here Plugins. Analysis are mainly developed by us, but third-party developers are invited to add more plugins. Plugins have been organized into four categories:
+* Import: these plugins will permit researchers to import a network from a local or remote file, most common formats are allowed such us SIF. Users can also import Reactome networks.
+* Network analysis: these plugins will permit researchers to analyze network characteristics as topological parameters, to calculate dijkstra algorithm and to obtain the network cellular localization of the molecules as others network analysis plugins.
+* Functional Enrichment: these plugins will be related to analyze the functions that are represented in the network using Gene Ontology as reference and other databases as human gene-disease databases.
+* Pathway-based analysis: this section will contain the plugins related to KEGG pathways information.
