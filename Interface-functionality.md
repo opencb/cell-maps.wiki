@@ -1,1 +1,1 @@
-CellBrowser comprises three parts: (1) a basic dialog Menu and (2) a Toolbar at the top of its window. Below the toolbar is (3) the Subnetwork View Pane.
+CellBrowser comprises three parts: at the top of its window, the (1) basic dialog Menu and (2) the Toolbar. Below the toolbar is (3) the NetworkViewer Pane.
