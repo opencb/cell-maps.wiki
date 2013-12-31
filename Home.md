@@ -3,7 +3,7 @@ Welcome to the **CellBrowser** wiki!
 CellBrowser is a web-based application that allows researchers to easily model, integrate, visualize and analyze **biological networks**. 
 
 ![image cell](http://bioinfo.cipf.es/networkminertutorial/lib/exe/fetch.php?media=cell.png)
-![image cell 2](https://raw.github.com/opencb/cellbrowser.wiki/images/cell.png)
+![image cell 2](https://github.com/opencb/cellbrowser.wiki/images/cell.png)
 
 
 CellBrowser implements several networks and functional analysis, more and new analysis are easily integrated through the plugin framework developed. Some of the main features implemented include: importing local or remote files (most common formats are supported), loading attributes files for nodes and edges that allow researchers to filter and select subnetworks, several layouts available through Graphviz package, an analysis plugin framework to easily extend the core functionality, an user registration to save and store sessions remotely so users can work from several computers.
