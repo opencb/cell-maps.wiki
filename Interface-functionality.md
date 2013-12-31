@@ -17,6 +17,10 @@ The File menu contains the basic functionality for file management like opening 
 ![file menu bar](http://docs.bioinfo.cipf.es/attachments/download/462)
 
 ### Attributes
+
+The Attributes menu allows the users to add and edit additional information of the network and its elements.  These attributes can be imported from an user file, an external database or can be created through 
+the edition box (more information in the [[Loading Networks and Attributes]] section). The attributes assigned to the network elements can used to custom the network visual parameters. 
+
 ![attributes menu bar](http://docs.bioinfo.cipf.es/attachments/download/465)
 
 ### Plugins
