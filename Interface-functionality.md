@@ -4,8 +4,6 @@ CellBrowser comprises three parts. From the top to the bottom:
 2. Tool bar
 3. Network Viewer
 
-![menu bar](http://docs.bioinfo.cipf.es/attachments/download/461)
-
 
 # Menu bar
 
