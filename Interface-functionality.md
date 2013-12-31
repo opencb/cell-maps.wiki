@@ -17,6 +17,8 @@ CellBrowser web comprises three components. From the top to the bottom:
 
 The menu bar has three elements, which takes the three general functions menus. 
 
+![menubar](wiki/images/menubar.png)
+
 ### File
 
 The File menu contains the basic functionality for file management like opening and saving CellBrowser **sessions** as .json files and downloading a snapshot of the current network viewer window as an **image**.
