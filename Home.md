@@ -3,8 +3,6 @@ Welcome to the **CellBrowser** wiki!
 CellBrowser is a web-based application that allows researchers to easily model, integrate, visualize and analyze **biological networks**. 
 
 ![image cell](http://bioinfo.cipf.es/networkminertutorial/lib/exe/fetch.php?media=cell.png)
-Welcome to the **CellBrowser** wiki!
-
 ![image cell 2](https://raw.github.com/opencb/cellbrowser.wiki/images/cell.png)
 
 
