@@ -12,7 +12,7 @@ The menu bar has three elements, which takes the three general functions menus.
 
 ### File
 
-The File menu contains the basic functionality for file management like opening and saving CellBrowser **sessions** as .json files and exporting an snapshot of the current network viewer window as an **image**.
+The File menu contains the basic functionality for file management like opening and saving CellBrowser **sessions** as .json files and downloading a snapshot of the current network viewer window as an **image**.
 
 ![file menu bar](http://docs.bioinfo.cipf.es/attachments/download/462)
 
