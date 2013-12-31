@@ -1,6 +1,6 @@
 When you open CellBrowser you will see the image below:
 
-![overview] (wiki/images/overview.png)
+![overview](wiki/images/overview.png)
 
 CellBrowser web comprises three components. From the top to the bottom: 
 
