@@ -1,3 +1,4 @@
+* Goals
 * [[Tutorial]]
-* b
-* d
+* 
+* 
