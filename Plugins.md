@@ -1,0 +1,1 @@
+A plugin framework has been developed to be able to add new analysis to CellBrowser. A complete plugin list can be found here Plugins. Analysis are mainly developed by us, but third-party developers are invited to add more plugins. Plugins have been organized into four categories:
