@@ -1,5 +1,4 @@
-* Why CellBrowser
 * Goals and Motivation
-* [[Tutorial]]
+* Loading Networks and Attributes
+* Visualization
 * Plugins
-* lol
