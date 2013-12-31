@@ -15,9 +15,3 @@ In the [Tutorial](wiki/tutorial) you will learn how to use CellBrowser web appli
 * running analysis plugins
 A worked example has been developed...
 
-## Plugins
-A plugin framework has been developed to be able to add new analysis to CellBrowser. A complete plugin list can be found here Plugins. Analysis are mainly developed by us, but third-party developers are invited to add more plugins. Plugins have been organized into four categories:
-* Import: these plugins will permit researchers to import a network from a local or remote file, most common formats are allowed such us SIF. Users can also import Reactome networks.
-* Network analysis: these plugins will permit researchers to analyze network characteristics as topological parameters, to calculate dijkstra algorithm and to obtain the network cellular localization of the molecules as others network analysis plugins.
-* Functional Enrichment: these plugins will be related to analyze the functions that are represented in the network using Gene Ontology as reference and other databases as human gene-disease databases.
-* Pathway-based analysis: this section will contain the plugins related to KEGG pathways information.
