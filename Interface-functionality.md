@@ -24,6 +24,8 @@ the edition box (more information in the [[Loading Networks and Attributes]] sec
 ![attributes menu bar](http://docs.bioinfo.cipf.es/attachments/download/465)
 
 ### Plugins
+The Plugins menu allows users to apply extra functionalities to CellBrowser (more information in the [[Plugins]] section).
+
 ![plugins menu bar](http://docs.bioinfo.cipf.es/attachments/download/463)
 
 
