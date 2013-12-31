@@ -10,9 +10,9 @@ CellBrowser comprises three parts. From the top to the bottom:
 # Menu bar
 
 The menu bar has three elements, which takes the three general functions menues. 
-* file
-* attributes
-* plugins
+* File
+* Attributes
+* Plugins
 
 
 
