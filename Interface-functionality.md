@@ -1,13 +1,13 @@
 CellBrowser comprises three parts. From the top to the bottom: 
 
-1. Menu bar
-2. Tool bar
-3. Network Viewer
+1. Menu bar, which has the menus for the three main CellBrowser functions.
+2. Tool bar, which includes the options for editing and configuring the network layouts and its elements.
+3. Network Viewer, that displays the network.
 
 
 # Menu bar
 
-The menu bar has three elements, which takes the three general functions menues. 
+The menu bar has three elements, which takes the three general functions menus. 
 
 ### File
 ![file menu bar](http://docs.bioinfo.cipf.es/attachments/download/462)
