@@ -16,8 +16,11 @@ The menu bar has three elements, which takes the three general functions menues.
 
 
 
-
-
 # Tool bar
 
+Toolbar includes options for editing and configuring the network and its elements, nodes and edges. The following table describes each of the toolbar buttons.
+
+
 # Network Viewer
+
+The Network Viewer Pane displays all the nodes and edges of the network. 
