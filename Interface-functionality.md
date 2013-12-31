@@ -21,7 +21,12 @@ The menu bar has three elements, which takes the three general functions menues.
 
 # Tool bar
 
-Toolbar includes options for editing and configuring the network and its elements, nodes and edges. The following table describes each of the toolbar buttons.
+Toolbar includes options for editing and configuring the network and its elements, nodes and edges. 
+
+![toolbar] (http://docs.bioinfo.cipf.es/attachments/download/466)
+
+
+The following table describes each of the toolbar buttons.
 
 
 # Network Viewer
