@@ -8,13 +8,14 @@ CellBrowser comprises three parts. From the top to the bottom:
 # Menu bar
 
 The menu bar has three elements, which takes the three general functions menues. 
-**File**
+
+### File
 ![file menu bar](http://docs.bioinfo.cipf.es/attachments/download/462)
 
-**Attributes**
+### Attributes
 ![attributes menu bar](http://docs.bioinfo.cipf.es/attachments/download/465)
 
-**Plugins**
+### Plugins
 ![plugins menu bar](http://docs.bioinfo.cipf.es/attachments/download/463)
 
 
