@@ -1,16 +1,12 @@
-When you open CellBrowser you will see the image below:
-
-
-![overview cellbrowser](../wiki/images/overview.png)
-
 CellBrowser web comprises three components. From the top to the bottom: 
 
 1. Menu bar, which has the menus for the three main CellBrowser functions.
 2. Tool bar, which includes the options for commonly used functions like editing and configuring the network layouts and its elements.
 3. Network Viewer, the visualization window that displays the network.
 
+CellBrowser looks like the image below:
 
-
+![overview cellbrowser](../wiki/images/overview.png)
 
 
 
@@ -18,7 +14,7 @@ CellBrowser web comprises three components. From the top to the bottom:
 
 The menu bar has three elements, which takes the three general functions menus. 
 
-![menubar image](wiki/images/menubar.png)
+![menubar image](../wiki/images/menubar.png)
 
 ### File
 
@@ -43,13 +39,13 @@ The Plugins menu allows users to apply extra functionalities to CellBrowser, lik
 
 Toolbar includes the commonly used functions for editing and configuring the network, nodes and edges. To see the description of each button, put the mouse pointer over and wait momentarily for a tooltip.
 
-
 ![toolbar] (http://docs.bioinfo.cipf.es/attachments/download/466)
 
 
 The following table describes each of the toolbar buttons.
-
+![toolbox image](../wiki/images/toolbox.png)
 
 # Network Viewer
 
 The Network Viewer Pane displays all the nodes and edges of the network. 
+![networkviewer](../wiki/images/networkviewer.png)
