@@ -4,7 +4,6 @@ CellBrowser web comprises three components. From the top to the bottom:
 2. Tool bar, which includes the options for commonly used functions like editing and configuring the network layouts and its elements.
 3. Network Viewer, the visualization window that displays the network.
 
-CellBrowser looks like the image below:
 
 ![overview cellbrowser](../wiki/images/overview.png)
 
