@@ -1,12 +1,12 @@
 [[Networks|##Networks]]
-* Import networks from databases
-* Import networks from your file
-* Create your own network
+* [[Import networks from databases|###Import networks from databases]]
+* [[Import networks from your file|###Import networks from your file]]
+* [[Create your own network|###Create your own network]]
 
 [[Attributes|##Attributes]]
-* Import attributes from databases
-* Import attributes from your file
-* Create your own attributes 
+* [[Import attributes from databases|###Import attributes from databases]]
+* [[Import attributes from your file|###Import attributes from your file]]
+* [[Create your own attributes|###Create your own attributes]] 
 
 
 
