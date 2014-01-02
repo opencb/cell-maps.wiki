@@ -12,7 +12,7 @@ CellBrowser looks like the image below:
 
 # Menu bar
 
-The menu bar has three elements, which takes the three general functions menus. 
+The menu bar has three elements, which takes the three general function menus. 
 
 ![menubar image](../wiki/images/menubar.png)
 
