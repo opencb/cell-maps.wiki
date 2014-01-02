@@ -14,7 +14,7 @@ Start adding nodes by activating the **add node** button.
 
 ![addnode](../wiki/images/addnode.png)
 
-Then, you can add an edge between two nodes by activating the **join nodes** button. To draw the edge, first click on the source node. Then, move the cursor to the target node and click again on. 
+Then, you can add an edge between two nodes by activating the **join nodes** button. To draw the edge, first click on the source node. Then, move the cursor to the target node (a line will follow the cursor) and click again on to create the connection. 
 
 ![joinnodes](../wiki/images/joinnodes.png)
 
