@@ -1,3 +1,11 @@
+***
+
+* [[Why CellBrowser|#Networks]]
+* [[Goals|#Goals]]
+
+***
+
+
 # Why CellBrowser
 
 Most modern applications are being developed following the new cloud paradigm. Typical desktop applications lack of many interesting features that new technologies can offer. CellBrowser has been developed following this new paradigm, data and analysis lies in the cloud, meanwhile client application runs in the web browser.
@@ -17,6 +25,5 @@ CellBrowser has been designed with these goals in mind:
 * to develop an analysis plugin framework that will allow researchers to develop and integrate new analysis
 * to provide to the community with a web-based, open and embeddable solution to visualize biological networks, so researchers can focus in their analysis and methodologies
 * to license the code as GPLv2 and open the source code to the community through a Gitorius server
-
 
 
