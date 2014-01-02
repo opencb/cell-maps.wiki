@@ -1,8 +1,8 @@
 ***
 
-* [[Menu bar|# Menu bar]]
-* [[Tool bar|# Tool bar]]
-* [[Menu bar|# Network Viewer]]
+* [Menu bar](#Menu bar)
+* [Tool bar](#Tool bar)
+* [Menu bar](#Network Viewer)
 
 ***
 
