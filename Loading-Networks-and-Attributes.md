@@ -3,7 +3,7 @@
 * Import networks from your file
 * Create your own network
 
-**Attributes**
+[[Attributes|##Attributes]]
 * Import attributes from databases
 * Import attributes from your file
 * Create your own attributes 
