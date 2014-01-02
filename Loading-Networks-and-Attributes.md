@@ -4,6 +4,9 @@
 
 ### Import networks from your file
 
+Upload your own network from a network file (sif, dot, string db, etc) by going to **Plugins > Import > File **. A box will appear.
+![importnetworkfile](../wiki/images/importnetworkfile.png)
+
 ### Create your own network
 
 At the toolbar there are the editor buttons that enables you to build and modify networks interactively by adding and removing nodes and edges onto the viewer window. 
