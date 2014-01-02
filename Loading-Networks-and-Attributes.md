@@ -17,13 +17,13 @@
 
 ### Import networks from databases
 
-Use a network from an external database by going to **Plugins** > **Import** > **DataBase**. A popup box will appear. First select the specie you are working with and, second, select the network that you want to use. Click **Enter** and the network will appear in the viewer window.
+Use a network from an external database by going to **Plugins** > **Import** > **DataBase**. A popup window will appear. First select the specie you are working with and, second, select the network that you want to use. Click **Enter** and the network will appear in the viewer window.
 
 ![importnetworkdatabase](../wiki/images/importnetworkdatabase.png)
 
 ### Import networks from your file
 
-Upload your own network from a network file (sif, dot, string db, etc) by going to **Plugins** > **Import** > **File**. A box will appear. Browse your file and select the layout you want to apply to the network. Finally, click **ok**.
+Upload your own network from a network file (sif, dot, string db, etc) by going to **Plugins** > **Import** > **File**. A window will appear. Browse your file and select the layout you want to apply to the network. Finally, click **ok**.
 
 ![importnetworkfile](../wiki/images/importnetworkfile.png)
 
@@ -57,10 +57,12 @@ Assign attributes from CellBase to the elements of the network by going to **Att
 
 ### Import attributes from your file
 
-Upload your own attributes by going to **Attributes** > **Node/Edge** > **Import**. A box will appear. Browse your file and click **ok**.
+Upload your own attributes by going to **Attributes** > **Node/Edge** > **Import**. A window will appear. Browse your file and click **ok**. Your file must be a **flat text file**, and the different attributes must be separated by a tab. A preview of your data will appear in the window like a spreadsheet.
 
 ![importnodeattributes](../wiki/images/importnodeattributes.png)
 
 ### Create your own attributes 
+
+You can create attributes directly on CellBrowser by going to **Attributes** > **Node/Edge** > **Edit**. An editor window will appear. To create an attribute, first write the name of the attribute at the **Attr. name** box, second select the attribute type and, finally assign a default value. To save the attribute click on the **create** button. If you want to remove the attribute, select the attribute name and click on the **remove** button. Also, you can modify the attributes by clicking on the box attribute and re-writing. Save the changes by clicking on the **save changes** button.
 
 ![createattributes](../wiki/images/createattributes.png)
