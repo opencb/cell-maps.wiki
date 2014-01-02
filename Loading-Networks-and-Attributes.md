@@ -17,7 +17,7 @@
 
 ### Import networks from databases
 
-Use a network from an external database by going to **Plugins** > **Import** > **DataBase**. A popup box will appear. First select the specie you are working with and, then, select the network that you want to use and click **Enter**.
+Use a network from an external database by going to **Plugins** > **Import** > **DataBase**. A popup box will appear. First select the specie you are working with and, second, select the network that you want to use. Click **Enter** and the network will appear in the viewer window.
 
 ![importnetworkdatabase](../wiki/images/importnetworkdatabase.png)
 
