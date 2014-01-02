@@ -19,7 +19,7 @@
 
 Use a network from an external database by going to **Plugins** > **Import** > **DataBase**. A popup box will appear. First select the specie you are working with and, then, select the network that you want to use and click **Enter**.
 
-
+![importnetworkdatabase](../wiki/images/importnetworkdatabase.png)
 
 ### Import networks from your file
 
