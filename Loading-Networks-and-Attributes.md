@@ -10,7 +10,16 @@ At the toolbar there are the editor buttons that enables you to build and modify
 
 ![create net](../wiki/images/create_network.png)
 
+Start adding nodes by activating the **add node** button.
 
+![addnode](../wiki/images/addnode.png)
+
+Then, you can add an edge between two nodes by activating the **join nodes** button. To draw the edge, first click on the source node. Then, move the cursor to the target node and click again on. 
+
+![joinnodes](../wiki/images/joinnodes.png)
+
+
+![delete](../wiki/images/delete.png)
 
 ## Attributes
 ### Import attributes from databases
