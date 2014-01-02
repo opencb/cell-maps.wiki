@@ -2,7 +2,7 @@
 
 * [Menu bar](#Menu bar)
 * [Tool bar](#Tool bar)
-* [Menu bar](#Network Viewer)
+* [Network Viewer](#Network Viewer)
 
 ***
 
