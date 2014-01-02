@@ -41,6 +41,9 @@ Remove nodes and edges by activating the **delete** button and clicking on the e
 
 ![delete](../wiki/images/delete.png)
 
+
+***
+
 ## Attributes
 ### Import attributes from databases
 ### Import attributes from your file
