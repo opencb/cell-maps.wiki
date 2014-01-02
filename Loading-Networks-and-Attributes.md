@@ -17,6 +17,10 @@
 
 ### Import networks from databases
 
+Use a network from an external database by going to **Plugins** > **Import** > **DataBase**. A popup box will appear. First select the specie you are working with and, then, select the network that you want to use and click **Enter**.
+
+
+
 ### Import networks from your file
 
 Upload your own network from a network file (sif, dot, string db, etc) by going to **Plugins** > **Import** > **File**. A box will appear. Browse your file and select the layout you want to apply to the network. Finally, click **ok**.
