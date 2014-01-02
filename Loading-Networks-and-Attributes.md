@@ -50,5 +50,15 @@ Remove nodes and edges by activating the **delete** button and clicking on the e
 
 ## Attributes
 ### Import attributes from databases
+
+Assign attributes from CellBase to the elements of the network by going to **Attributes** > **Node/Edge**. 
+
+
+
 ### Import attributes from your file
+
+Upload your own attributes by going to **Attributes** > **Node/Edge** > **Import**. A box will appear. Browse your file and click **ok**.
+
+![importnodeattributes](../wiki/images/importnodeattributes.png)
+
 ### Create your own attributes 
