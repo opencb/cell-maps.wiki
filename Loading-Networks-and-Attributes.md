@@ -10,7 +10,7 @@ At the toolbar there are the editor buttons that enables you to build and modify
 
 ![create net](../wiki/images/create_network.png)
 
-Start adding nodes by activating the **add node** button.
+Start adding nodes by activating the **add node** button. Once activated, click on the viewer window to add the node.
 
 ![addnode](../wiki/images/addnode.png)
 
@@ -18,7 +18,7 @@ Then, you can add an edge between two nodes by activating the **join nodes** but
 
 ![joinnodes](../wiki/images/joinnodes.png)
 
-
+Remove nodes and edges by activating the **delete** button and clicking on the element you want to remove.
 ![delete](../wiki/images/delete.png)
 
 ## Attributes
