@@ -5,7 +5,7 @@
 * [Import networks from your file](###Import networks from your file)
 * [Create your own network](###Create your own network)
 
-[Attributes](wiki/Loading Networks and Attributes##Attributes)
+[Attributes](./loading networks and attributes##attributes)
 * [Import attributes from databases](###Import attributes from databases)
 * [Import attributes from your file](###Import attributes from your file)
 * [Create your own attributes](###Create your own attributes) 
