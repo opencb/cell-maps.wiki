@@ -1,6 +1,6 @@
 ***
 
-[Networks](#Networks)
+[Networks](Page#Networks)
 * [Import networks from databases](###Import networks from databases)
 * [Import networks from your file](###Import networks from your file)
 * [Create your own network](###Create your own network)
