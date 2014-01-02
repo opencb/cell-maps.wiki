@@ -1,3 +1,12 @@
+***
+
+* [[Menu bar|#Menu bar]]
+* [[Tool bar|#Tool bar]]
+* [[Menu bar|#Menu bar]]
+
+***
+
+
 CellBrowser web comprises three components. From the top to the bottom: 
 
 1. Menu bar, which has the menus for the three main CellBrowser functions.
