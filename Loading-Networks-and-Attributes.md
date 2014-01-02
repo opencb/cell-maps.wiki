@@ -1,4 +1,4 @@
-**Networks**
+[[Networks|##Networks]]
 * Import networks from databases
 * Import networks from your file
 * Create your own network
