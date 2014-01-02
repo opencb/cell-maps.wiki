@@ -62,3 +62,5 @@ Upload your own attributes by going to **Attributes** > **Node/Edge** > **Import
 ![importnodeattributes](../wiki/images/importnodeattributes.png)
 
 ### Create your own attributes 
+
+![createattributes](../wiki/images/createattributes.png)
