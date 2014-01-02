@@ -4,7 +4,8 @@
 
 ### Import networks from your file
 
-Upload your own network from a network file (sif, dot, string db, etc) by going to **Plugins > Import > File **. A box will appear.
+Upload your own network from a network file (sif, dot, string db, etc) by going to **Plugins** > **Import** > **File **. A box will appear. Browse your file and select the layout you want to apply to the network. Finally, click **ok**.
+
 ![importnetworkfile](../wiki/images/importnetworkfile.png)
 
 ### Create your own network
