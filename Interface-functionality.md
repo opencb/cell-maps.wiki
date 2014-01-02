@@ -7,9 +7,9 @@
 ***
 
 
-CellBrowser web comprises three components. From the top to the bottom: 
+CellMaps web comprises three components. From the top to the bottom: 
 
-1. Menu bar, which has the menus for the three main CellBrowser functions.
+1. Menu bar, which has the menus for the three main CellMaps functions.
 2. Tool bar, which includes the options for commonly used functions like editing and configuring the network layouts and its elements.
 3. Network Viewer, the visualization window that displays the network.
 
@@ -26,7 +26,7 @@ The menu bar has three elements, which takes the three general function menus.
 
 ### File
 
-The File menu contains the basic functionality for file management like opening and saving CellBrowser **sessions** as .json files and downloading a snapshot of the current network viewer window as an **image**.
+The File menu contains the basic functionality for file management like opening and saving CellMaps **sessions** as .json files and downloading a snapshot of the current network viewer window as an **image**.
 
 ![file menu bar](http://docs.bioinfo.cipf.es/attachments/download/462)
 
@@ -38,7 +38,7 @@ the edition box (more information in the [[Loading Networks and Attributes]] sec
 ![attributes menu bar](http://docs.bioinfo.cipf.es/attachments/download/465)
 
 ### Plugins
-The Plugins menu allows users to apply extra functionalities to CellBrowser, like performing analysis on the network and its attributes (more information in the [[Plugins]] section).
+The Plugins menu allows users to apply extra functionalities to CellMaps, like performing analysis on the network and its attributes (more information in the [[Plugins]] section).
 
 ![plugins menu bar](http://docs.bioinfo.cipf.es/attachments/download/463)
 

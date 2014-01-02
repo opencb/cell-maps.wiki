@@ -63,6 +63,6 @@ Upload your own attributes by going to **Attributes** > **Node/Edge** > **Import
 
 ### Create your own attributes 
 
-You can create attributes directly on CellBrowser by going to **Attributes** > **Node/Edge** > **Edit**. An editor window will appear. To create an attribute, first write the name of the attribute at the **Attr. name** box, second select the attribute type and, finally assign a default value. To save the attribute click on the **create** button. If you want to remove the attribute, select the attribute name and click on the **remove** button. Also, you can modify the attributes by clicking on the box attribute and re-writing. Save the changes by clicking on the **save changes** button.
+You can create attributes directly on CellMaps by going to **Attributes** > **Node/Edge** > **Edit**. An editor window will appear. To create an attribute, first write the name of the attribute at the **Attr. name** box, second select the attribute type and, finally assign a default value. To save the attribute click on the **create** button. If you want to remove the attribute, select the attribute name and click on the **remove** button. Also, you can modify the attributes by clicking on the box attribute and re-writing. Save the changes by clicking on the **save changes** button.
 
 ![createattributes](../wiki/images/createattributes.png)

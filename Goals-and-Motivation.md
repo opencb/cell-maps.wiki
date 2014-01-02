@@ -1,20 +1,20 @@
 ***
 
-* [Why CellBrowser](##Networks)
+* [Why CellMaps](##Networks)
 * [Goals](##Goals)
 
 ***
 
 
-## Why CellBrowser
+## Why CellMaps
 
-Most modern applications are being developed following the new cloud paradigm. Typical desktop applications lack of many interesting features that new technologies can offer. CellBrowser has been developed following this new paradigm, data and analysis lies in the cloud, meanwhile client application runs in the web browser.
+Most modern applications are being developed following the new cloud paradigm. Typical desktop applications lack of many interesting features that new technologies can offer. CellMaps has been developed following this new paradigm, data and analysis lies in the cloud, meanwhile client application runs in the web browser.
 
-This approach has some benefits when compared to other desktop solutions like Cytoscape: users are always updated and no local installation is needed, they can save session in the cloud and open in any other computer or mobile device, users can share data and work collaboratively, is very easy to integrate CellBrowser in a web page, everything is run in a remote server o cloud so users must not worry about high CPU analysis, ...
+This approach has some benefits when compared to other desktop solutions like Cytoscape: users are always updated and no local installation is needed, they can save session in the cloud and open in any other computer or mobile device, users can share data and work collaboratively, is very easy to integrate CellMaps in a web page, everything is run in a remote server o cloud so users must not worry about high CPU analysis, ...
 
 
 ## Goals
-CellBrowser has been designed with these goals in mind:
+CellMaps has been designed with these goals in mind:
 
 * 100% web-based using open standards such as HTML5 and SVG. No plugins or other technologies such as Flash or Java Applets are needed
 * to provide an user account registration that allow researchers to save their networks and analysis in the cloud, therefore data and analysis are available anywhere
