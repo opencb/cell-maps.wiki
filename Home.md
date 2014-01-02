@@ -1,6 +1,6 @@
 Welcome to the **CellBrowser** wiki!
 
-CellBrowser is a web-based application that allows researchers to easily model, integrate, visualize and analyze **biological networks**. 
+CellMaps is a web-based application that allows researchers to easily model, integrate, visualize and analyze **biological networks**. 
 
 ![image cell](wiki/images/cell.png)
 
