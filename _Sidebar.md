@@ -1,3 +1,4 @@
+Contents:
 * [[Home]]
 * [[Goals and Motivation]]
 * [[Interface functionality]]
