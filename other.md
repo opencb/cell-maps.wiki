@@ -13,4 +13,5 @@ Icon | Name | Description
 ![node name](../wiki/images/nodename.png) | Node Name | Show and edit the name of the selected node
 ![edge name](../wiki/images/edgename.png) | Edge Name | Show and edit the name of the selected edge
 ![node shape](../wiki/images/nodeshape.png) | Node Shape | Change the shape of the selected node(s)
-![size](../wiki/images/size.png) | Size | Change the size of the selected node / edge
+![size](../wiki/images/size.png) | Size | Change the size of the selected node /edge
+![Stroke size](../wiki/images/linewidth.png) | Stroke size | Change the border size of the selected node/edge(s)
