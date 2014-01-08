@@ -47,7 +47,7 @@ The Plugins menu allows users to apply extra functionalities to CellMaps, like p
 
 Toolbar includes the commonly used functions for editing and configuring the network, nodes and edges. To see the description of each button, put the mouse pointer over and wait momentarily for a tooltip.
 
-![toolbar] (http://docs.bioinfo.cipf.es/attachments/download/466)
+![toolbar] (../wiki/images/toolbar.png)
 
 
 The following table describes each of the toolbar buttons.
