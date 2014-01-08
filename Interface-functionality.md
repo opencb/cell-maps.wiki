@@ -49,9 +49,6 @@ Toolbar includes the commonly used functions for editing and configuring the net
 
 ![toolbar] (http://docs.bioinfo.cipf.es/attachments/download/466)
 
-^ Symbol ^ Name ^ Description ^
-| a | b | c | 
-
 
 The following table describes each of the toolbar buttons.
 ![toolbox image](../wiki/images/toolbox.png)
