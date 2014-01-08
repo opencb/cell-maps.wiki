@@ -3,5 +3,7 @@
 Icon | Name | Description
 :-- | :--: | --:
 ![select mode](../wiki/images/selectmode.png) | Select mode  | Select any element (node /edge)
-![add](../wiki/images/add.png) | Add  | Add Nodes
-baz | baz  | baz
+![add](../wiki/images/add.png) | Add mode | Add Nodes
+![Join](../wiki/images/join.png) | Join mode | Join Nodes by an edge
+![delete](../wiki/images/delete.png) | Delete mode  | Delete the selected node / edge
+![delete](../wiki/images/delete.png) | Delete mode  | Delete the selected node / edge
