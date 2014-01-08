@@ -9,3 +9,4 @@ Icon | Name | Description
 ![Layout](../wiki/images/layout.png) | delete  | Render the whole graph using different algorithms. Default: neato
 ![select](../wiki/images/select.png) | Select | Select all nodes, all vertices or both
 ![background](../wiki/images/backgroundbar.png) | Background | Change the color of the background, select a predefined image or upload your own image
+![Zoom](../wiki/images/zoombar.png) | Zoom | Increase or decrease the network view
