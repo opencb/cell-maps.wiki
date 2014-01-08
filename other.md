@@ -8,3 +8,4 @@ Icon | Name | Description
 ![delete](../wiki/images/delete.png) | Delete mode  | Delete the selected node / edge
 ![Layout](../wiki/images/layout.png) | delete  | Render the whole graph using different algorithms. Default: neato
 ![select](../wiki/images/select.png) | Select | Select all nodes, all vertices or both
+![background](../wiki/images/backgroundbar.png) | Background | Change the color of the background, select a predefined image or upload your own image
