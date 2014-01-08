@@ -15,5 +15,7 @@ Icon | Name | Description
 ![node shape](../wiki/images/nodeshape.png) | Node Shape | Change the shape of the selected node(s)
 ![size](../wiki/images/size.png) | Size | Change the size of the selected node /edge
 ![Stroke size](../wiki/images/linewitdh.png) | Stroke size | Change the border size of the selected node/edge(s)
-![color](../wiki/images/color.png) | Color | Change the color of the selected node/edge(s)
+![color](../wiki/images/fillcolor.png) | Color | Change the color of the selected node/edge(s)
 ![Stroke color](../wiki/images/join.png) | Stroke color | Change the border color of the selected node(s)
+![Opacity](../wiki/images/opacity.png) | Opacity  | Changes the transparency of the selected node/edge(s)
+![label size](../wiki/images/labelsize.png) | Label size  | Change the font size of the node/edge(s) labels
