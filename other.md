@@ -3,5 +3,5 @@
 Icon | Name | Description
 :-- | :--: | --:
 ![selectmode](../wiki/images/toolbarsymbols/selectmode.png) | Select mode  | Select any element (node /edge)
-![image cell](wiki/images/cell.png) | Add  | Add Nodes
+![overview cellbrowser](../wiki/images/overview.png) | Add  | Add Nodes
 baz | baz  | baz
