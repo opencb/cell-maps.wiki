@@ -1,7 +1,7 @@
 ![image test](https://raw.github.com/opencb/cellbrowser/documentation/images/icons/opacity.png)
 
-dog | bird | cat
+Icon | Name | Description
 :-- | :--: | --:
-![file menu bar](http://docs.bioinfo.cipf.es/attachments/download/462) | foo  | foo
-bar | bar  | bar
+![selectmode](../wiki/images/selectmode.png) | Select mode  | Select any element (node /edge)
+![overview cellbrowser](../wiki/images/overview.png) | Add  | Add Nodes
 baz | baz  | baz
