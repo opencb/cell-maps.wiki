@@ -28,7 +28,7 @@ The menu bar has three elements, which takes the three general function menus.
 
 The File menu contains the basic functionality for file management like opening and saving CellMaps **sessions** as .json files and downloading a snapshot of the current network viewer window as an **image**.
 
-![file menu bar](http://docs.bioinfo.cipf.es/attachments/download/462)
+![file menu bar](../wiki/images/file.png)
 
 ### Attributes
 
@@ -40,7 +40,7 @@ the edition box (more information in the [[Loading Networks and Attributes]] sec
 ### Plugins
 The Plugins menu allows users to apply extra functionalities to CellMaps, like performing analysis on the network and its attributes (more information in the [[Plugins]] section).
 
-![plugins menu bar](http://docs.bioinfo.cipf.es/attachments/download/463)
+![plugins](../wiki/images/plugins.png)
 
 
 # Tool bar
