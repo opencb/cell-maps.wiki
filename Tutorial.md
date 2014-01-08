@@ -2,6 +2,6 @@
 
 dog | bird | cat
 :-- | :--: | --:
-foo | foo  | foo
+![file menu bar](http://docs.bioinfo.cipf.es/attachments/download/462) | foo  | foo
 bar | bar  | bar
 baz | baz  | baz
