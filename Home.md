@@ -1,6 +1,6 @@
 Welcome to the **CellMaps** wiki!
 
-CellMaps is a web-based application that allows researchers to easily model, integrate, visualize and analyze **biological networks**. 
+[CellMaps](http://cellmaps.babelomics.org/) is a web-based application that allows researchers to easily model, integrate, visualize and analyze **biological networks**. 
 
 ![image cell](wiki/images/cell.png)
 
