@@ -57,7 +57,7 @@ Assign attributes from CellBase to the elements of the network by going to **Imp
 
 ### Import attributes from your file
 
-Upload your own attributes by going to ** File ** > **Import** > **Attributes** > ** Nodes / Edges **. A window will appear. Browse your file and click **ok**. Your file must be a **flat text file**, and the different attributes must be separated by a tab. _Note_ that the first column must contain the name of the element that will be use to map the attributes.
+Upload your own attributes by going to ** File ** > **Import** > **Attributes** > ** Nodes / Edges **. A window will appear. Browse your file and click **ok**. Your file must be a **flat text file**, and the different attributes must be separated by a tab. Note that **the first column must contain the name** of the element that will be use to map the attributes.
 
 A preview of your data will appear in the window like a spreadsheet. Select the columns you want to import as attributes. You can change the attribute names by editing the corresponding column header. Finally, you can also allow CellMaps to create new nodes for unrecognized names. 
 
@@ -65,6 +65,11 @@ A preview of your data will appear in the window like a spreadsheet. Select the 
 
 ### Create your own attributes 
 
-You can create attributes directly on CellMaps by going to **Attributes** > **Node/Edge** > **Edit**. An editor window will appear. To create an attribute, first write the name of the attribute at the **Attr. name** box, second select the attribute type and, finally assign a default value. To save the attribute click on the **create** button. If you want to remove the attribute, select the attribute name and click on the **remove** button. Also, you can modify the attributes by clicking on the box attribute and re-writing. Save the changes by clicking on the **save changes** button.
+You can create attributes directly on CellMaps by going to **Attributes** > **Node/Edge** > **Edit**. An editor window will appear. To create an attribute, first write the name of the attribute at the **Attr. name** box, second select the attribute type and, finally assign a default value. To save the attribute click on the **create** button. If you want to remove the attribute, select the attribute name and click on the **remove** button. 
 
 ![createattributes](../wiki/images/createattributes.png)
+
+Also, you can modify the attributes by clicking on the box attribute and re-writing. Save the changes by clicking on the **save changes** button.
+
+
+
