@@ -17,13 +17,13 @@
 
 ### Import networks from databases
 
-Use a network from an external database by going to **Plugins** > **Import** > **DataBase**. A popup window will appear. First select the specie you are working with and, second, select the network that you want to use. Click **Enter** and the network will appear in the viewer window.
+Use a network from an external database by going to **Plugins** > **Import Data** > **Database**. A popup window will appear. First select the specie you are working with and, second, select the network that you want to use. Click **Enter** and the network will appear in the viewer window.
 
 ![importnetworkdatabase](../wiki/images/importnetworkdatabase.png)
 
 ### Import networks from your file
 
-Upload your own network from a network file (sif, dot, string db, etc) by going to **Plugins** > **Import** > **File**. A window will appear. Browse your file and select the layout you want to apply to the network. Finally, click **ok**.
+Upload your own network from a network file (formats: sif, dot, string db, etc) by going to **File** > **Import** > **Network**. A window will appear. Browse your file and select the layout you want to apply to the network. Finally, click **ok**.
 
 ![importnetworkfile](../wiki/images/importnetworkfile.png)
 
@@ -51,13 +51,15 @@ Remove nodes and edges by activating the **delete** button and clicking on the e
 ## Attributes
 ### Import attributes from databases
 
-Assign attributes from CellBase to the elements of the network by going to **Attributes** > **Node/Edge**. 
+Assign attributes from CellBase to the elements of the network by going to **Import Data** > **CellBase**. 
 
 
 
 ### Import attributes from your file
 
-Upload your own attributes by going to **Attributes** > **Node/Edge** > **Import**. A window will appear. Browse your file and click **ok**. Your file must be a **flat text file**, and the different attributes must be separated by a tab. A preview of your data will appear in the window like a spreadsheet.
+Upload your own attributes by going to ** File ** > **Import** > **Attributes** > ** Nodes / Edges **. A window will appear. Browse your file and click **ok**. Your file must be a **flat text file**, and the different attributes must be separated by a tab. _Note_ that the first column must contain the name of the element that will be use to map the attributes.
+
+A preview of your data will appear in the window like a spreadsheet. Select the columns you want to import as attributes. You can change the attribute names by editing the corresponding column header. Finally, you can also allow CellMaps to create new nodes for unrecognized names. 
 
 ![importnodeattributes](../wiki/images/importnodeattributes.png)
 
