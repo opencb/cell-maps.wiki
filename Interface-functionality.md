@@ -77,7 +77,7 @@ Icon | Name | Description
 
 #Visualization settings box
 
-CellMaps allows the user to configure the visual properties of the network elements (either nodes and edges) by assigning a direct parameter value (default) or creating a visual style dependent on the attributes associated to the network elements (attribute dependent). 
+CellMaps allows the user to configure the visual properties of the network elements (either nodes and edges) by assigning a direct parameter value (default) or creating a visual style dependent on the attributes associated to the network elements (attribute dependent)(more information in the [[Network and attributes visualization]] section).
 
 # Network Viewer
 
