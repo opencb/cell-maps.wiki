@@ -2,6 +2,7 @@
 
 * [Menu bar](#Menu bar)
 * [Tool bar](#Tool bar)
+* [Visualization settings box](#Visualization settings box)
 * [Network Viewer](#Network Viewer)
 
 ***
@@ -11,7 +12,8 @@ CellMaps web comprises three components. From the top to the bottom:
 
 1. Menu bar, which has the menus for the three main CellMaps functions.
 2. Tool bar, which includes the options for commonly used functions like editing and configuring the network layouts and its elements.
-3. Network Viewer, the visualization window that displays the network.
+3. Visualization settings box (on the right), which allows to configure the default network visualization and to integrate attributes information. 
+4. Network Viewer, the visualization window that displays the network.
 
 
 ![overview cellbrowser](../wiki/images/overview.png)
@@ -73,6 +75,9 @@ Icon | Name | Description
 ![Opacity](../wiki/images/opacity.png) | Opacity  | Changes the transparency of the selected node/edge(s)
 ![label size](../wiki/images/labelsize.png) | Label size  | Change the font size of the node/edge(s) labels
 
+#Visualization settings box
+
+CellMaps allows the user to configure the visual properties of the network elements (either nodes and edges) by assigning a direct parameter value (default) or creating a visual style dependent on the attributes associated to the network elements (attribute dependent). 
 
 # Network Viewer
 
