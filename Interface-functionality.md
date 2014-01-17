@@ -8,7 +8,7 @@
 ***
 
 
-CellMaps web comprises three components. From the top to the bottom: 
+CellMaps web comprises four components. From the top to the bottom: 
 
 1. Menu bar, which has the menus for the three main CellMaps functions.
 2. Tool bar, which includes the options for commonly used functions like editing and configuring the network layouts and its elements.
