@@ -1,9 +1,9 @@
 ***
 
 * [Menu bar](Interface-functionality#menu-bar)
-* [Tool bar](#Tool bar)
-* [Visualization settings box](#Visualization settings box)
-* [Network Viewer](#Network Viewer)
+* [Tool bar](Interface-functionality#Tool-bar)
+* [Visualization settings box](#Visualization-settings-box)
+* [Network viewer](#Network-viewer)
 
 ***
 
