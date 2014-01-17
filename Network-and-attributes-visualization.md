@@ -7,3 +7,7 @@ Visualization settings looks like the image below:
 1. **Network element.** Select the network element you want to configure: node or edge.
 2. **Visual Style Parameters.** Choose the default visualization settings or make it dependent on a given attribute.
 3. **Set attribute as label.**Choose the name you want to display among your attributes. 
+
+## How to
+
+![Visualization settings num](../wiki/images/visualizationsettings_use1.png)
