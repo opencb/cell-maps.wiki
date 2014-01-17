@@ -1,6 +1,6 @@
 ***
 
-* [Menu bar](https://github.com/opencb/cell-maps/wiki/Interface-functionality#menu-bar)
+* [Menu bar](Interface-functionality#menu-bar)
 * [Tool bar](#Tool bar)
 * [Visualization settings box](#Visualization settings box)
 * [Network Viewer](#Network Viewer)
