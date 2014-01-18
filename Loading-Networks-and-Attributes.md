@@ -1,6 +1,6 @@
 ***
 
-[Networks](Loading-Networks-and-Attributes##networks)
+[Networks](Loading-Networks-and-Attributes#networks)
 * [Import networks from databases](Loading-Networks-and-Attributes###import-networks-from-databases)
 * [Import networks from your file](Loading-Networks-and-Attributes###import-networks-from-your-file)
 * [Create your own network](Loading-Networks-and-Attributes###create-your-own-network)
