@@ -16,6 +16,10 @@ Visualization settings looks like the image below:
 2. **Visual Style Parameters.** Choose the default visualization parameters or make it dependent on a given attribute.
 3. **Set attribute as label.** Choose the name you want to display among your attributes. 
 
+
+
+***
+
 ## How to
 
 To configure the default visual style of your network, select the element (nodes or edges) and assign a value to the visual parameter in the second column box. 
