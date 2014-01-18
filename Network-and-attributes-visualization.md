@@ -16,5 +16,9 @@ To configure the default visual style of your network, select the element (nodes
 
 To make the visualization dependent on a given attribute, click on the third column box. A window will appear (see the image below), where you can select the attribute name to map onto your network and assign a visual parameter to each attribute value.
 
+![Visualization settings attr](../wiki/images/visualizationsettings_use2.png)
+
+In order to assign the same configuration to several attribute values, hold the CTRL key and select multiple values (see the image below). Once selected the values, go to 
+
 ![Visualization settings attr](../wiki/images/visualizationsettings_use1.png)
 
