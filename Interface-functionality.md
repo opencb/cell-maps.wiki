@@ -65,7 +65,7 @@ Icon | Name | Description
 ![select mode](../wiki/images/selectmode.png) | Select mode  | Select any element (node /edge)
 ![add](../wiki/images/add.png) | Add mode | Add Nodes
 ![Join](../wiki/images/join.png) | Join mode | Join Nodes by an edge
-![delete](../wiki/images/delete.png) | Delete mode  | Delete the selected node / edge
+![delete](../wiki/images/deletenode.png) | Delete mode  | Delete the selected node / edge
 ![Layout](../wiki/images/layout.png) | delete  | Render the whole graph using different algorithms. Default: neato
 ![select](../wiki/images/select.png) | Select | Select all nodes, all vertices or both
 ![background](../wiki/images/backgroundbar.png) | Background | Change the color of the background, select a predefined image or upload your own image
