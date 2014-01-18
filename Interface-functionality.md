@@ -19,6 +19,8 @@ CellMaps web comprises four components. From the top to the bottom:
 ![overview cellbrowser](../wiki/images/overview.png)
 
 
+***
+
 
 # Menu bar
 
@@ -44,6 +46,9 @@ the edition box (more information in the [[Loading Networks and Attributes]] sec
 The Plugins menu allows users to apply extra functionalities to CellMaps, like performing analysis on the network and its attributes (more information in the [[Plugins]] section).
 
 ![plugins](../wiki/images/plugins.png)
+
+
+***
 
 
 # Tool bar
@@ -75,11 +80,18 @@ Icon | Name | Description
 ![Opacity](../wiki/images/opacity.png) | Opacity  | Changes the transparency of the selected node/edge(s)
 ![label size](../wiki/images/labelsize.png) | Label size  | Change the font size of the node/edge(s) labels
 
+
+***
+
 #Visualization settings box
 
 CellMaps allows the user to configure the visual properties of the network elements (either nodes and edges) by assigning a direct parameter value (default) or creating a visual style dependent on the attributes associated to the network elements (attribute dependent)(more information in the [[Network and attributes visualization]] section).
 
 ![Visualization settings](../wiki/images/visualizationsettings2.png)
+
+
+***
+
 
 # Network Viewer
 
