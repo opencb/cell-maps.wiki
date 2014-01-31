@@ -65,11 +65,12 @@ A preview of your data will appear in the window like a spreadsheet. Select the 
 
 ### Create your own attributes 
 
-You can create attributes directly on CellMaps by going to **Attributes** > **Node/Edge** > **Edit**. An editor window will appear. To create an attribute, first write the name of the attribute at the **Attr. name** box, second select the attribute type and, finally assign a default value. To save the attribute click on the **create** button. If you want to remove the attribute, select the attribute name and click on the **remove** button. 
+You can create attributes directly on CellMaps by going to **Attributes** > **Edit Node/Edge**. An editor window will appear. To create an attribute, go to **add Attribute** and expand panel. First write the name of the attribute, second select the attribute type and, finally, assign a default value. To save the attribute click on the **apply** button. 
+
 
 ![createattributes](../wiki/images/createattributes.png)
 
-Also, you can modify the attributes by clicking on the box attribute and re-writing. Save the changes by clicking on the **save changes** button.
 
+If you want to modify multiple attributes, go to **edit multiple attributes** and expand the panel.  Firts, select the **attribute name** from the pull-down menu and, secondly, select the rows (nodes or edges) that you want to modify. Write the **new attribute value** in the box and click on the **apply on selected rows** button. Alternatively, you can modify directly the editable spreadsheet by double click on the spreadsheet cell and re-write the content. Changes will be automatically saved. 
 
-
+To remove an attribute, expand the **remove attribute** panel, select the attribute name and click on the **apply** button. 
