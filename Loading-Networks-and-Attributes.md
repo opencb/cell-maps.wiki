@@ -51,7 +51,7 @@ Remove nodes and edges by activating the **delete** button and clicking on the e
 ## Attributes
 ### Import attributes from databases
 
-Assign attributes from CellBase to the elements of the network by going to **Import Data** > **CellBase**. 
+Assign attributes from [CellBase](http://docs.bioinfo.cipf.es/projects/cellbase) to the elements of the network by going to **Import Data** > **CellBase**. 
 
 
 
