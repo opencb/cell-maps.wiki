@@ -57,7 +57,7 @@ Assign attributes from CellBase to the elements of the network by going to **Imp
 
 ### Import attributes from your file
 
-Upload your own attributes by going to ** File ** > **Import** > **Node / edges Attributes**. A window will appear. Browse your file and click ok. Your file must be a **flat text file**, and the different attributes must be separated by a tab. Note that **the first column must contain the name** of the element that will be use to map the attributes.
+Upload your own attributes by going to **File** > **Import** > **Node / edges attributes**. A window will appear. Browse your file and click ok. Your file must be a **flat text file**, and the different attributes must be separated by a tab. Note that **the first column must contain the name** of the element that will be use to map the attributes.
 
 A preview of your data will appear in the window like a spreadsheet. Select the columns you want to import as attributes. You can change the attribute names by editing the corresponding column header. Finally, you can also allow CellMaps to create new nodes for unrecognized names. 
 
