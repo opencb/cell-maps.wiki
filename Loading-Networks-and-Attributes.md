@@ -57,7 +57,7 @@ Assign attributes from CellBase to the elements of the network by going to **Imp
 
 ### Import attributes from your file
 
-Upload your own attributes by going to ** File ** > **Import** > **Node / edges Attributes**. A window will appear. Browse your file and click **ok**. Your file must be a **flat text file**, and the different attributes must be separated by a tab. Note that **the first column must contain the name** of the element that will be use to map the attributes.
+Upload your own attributes by going to ** File ** > **Import** > **Node / edges Attributes**. A window will appear. Browse your file and click ok. Your file must be a **flat text file**, and the different attributes must be separated by a tab. Note that **the first column must contain the name** of the element that will be use to map the attributes.
 
 A preview of your data will appear in the window like a spreadsheet. Select the columns you want to import as attributes. You can change the attribute names by editing the corresponding column header. Finally, you can also allow CellMaps to create new nodes for unrecognized names. 
 
@@ -65,12 +65,12 @@ A preview of your data will appear in the window like a spreadsheet. Select the 
 
 ### Create your own attributes 
 
-You can create attributes directly on CellMaps by going to **Attributes** > **Edit Node/Edge**. An editor window will appear. To create an attribute, go to **add Attribute** and expand the panel. First, write the name of the attribute, second select the attribute type and, finally, assign a default value. To save the attribute click on the **apply** button. 
+You can create attributes directly on CellMaps by going to **Attributes** > **Edit Node/Edge**. An editor window will appear. To create an attribute, go to **add attribute** and expand the panel. First, write the name of the attribute, second select the attribute type and, finally, assign a default value. To save the attribute click on the apply button. 
 
 
 ![createattributes](../wiki/images/createattributes.png)
 
 
-If you want to modify multiple attributes, go to **edit multiple attributes** and expand the panel.  Firts, select the **attribute name** from the pull-down menu and, secondly, select the rows (nodes or edges) that you want to modify. Write the **new attribute value** in the box and click on the **apply on selected rows** button. Alternatively, you can modify directly the editable spreadsheet by double click on the spreadsheet cell and re-write the content. Changes will be automatically saved. 
+If you want to modify multiple attributes, go to **edit multiple attributes** and expand the panel.  Firts, select the attribute name from the pull-down menu and, secondly, select the rows (nodes or edges) that you want to modify. Write the new attribute value in the box and click on the apply on selected rows button. Alternatively, you can modify directly the editable spreadsheet by double click on the spreadsheet cell and re-write the content. Changes will be automatically saved. 
 
-To remove an attribute, expand the **remove attribute** panel, select the attribute name and click on the **apply** button. 
+To remove an attribute, expand the **remove attribute** panel, select the attribute name and click on the apply button. 
