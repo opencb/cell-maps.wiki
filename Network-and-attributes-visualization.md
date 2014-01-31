@@ -1,6 +1,6 @@
 ***
-* [Visualization settings box](Network-and-attributes-visualization#visualization-settings-box)
-* [How to](Network-and-attributes-visualization#how-to)
+* [Visualization settings box](Network-and-attributes-visualization#wiki-visualization-settings-box)
+* [How to](Network-and-attributes-visualization#wiki-how-to)
 
 ***
 
