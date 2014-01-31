@@ -23,7 +23,7 @@ Use a network from an external database by going to **Plugins** > **Import Data*
 
 ### Import networks from your file
 
-Upload your own network from a network file (formats: sif, dot, string db, etc) by going to **File** > **Import** > **Network from SIF**. A window will appear. Browse your file and select the layout you want to apply to the network. Finally, click **ok**. See the following [link](http://wiki.cytoscape.org/Cytoscape_User_Manual/Network_Formats) for more information about the SIF format. 
+Upload your own network from a network file (formats: sif, dot, string db, etc) by going to **File** > **Import** > **Network from SIF**. Browse your file and select the layout you want to apply to the network. Finally, click **ok**. See the link for more information about the [SIF format](http://wiki.cytoscape.org/Cytoscape_User_Manual/Network_Formats). 
 
 ![importnetworkfile](../wiki/images/importnetworkfile.png)
 
