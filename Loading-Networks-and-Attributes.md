@@ -1,14 +1,14 @@
 ***
 
-[Networks](Loading-Networks-and-Attributes#networks)
-* [Import networks from databases](Loading-Networks-and-Attributes#import-networks-from-databases)
-* [Import networks from your file](Loading-Networks-and-Attributes#import-networks-from-your-file)
-* [Create your own network](Loading-Networks-and-Attributes#create-your-own-network)
+[Networks](Loading-Networks-and-Attributes#wiki-networks)
+* [Import networks from databases](Loading-Networks-and-Attributes#wiki-import-networks-from-databases)
+* [Import networks from your file](Loading-Networks-and-Attributes#wiki-import-networks-from-your-file)
+* [Create your own network](Loading-Networks-and-Attributes#wiki-create-your-own-network)
 
 [Attributes](Loading-Networks-and-Attributes#attributes)
-* [Import attributes from databases](Loading-Networks-and-Attributes#import-attributes-from-databases)
-* [Import attributes from your file](Loading-Networks-and-Attributes#import-attributes-from-your-file)
-* [Create your own attributes](Loading-Networks-and-Attributes#create-your-own-attributes) 
+* [Import attributes from databases](Loading-Networks-and-Attributes#wiki-import-attributes-from-databases)
+* [Import attributes from your file](Loading-Networks-and-Attributes#wiki-import-attributes-from-your-file)
+* [Create your own attributes](Loading-Networks-and-Attributes#wiki-create-your-own-attributes) 
 
 ***
 
