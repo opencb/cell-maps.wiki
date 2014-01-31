@@ -17,7 +17,7 @@
 
 ### Import networks from databases
 
-Use a network from an external database by going to **Plugins** > **Import Data** > **Database**. A popup window will appear. First select the specie you are working with and, second, select the network that you want to use. Click **Enter** and the network will appear in the viewer window.
+Use a network from an external database by going to **Plugins** > **Import Data** > **Database**. A popup window will appear. First, select the specie you are working with and, second, select the network that you want to use. Click **Enter** and the network will appear in the viewer window.
 
 ![importnetworkdatabase](../wiki/images/importnetworkdatabase.png)
 
@@ -65,7 +65,7 @@ A preview of your data will appear in the window like a spreadsheet. Select the 
 
 ### Create your own attributes 
 
-You can create attributes directly on CellMaps by going to **Attributes** > **Edit Node/Edge**. An editor window will appear. To create an attribute, go to **add Attribute** and expand panel. First write the name of the attribute, second select the attribute type and, finally, assign a default value. To save the attribute click on the **apply** button. 
+You can create attributes directly on CellMaps by going to **Attributes** > **Edit Node/Edge**. An editor window will appear. To create an attribute, go to **add Attribute** and expand the panel. First, write the name of the attribute, second select the attribute type and, finally, assign a default value. To save the attribute click on the **apply** button. 
 
 
 ![createattributes](../wiki/images/createattributes.png)
