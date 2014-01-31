@@ -62,7 +62,8 @@ The following table describes each of the toolbar buttons.
 
 Icon | Name | Description
 :--: | :--: | :--:
-![select mode](../wiki/images/selectmode.png) | Select mode  | Select any element (node /edge)
+![select mode](../wiki/images/selectmode.png) | Select nodes/edges mode  | Select any element (node /edge)
+![background mode](../wiki/images/backgroundmode.png) | Select background image  | Select and move the background images
 ![add](../wiki/images/add.png) | Add mode | Add Nodes
 ![Join](../wiki/images/join.png) | Join mode | Join Nodes by an edge
 ![delete](../wiki/images/deletenode.png) | Delete mode  | Delete the selected node / edge
