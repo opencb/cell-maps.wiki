@@ -8,12 +8,12 @@
 ***
 
 
-CellMaps web comprises four components. From the top to the bottom: 
+CellMaps web comprises four components (see image below). From the top to the bottom: 
 
-1. Menu bar, which has the menus for the three main CellMaps functions.
-2. Tool bar, which includes the options for commonly used functions like editing and configuring the network layouts and its elements.
-3. Visualization settings box (on the right), which allows to configure the default network visualization and to integrate attributes information. 
-4. Network Viewer, the visualization window that displays the network.
+a. Menu bar, which has the menus for the three main CellMaps functions.
+b. Tool bar, which includes the options for commonly used functions like editing and configuring the network layouts and its elements.
+c. Network Viewer, the visualization window that displays the network.
+d. Visualization settings box (on the right), which allows to configure the default network visualization and to integrate attributes information. 
 
 
 ![overview cellbrowser](../wiki/images/overview.png)
