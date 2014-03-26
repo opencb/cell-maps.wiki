@@ -9,4 +9,6 @@ You can find more info about this image in the publication at http://www.ncbi.nl
 
 
 ## Human Protein-protein interaction network
+The whole Human PPI network from [IntAct](http://www.ebi.ac.uk/intact/) has been loaded to CellMaps and still being very responsive and smooth
 
+![Human PPI network](images/human_ppi_network.png)
