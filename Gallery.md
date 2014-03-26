@@ -15,7 +15,7 @@ The MHC class II antigen presentation subpathway extracted using the Reactome pl
 
 
 ## Gene expression subnetwork with Gene Ontology functions
-Gene expression subnetwork differentially expressed between case control breast cancer samples. Gene Ontology terms associated to the genes has been represented as donut charts. 
+Subnetwork of differentially differentially expressed genes between case and control breast cancer samples. Gene Ontology terms associated to the genes have been represented as donut charts. 
 
 ![Gene expression subnetwork with Gene Ontology functions](images/donut_chart_example.png)
 
