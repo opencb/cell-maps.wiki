@@ -4,4 +4,5 @@ Contents:
 * [[Interface functionality]]
 * [[Loading Networks and Attributes]]
 * [[Network and attributes visualization]]
+* [[Gallery]]
 * [[Plugins]]
