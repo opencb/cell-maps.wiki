@@ -15,7 +15,12 @@ The whole Human PPI network from [IntAct](http://www.ebi.ac.uk/intact/) has been
 
 
 ## Gene expression subnetwork with Gene Ontology functions
-
 Gene expression subnetwork differentially expressed between case control breast cancer samples. Gene Ontology terms associated to the genes has been represented as donut charts. 
 
 ![Gene expression subnetwork with Gene Ontology functions](images/donut_chart_example.png)
+
+
+## Reactome pathways
+The MHC class II antigen presentation subpathway extracted using the Reactome plugin in CellMaps.
+
+![MHC class II antigen presentation pathway](images/reactome_MHC_class_II_antigen_presentation.png)
