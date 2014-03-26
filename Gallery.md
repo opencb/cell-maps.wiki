@@ -12,3 +12,10 @@ You can find more info about this image in the publication at http://www.ncbi.nl
 The whole Human PPI network from [IntAct](http://www.ebi.ac.uk/intact/) has been loaded to CellMaps and still being very responsive and smooth
 
 ![Human PPI network](images/human_ppi_network.png)
+
+
+## Gene expression subnetwork with Gene Ontology functions
+
+Gene expression subnetwork differentially expressed between case control breast cancer samples. Gene Ontology terms associated to the genes has been represented as donut charts. 
+
+![Gene expression subnetwork with Gene Ontology functions](images/donut_chart_example.png)
