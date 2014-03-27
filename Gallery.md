@@ -24,3 +24,9 @@ Subnetwork of differentially differentially expressed genes between case and con
 You can find more info about this image in the publication at http://www.ncbi.nlm.nih.gov/pubmed/23270508
 
 ![Hirschsprung's disease network](images/hirschsprung_disease_network.png)
+
+## Pie chart and donut chart visualization
+Example of pie chart nodes with donut charts.
+
+![Pie chart and donut chart visualization](images/pie_and_donut_charts.png)
+
