@@ -1,5 +1,3 @@
-# Sample visualizations
-
 Here you can find some cool visualizations and real uses of CellMaps. More screenshots are welcomed!
 
 ## Human Protein-protein interaction network
