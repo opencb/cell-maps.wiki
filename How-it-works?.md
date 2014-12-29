@@ -1,6 +1,6 @@
 ***
 
-* [Menu bar](Interface-functionality#wiki-menu-bar)
+* [Menu bar](how-it-works-?#wiki-menu-bar)
 * [Tool bar](Interface-functionality#wiki-tool-bar)
 * [Visualization settings box](Interface-functionality#wiki-visualization-settings-box)
 * [Network viewer](Interface-functionality#wiki-network-viewer)
