@@ -1,12 +1,12 @@
 ***
 * [Visualization settings box](Network-and-attributes-visualization#wiki-visualization-settings-box)
-* [How to](Network-and-attributes-visualization#wiki-how-to)
+* [How to configure the network visualization](Network-and-attributes-visualization#wiki-how-to-configure-the-network-visualization)
 
 ***
 
 ## Visualization settings box
 
-Visualization settings box allows the user to configure the visual properties of the network elements (either nodes and edges) by assigning a direct parameter value (default) or creating a visual style dependent on the attributes associated to the network elements (attribute-dependent).
+Visualization settings box allows the user to configure the visual properties of the network elements (either nodes and edges). You can either set a general configuration (default) or use the data attributes to create a visual style according them (attribute-dependent). 
 
 Visualization settings looks like the image below:
 
@@ -20,11 +20,15 @@ Visualization settings looks like the image below:
 
 ***
 
-## How to
+## How to configure the network visualization
+
+# Default
 
 To configure the default visual style of your network, select the element (nodes or edges) and assign a value to the visual parameter in the second column box. 
 
 ![Visualization settings default](../wiki/images/visualizationsettings1.png)
+
+# Attribute-dependent
 
 To make the visualization dependent on a given attribute, click on the third column box. A window will appear (see the image below), where you can select the attribute name to map onto your network and assign a visual parameter to each attribute value.
 
