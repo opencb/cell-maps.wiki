@@ -1,4 +1,4 @@
-Welcome to the **CellMaps** wiki! Here you will find all the documentation related to CellMaps.
+Welcome to the **CellMaps** wiki! Here you will find all the documentation needed to work with CellMaps.
 
 [CellMaps](http://cellmaps.babelomics.org/) is an open source HTML5 web-based application that allows researchers to easily **model, visualize, integrate data and analyse biological networks** inside a web browser. It has been designed in a modular fashion to be easily integrated into different web sites, and implemented using modern web technologies to be interactive even when large networks with thousands of nodes are loaded.
 
