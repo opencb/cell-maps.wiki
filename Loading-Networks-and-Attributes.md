@@ -102,5 +102,8 @@ If you want to modify multiple attributes, go to **edit multiple attributes** an
 
 To remove an attribute, expand the **remove attribute** panel, select the attribute name and click on the apply button. 
 
+***
+
+## Continue your analysis
 
 Once your network and attributes are loaded, you can continue your analysis by setting the visual style of you network (see [[Network and attributes visualization]]) and performing analysis onto it (see [[Analysis]]).
