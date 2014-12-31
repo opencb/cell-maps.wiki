@@ -20,10 +20,12 @@
 You can upload your own network from a xlsx, plain text .txt or a network sif file. Just go to **File** > **Import** > **Network from SIF / XLSX / TXT**. Then, browse your file and select the layout you want to apply to the network. Finally, click **ok**. See the link for more information about the [SIF format](http://wiki.cytoscape.org/Cytoscape_User_Manual/Network_Formats). 
 
 **SIF FILE**
+
 ![importnetworkfile](../wiki/images/importnetworkfile.png)
 
 **TXT FILE**
-When uploading networks from a txt file, you have to select the file from your computer and tell Cellmaps which separator are you using to separate the columns/fields. Then Cellmaps will upload and parse your file. The table below will show you a preview of your data.
+
+When uploading networks from a txt file, you have to select the file from your computer and tell Cellmaps which separator are you using to separate the columns/fields. Also, you have to indicate which column contains the node source, which one contains the edge type (if any) and the node target. Then Cellmaps will upload and parse your file. The table below will show you a preview of your data.
  
 ![importnetworkfiletxt](../wiki/images/importnetworkfiletxt.png)
 
