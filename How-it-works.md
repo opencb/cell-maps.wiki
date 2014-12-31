@@ -9,7 +9,6 @@ CellMaps web comprises four components (see image below). From the top to the bo
 
 ![overview cellbrowser](../wiki/images/overview.png)
 
-
 ***
 
 
