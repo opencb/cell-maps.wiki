@@ -33,10 +33,10 @@ the edition box (more information in the [[Loading Networks and Attributes]] sec
 ![attributes menu bar](../wiki/images/attributes.png)
 
 
-### Plugins
-The Plugins menu allows users to apply extra functionalities to CellMaps, like performing analysis on the network and its attributes (more information in the [[Plugins]] section).
+### Analysis
+The Analysis menu allows users to apply extra functionalities to CellMaps, like performing analysis on the network and its attributes (more information in the [[Plugins]] section).
 
-![plugins](../wiki/images/plugins.png)
+![plugins](../wiki/images/analysis.png)
 
 
 ***
