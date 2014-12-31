@@ -40,7 +40,7 @@ the edition box (more information in the [[Loading Networks and Attributes]] sec
 
 
 ### Analysis
-The Analysis menu allows users to apply extra functionalities to CellMaps, like performing analysis on the network and its attributes (more information in the [[Plugins]] section).
+The Analysis menu allows users to apply extra functionalities to CellMaps, like performing analysis on the network and its attributes (more information in the [[Analysis]] section).
 
 ![plugins](../wiki/images/analysis.png)
 
