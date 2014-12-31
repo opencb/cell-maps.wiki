@@ -23,6 +23,8 @@ You can upload your own network from a xlsx, plain text .txt or a network sif fi
 ![importnetworkfile](../wiki/images/importnetworkfile.png)
 
 **TXT FILE**
+When uploading networks from a txt file, you have to select the file from your computer and tell Cellmaps which separator are you using to separate the columns/fields. Then Cellmaps will upload and parse your file. The table below will show you a preview of your data.
+ 
 ![importnetworkfiletxt](../wiki/images/importnetworkfiletxt.png)
 
 ### Import networks from databases
