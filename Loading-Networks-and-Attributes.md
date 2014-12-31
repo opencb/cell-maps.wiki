@@ -37,11 +37,15 @@ When uploading networks from a txt file, you have to select the file from your c
  
 ![importnetworkfiletxt](../wiki/images/importnetworkfiletxt.png)
 
+***
+
 ### Import networks from databases
 
 Use a network from an external database by going to **Plugins** > **Import Data** > **Database**. A popup window will appear. First, select the specie you are working with and, second, select the network that you want to use. Click **Enter** and the network will appear in the viewer window.
 
 ![importnetworkdatabase](../wiki/images/importnetworkdatabase.png)
+
+***
 
 ### Create your own network
 
@@ -73,12 +77,14 @@ A preview of your data will appear in the window like a spreadsheet. Select the 
 
 ![importnodeattributes](../wiki/images/importnodeattributes.png)
 
+***
 
 ### Import attributes from databases
 
 Assign attributes from [CellBase](http://docs.bioinfo.cipf.es/projects/cellbase) to the elements of the network by going to **Import Data** > **CellBase**. 
 
 
+***
 
 ### Create your own attributes 
 
