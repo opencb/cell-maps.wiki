@@ -83,6 +83,8 @@ A preview of your data will appear in the window like a spreadsheet. Select the 
 
 Assign attributes from [CellBase](http://docs.bioinfo.cipf.es/projects/cellbase) to the elements of the network by going to **Import Data** > **CellBase**. 
 
+![importattributescellbase](../wiki/images/importattributescellbase.png)
+
 
 ***
 
