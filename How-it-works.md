@@ -65,7 +65,7 @@ Icon | Name | Description
 ![node name](../wiki/images/nodename.png) | Node Name | Show and edit the name of the selected node
 ![edge name](../wiki/images/edgename.png) | Edge Name | Show and edit the name of the selected edge
 ![node shape](../wiki/images/nodeshape.png) | Node Shape | Change the shape of the selected node(s)
-![edge shape](../wiki/images/toolbarsymbols/edgeshape.png) | Edge Shape | Change the shape of the selected edge(s)
+![edge shape](../wiki/images/edgeshape.png) | Edge Shape | Change the shape of the selected edge(s)
 ![size](../wiki/images/size.png) | Size | Change the size of the selected node /edge
 ![Stroke size](../wiki/images/linewitdh.png) | Stroke size | Change the border size of the selected node/edge(s)
 ![color](../wiki/images/fillcolor.png) | Color | Change the color of the selected node/edge(s)
