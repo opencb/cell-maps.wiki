@@ -81,7 +81,7 @@ A preview of your data will appear in the window like a spreadsheet. Select the 
 
 ### Import attributes from databases
 
-Assign attributes from [CellBase](http://docs.bioinfo.cipf.es/projects/cellbase) to the elements of the network by going to **Import Data** > **CellBase**. 
+Import attributes from a bunch of databases through [CellBase](http://docs.bioinfo.cipf.es/projects/cellbase) by going to **Attributes** > **Import Attributes from CellBase**. 
 
 ![importattributescellbase](../wiki/images/importattributescellbase.png)
 
