@@ -1,12 +1,3 @@
-***
-
-* [Menu bar](how-it-works#wiki-menu-bar)
-* [Tool bar](how-it-works#wiki-tool-bar)
-* [Visualization settings box](how-it-works#wiki-visualization-settings-box)
-* [Network viewer](how-it-works#wiki-network-viewer)
-
-***
-
 
 CellMaps web comprises four components (see image below). From the top to the bottom: 
 
