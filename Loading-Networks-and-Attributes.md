@@ -22,7 +22,7 @@ You can upload your own network from a xlsx, plain text .txt or a network sif fi
 **SIF FILE**
 
 ![importnetworkfile](../wiki/images/importnetworkfile.png)
-See the example: ![example sif](../wiki/examples/network.sif)
+See the example: [example sif](../wiki/examples/network.sif)
 
 **XLSX FILE**
 
