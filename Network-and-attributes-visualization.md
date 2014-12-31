@@ -12,10 +12,7 @@ Visualization settings looks like the image below, and contains two boxes, one f
 
 ![Visualization settings num](../wiki/images/visualizationsettings2.png)
 
-
-1. **Visual Style Parameters.** Choose the default visualization parameters or make it dependent on a given attribute.
-3. **Set attribute as label.** Choose the name you want to display among your attributes. 
-
+On each box, you have the visualisation parameters available for each element. You can configure the visual style by selecting a default value for each parameter (default) or make the visual style dependent on the attribute data. See the sections below for more information about each option.
 
 ![Visualization settings info](../wiki/images/visualizationsettings_info.png)
 
