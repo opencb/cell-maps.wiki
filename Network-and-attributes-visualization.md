@@ -12,7 +12,7 @@ Visualization settings looks like the image below, and contains two boxes, one f
 
 ![Visualization settings num](../wiki/images/visualizationsettings2.png)
 
-On each box, you have the visualisation parameters available for each element. You can configure the visual style by selecting a default value for each parameter (default) or make the visual style dependent on the attribute data (attribute-dependent). See the sections below for more information about each option.
+In each box, you have the visualisation parameters available for each element. You can configure the visual style by selecting a default value for each parameter (default) or make the visual style dependent on the attribute data (attribute-dependent). See the sections below for more information about each option.
 
 ![Visualization settings info](../wiki/images/visualizationsettings_info.png)
 
