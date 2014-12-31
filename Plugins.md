@@ -4,3 +4,6 @@ A plugin framework has been developed to be able to add new **analysis** to Cell
    * **Communities detection analysis**
    * **Topological study**
 * **Functional Analysis**: these plugins allow you to analyze the functions that are represented in the network using Gene Ontology as reference and other databases as human gene-disease databases.
+   * **Network enrichment analysis**
+   * **Network set enrichment analysis**
+   * **GO enrichment analysis**
