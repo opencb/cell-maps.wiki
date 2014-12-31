@@ -32,7 +32,7 @@ The menu bar has three elements, which takes the three general function menus.
 
 The File menu contains the basic functionality for file management like opening and saving CellMaps **sessions** as .json files and downloading a snapshot of the current network viewer window as an **image**.
 
-![file menu bar](../wiki/images/file.png =250x)
+![file menu bar](../wiki/images/file.png=250x)
 
 ### Attributes
 
