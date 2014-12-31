@@ -29,7 +29,7 @@ To configure the default visual style of your network, select the element (nodes
 
 ### Attribute-dependent
 
-To make the visualization dependent on a given attribute, click on the third column box (see in the image the tool button). A window will appear (see the image below), where you can select the attribute name to map onto your network and assign a visual parameter to each attribute value.
+To make the visualization dependent on a given attribute, click on the third column box (see in the image the tool button). A window will appear (see the image below), where you can select the attribute name. You have to tell Cellmaps the attribute type (categorical or continuous) and indicate whether is a string or a list of elements. Finally, you can assign a visual parameter to each attribute value or even use the attribute value directly (see the example below).
 
 ![Visualization settings attr](../wiki/images/visualizationsettings_use2.png)
 
