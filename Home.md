@@ -9,7 +9,7 @@ CellMaps implements several networks and functional analysis, but also more and 
 
 CellMaps is implemented using HTML5 and SVG open standards, thus it **runs in modern web browsers** without any other plugin or technology such as Flash or Java Applets. Therefore, **no installation or updates is needed**, all computation is executed in our servers and biological data is taken from CellBase web services, so users can build up their networks from Reactome or IntAct data, or visualize rich widgets containing many relevant information about genes or proteins such as miRNA, TFBS or mutations. This architecture makes CellMaps easily embeddable in any web application such as RENATO.
 
-Along this wiki you will find the following sections:
+Along this wiki you will find the following sections describing all CellMaps functionalities:
 * [[Home]]
 * [[Goals and Motivation]]
 * [[How it works]] Describes the main web elements and what you can do with each one.
