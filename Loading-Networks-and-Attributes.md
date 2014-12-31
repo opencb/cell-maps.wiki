@@ -29,6 +29,7 @@ See the example: [example sif](../wiki/examples/network.sif)
 You can upload networks directly from a xlsx file. You have to select the file from your computer and tell Cellmaps in which sheet is your network. Also, you have to indicate which column contains the node source, which one contains the edge type (if any) and the node target. Then Cellmaps will upload and parse your file. The table below will show you a preview of your data.
 
 ![importnetworkfilexlsx](../wiki/images/importnetworkfilexlsx.png)
+See the example: [example xlsx](../wiki/examples/network.xlsx)
 
 
 **TXT FILE**
@@ -36,6 +37,7 @@ You can upload networks directly from a xlsx file. You have to select the file f
 When uploading networks from a txt file, you have to select the file from your computer and tell Cellmaps which separator are you using to separate the columns/fields. Also, you have to indicate which column contains the node source, which one contains the edge type (if any) and the node target. Then Cellmaps will upload and parse your file. The table below will show you a preview of your data.
  
 ![importnetworkfiletxt](../wiki/images/importnetworkfiletxt.png)
+See the example: [example txt](../wiki/examples/network.txt)
 
 ***
 
