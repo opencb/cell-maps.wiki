@@ -67,7 +67,7 @@ Icon | Name | Description
 ![node shape](../wiki/images/nodeshape.png) | Node Shape | Change the shape of the selected node(s)
 ![edge shape](../wiki/images/edgeshape.png) | Edge Shape | Change the shape of the selected edge(s)
 ![size](../wiki/images/size.png) | Node fill color & size | Change the color and size of the selected node(s)
-![Stroke size](../wiki/images/linewitdh.png) | Node stroke color & size | Change the border color and size of the selected node(s)
+![Stroke size](../wiki/images/strokecolor.png) | Node stroke color & size | Change the border color and size of the selected node(s)
 ![Edge size](../wiki/images/linewitdh.png) | Edge fill color & size | Change the color and size of the selected edge(s)
 ![color](../wiki/images/fillcolor.png) | Color | Change the color of the selected node/edge(s)
 ![Stroke color](../wiki/images/join.png) | Stroke color | Change the border color of the selected node(s)
