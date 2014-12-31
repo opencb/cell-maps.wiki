@@ -8,12 +8,12 @@
 
 Visualization settings box allows the user to configure the visual properties of the network elements (either nodes and edges). You can either set a general configuration (default) or use the data attributes to create a visual style according them (attribute-dependent). 
 
-Visualization settings looks like the image below:
+Visualization settings looks like the image below, and contains two boxes, one for nodes and the other for edges:
 
 ![Visualization settings num](../wiki/images/visualizationsettings.png)
 
-1. **Network element.** Select the network element you want to configure: node or edge.
-2. **Visual Style Parameters.** Choose the default visualization parameters or make it dependent on a given attribute.
+
+1. **Visual Style Parameters.** Choose the default visualization parameters or make it dependent on a given attribute.
 3. **Set attribute as label.** Choose the name you want to display among your attributes. 
 
 
