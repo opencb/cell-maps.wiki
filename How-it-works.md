@@ -25,6 +25,12 @@ The File menu contains the basic functionality for file management like opening 
 
 ![file menu bar](../wiki/images/file.png)
 
+### Network
+
+The Network menu allows you to import networks from external databases such as REACTOME, KEGG and IntAct as well as the functionalities to select network elements or change the network layout. 
+
+![file menu bar](../wiki/images/network.png)
+
 ### Attributes
 
 The Attributes menu allows the users to add and edit additional information of the network and its elements.  These attributes can be imported from an user file, an external database or can be created through 
