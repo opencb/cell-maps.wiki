@@ -13,7 +13,7 @@ Along this wiki you will find the following sections describing all CellMaps fun
 * [[Home]]
 * [[Goals and Motivation]]
 * [[How it works]] Describes the main web elements and what you can do with each one.
-* [[Loading Networks and Attributes]] Tutorial about how to load or create networks and attributes
+* [[Loading Networks and Attributes]] Tutorial about how to load or create networks and attributes with examples.
 * [[Network and attributes visualization]] Describes how to configure the visual style of the network and use the network attributes.
 * [[Analysis]] List and description of available analysis
 * [[Gallery]]
