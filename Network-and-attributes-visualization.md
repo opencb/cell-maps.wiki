@@ -10,12 +10,14 @@ Visualization settings box allows the user to configure the visual properties of
 
 Visualization settings looks like the image below, and contains two boxes, one for nodes and the other for edges:
 
-![Visualization settings num](../wiki/images/visualizationsettings.png)
+![Visualization settings num](../wiki/images/visualizationsettings2.png)
 
 
 1. **Visual Style Parameters.** Choose the default visualization parameters or make it dependent on a given attribute.
 3. **Set attribute as label.** Choose the name you want to display among your attributes. 
 
+
+![Visualization settings info](../wiki/images/visualizationsettings_info.png)
 
 
 ***
