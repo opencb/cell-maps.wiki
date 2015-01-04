@@ -96,3 +96,10 @@ CellMaps allows the user to configure the visual properties of the network eleme
 The Network Viewer Pane displays all the nodes and edges of the network and it is used to arrange and navigate around the elements of the network. The bottom right rectangle indicates the section of the network  displayed in the network viewer window.
 
 ![networkviewer](../wiki/images/networkviewer.png)
+
+***
+
+For a detailed tutorial of CellMaps functionalities, see the following sections:
+* [[Loading Networks and Attributes]] Tutorial about how to load or create networks and attributes with examples.
+* [[Network and attributes visualization]] Describes how to configure the visual style of the network and use the network attributes.
+* [[Analysis]] List and description of available analysis
