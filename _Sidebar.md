@@ -1,7 +1,7 @@
 **General**
 * [[Home]]
 * [[Goals and Motivation]]
-* [[How it works]]
+* [[User Manual]]
 * [[Analysis]]
 * [[Releases and Downloads]]
 * [[Who is using CellMaps]]
