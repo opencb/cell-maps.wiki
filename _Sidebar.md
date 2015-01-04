@@ -1,8 +1,20 @@
-**Contents**:
+**General**
 * [[Home]]
 * [[Goals and Motivation]]
 * [[How it works]]
+* [[Analysis]]
+* [[Releases and Downloads]]
+* [[Who is using CellMaps]]
+* [[Gallery]]
+
+**Tutorials**
 * [[Loading Networks and Attributes]]
 * [[Network and attributes visualization]]
-* [[Analysis]]
-* [[Gallery]]
+* [[How to embed CellMaps]]
+* [[Worked examples]]
+
+**General**
+* [[Contributing]]
+* [[Issue Tracking]]
+* [[License]]
+* [[People]]
