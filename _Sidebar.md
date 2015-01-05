@@ -10,11 +10,15 @@
 **Tutorials**
 * [[Loading Networks and Attributes]]
 * [[Network and attributes visualization]]
+
+<!--
 * [[How to embed CellMaps]]
 * [[Worked examples]]
+
 
 **General**
 * [[Contributing]]
 * [[Issue Tracking]]
 * [[License]]
 * [[People]]
+-->
