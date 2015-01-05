@@ -8,6 +8,7 @@
 * [[Gallery]]
 
 **Tutorials**
+* [[User Manual]]
 * [[Loading Networks and Attributes]]
 * [[Network and attributes visualization]]
 
