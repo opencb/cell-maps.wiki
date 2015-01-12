@@ -11,7 +11,6 @@
 * [[User Manual]]
 * [[Loading Networks and Attributes]]
 * [[Network and attributes visualization]]
-* [[Worked examples]]
 
 <!--
 * [[How to embed CellMaps]]
