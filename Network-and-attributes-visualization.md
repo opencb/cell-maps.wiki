@@ -6,6 +6,7 @@ There are **two ways of configuring network visualization** . One is by means of
 * [Configure selected network with the toolbar](Network-and-attributes-visualization#wiki-configure-selected-network with-the-toolbar)
 ***
 
+---
 
 ## Configure general network visualization: Visualization settings box
 
