@@ -7,7 +7,6 @@ There are **two ways** of configuring network visualization:
 
 ***
 
----
 
 ##Visualization settings box
 
