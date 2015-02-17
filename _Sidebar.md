@@ -6,7 +6,7 @@
 * [[Gallery]]
 
 **Tutorials**
-* [[User manual]]
+* [[User Interface| User manual]]
 * [[Loading Networks and Attributes]]
 * [[Network and attributes visualization]]
 * [[Analysis]]
