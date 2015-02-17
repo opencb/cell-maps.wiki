@@ -20,7 +20,7 @@ In each box, you have the visualisation parameters available for each element. Y
 ![Visualization settings info](../wiki/images/visualizationsettings_info.png)
 
 
-### Configure default
+### Default
 
 To configure the default visual style of your network, select the element (nodes or edges) and assign a value to the visual parameter in the second column box. 
 
