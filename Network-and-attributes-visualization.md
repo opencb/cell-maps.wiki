@@ -1,12 +1,14 @@
 ***
-* [Visualization settings box](Network-and-attributes-visualization#wiki-visualization-settings-box)
-* [How to configure the network visualization](Network-and-attributes-visualization#wiki-how-to-configure-the-network-visualization)
 
+There are **two ways of configuring network visualization** . One is by means of the Visualization settings box and the second by using thee toolbar. Visualization settings box allows the user to configure the visual properties of the network elements (either nodes and edges). You can either set a general configuration (default) or use the data attributes to create a visual style according them (attribute-dependent). 
+
+* [Configure general network visualization: Visualization settings box](Network-and-attributes-visualization#wiki-configure-general-network-visualization:-visualization-settings-box)
+* [Configure selected network with the toolbar](Network-and-attributes-visualization#wiki-configure-selected-network with-the-toolbar)
 ***
 
-## Visualization settings box
 
-Visualization settings box allows the user to configure the visual properties of the network elements (either nodes and edges). You can either set a general configuration (default) or use the data attributes to create a visual style according them (attribute-dependent). 
+## Configure general network visualization: Visualization settings box
+
 
 Visualization settings looks like the image below, and contains two boxes, one for nodes and the other for edges:
 
@@ -17,11 +19,7 @@ In each box, you have the visualisation parameters available for each element. Y
 ![Visualization settings info](../wiki/images/visualizationsettings_info.png)
 
 
-***
-
-## How to configure the network visualization
-
-### Default
+### Configure default
 
 To configure the default visual style of your network, select the element (nodes or edges) and assign a value to the visual parameter in the second column box. 
 
