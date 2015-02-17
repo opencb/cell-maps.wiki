@@ -34,3 +34,8 @@ To make the visualization dependent on a given attribute, click on the third col
 <!--In order to assign the same configuration to several attribute values, you do not need to do it one by one. You can select multiple attribute values on the form by holding the CTRL key down and selecting multiple values rows in the spreadsheet (see the image below). Once selected the rows, go to the top right box and choose the visual parameter. The visual parameter that you choose will automatically appear as the visual parameter of the selected attribute values.-->
 
 ![Visualization settings attr](../wiki/images/visualizationsettings_use1.png)
+
+
+---
+
+## Configure selected network with the toolbar
