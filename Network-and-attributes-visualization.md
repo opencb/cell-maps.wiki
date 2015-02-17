@@ -9,7 +9,7 @@ There are **two ways** of configuring network visualization:
 
 ---
 
-## Configure general network visualization: Visualization settings box
+##Visualization settings box
 
 
 Visualization settings looks like the image below, and contains two boxes, one for nodes and the other for edges:
