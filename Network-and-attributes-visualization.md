@@ -74,12 +74,11 @@ Toolbar is located at the top side of CellMaps (green region in the image).
 
 ![overview cellbrowser](../wiki/images/overview.png)
 
-Toolbar includes the commonly used functions for editing and configuring the network, nodes and edges. To see the description of each button, put the mouse pointer over and wait momentarily for a tooltip.
+Toolbar includes the commonly used functions for editing and configuring the network (first row), nodes and edges (second row). **NOTE** that with the toolbar, actions are only applied to the selected nodes or edges. If you want to assign a default configuration to the whole elements, use the [Visualization settings box](Network-and-attributes-visualization#wiki-visualization-settings-box).
 
 ![toolbar] (../wiki/images/toolbar.png)
 
-
-The following table describes each of the toolbar buttons.
+To see the description of each button, put the mouse pointer over and wait momentarily for a tooltip. The following table describes each of the toolbar buttons.
 
 Icon | Name | Description
 :--: | :--: | :--:
@@ -102,4 +101,3 @@ Icon | Name | Description
 ![Opacity](../wiki/images/opacity.png) | Opacity  | Changes the transparency of the selected node/edge(s)
 ![label size](../wiki/images/labelsize.png) | Label size  | Change the font size of the node/edge(s) labels
 ![search](../wiki/images/search.png) | Search | Search nodes or edges according an attribute (ex. node name)
-
