@@ -23,7 +23,7 @@ It looks like the image below, and contains two boxes, one for nodes and the oth
 
 ![Visualization settings num](../wiki/images/visualizationsettings2.png)
 
-In each box, you have the visualisation parameters available for each element. You can configure the visual style by selecting a default value for each parameter (default) or make the visual style dependent on the attribute data (attribute-dependent). See the sections below for more information about each option.
+In each box, you have the visualisation parameters available for nodes and edges. You can configure the visual style by selecting a default value for each parameter (default) or make the visual style dependent on the attribute data (attribute-dependent). See the sections below for more information about each option.
 
 ![Visualization settings info](../wiki/images/visualizationsettings_info.png)
 
@@ -31,13 +31,24 @@ In each box, you have the visualisation parameters available for each element. Y
 
 ### Default
 
-To configure the default visual style of your network, select the element (nodes or edges) and assign a value to the visual parameter in the second column box. 
+To configure the default visual style of your network, assign a value to the visual parameter in the second column box. This will be applied globally on your network and will be considered your default configuration. For example, in the image below, we are changing the default node color as blue.
 
 ![Visualization settings default](../wiki/images/visualizationsettings1.png)
 
+
 ### Attribute-dependent
 
-To make the visualization dependent on a given attribute, click on the third column box (see in the image the tool button). A window will appear (see the image below), where you can select the attribute name. You have to tell Cellmaps the attribute type (categorical or continuous) and indicate whether is a string or a list of elements. Finally, you can assign a visual parameter (render value) to each attribute value or even use the attribute value directly (see the example below).
+CellMaps also offers you the possibility of making the visualization dependent on other data, that is, by means of integrating external data onto your network. The external data that you can associate to either nodes or edges are called **attributes**. 
+
+To make the visualization dependent on a given attribute, click on the third column box (see in the image the tool button). A window will appear (see the image below). Here you have to select the attribute you want to map and tell CellMaps a little bit of info about the type of data and how you want to use it. It is very easy, just follow these **steps**:
+1. Select the attribute name. 
+2. To tell Cellmaps the attribute type (categorical or continuous)
+3. Indicate how the data should be parsed (as string or a list of elements). 
+4. Assign a visual parameter (also called render value). This can be done in several ways:
+   *   Assing one per one: In the 'Assign render values to attributes' table, for each parameter value choose a render value by clicing on the render value box.
+   *   Direct mapping, used the attribute value as render value directly by clicking on the 'Apply attribute value directly' button.
+   *   Continuous mapping (that is continuous numeric attributes), you can generate a gradient of render values that will be proportional to your continuous attribute values. Be sure to select continuous in the 'data type' field. Then introduce the range of attribute values to consider and assign a render value to each point in the range. You can add as many intermediate points as you need. The generated gradient  will be previsualized in the 'Gradient' box. Once the gradient is set, click 'apply mapping'
+
 
 ![Visualization settings attr](../wiki/images/visualizationsettings_use2.png)
 
