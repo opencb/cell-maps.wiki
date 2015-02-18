@@ -50,15 +50,15 @@ To make the visualization dependent on a given attribute, click on the third col
 ![Visualization settings default](../wiki/images/visualizationsettings_attr_steps.png)
 
 There are **three ways to assign a visual parameter** to each attribute value (step **4**):
-   *   Assign one per one: In the 'Assign render values to attributes' table, for each parameter value choose a render value by clicking on the render value box.
+   *   **Assign one per one**, in the 'Assign render values to attributes' table, for each parameter value choose a render value by clicking on the render value box.
 
 ![Visualization settings attr oneXone](../wiki/images/visualizationsettings_attr_oneXone.png)
 
-   *   Direct mapping, used the attribute value as render value directly by clicking on the 'Apply attribute value directly' button. Note that, for this case, the attribute value should match a render value (if color, then colors in html format; if size, then a integer; etc).
+   *   **Direct mapping**, used the attribute value as render value directly by clicking on the 'Apply attribute value directly' button. Note that, for this case, the attribute value should match a render value (if color, then colors in html format; if size, then a integer; etc).
 
 ![Visualization settings attr direct](../wiki/images/visualizationsettings_attr_direct.png)
 
-   *   Continuous mapping (that is continuous numeric attributes), you can generate a gradient of render values that will be proportional to your continuous attribute values. Be sure to select continuous in the 'data type' field. Then introduce the range of attribute values to consider and assign a render value to each point in the range. You can add as many intermediate points as you need. A preview of the generated gradient will be displayed in the 'Gradient' box. Once the gradient is set, click 'apply mapping'
+   *   **Continuous mapping** (that is continuous numeric attributes), you can generate a gradient of render values that will be proportional to your continuous attribute values. Be sure to select continuous in the 'data type' field. Then introduce the range of attribute values to consider and assign a render value to each point in the range. You can add as many intermediate points as you need. A preview of the generated gradient will be displayed in the 'Gradient' box. Once the gradient is set, click 'apply mapping'
 
 ![Visualization settings attr cont](../wiki/images/visualizationsettings_attr_cont.png)
 
@@ -78,8 +78,8 @@ Toolbar includes the commonly used functions for editing and configuring the net
 
 ![toolbar sections] (../wiki/images/toolbar_edition_sections.png)
 
-   *  In the **network row**, you have all the actions available for the network display such as layouts, rotate, selection, change background color or use an image from file, etc. 
-   *  In the **node/edge row** you have the actions available for editing the selected nodes or edges. Use the 'node/edge' button to switch between both elements. **NOTE** that with the toolbar, actions are only applied to the selected nodes or edges. If you want to assign a default configuration to the whole elements, use the [Visualization settings box](Network-and-attributes-visualization#wiki-visualization-settings-box). 
+   *  In the first row (**network toolbar**), you have all the actions available for the network display such as layouts, rotate, selection, change background color or use an image from file, etc. 
+   *  In the second row (**node/edge toolbar**) you have the actions available for editing the selected nodes or edges. Use the 'node/edge' button to switch between both elements. **NOTE** that with the toolbar, actions are only applied to the selected nodes or edges. If you want to assign a default configuration to the whole elements, use the [Visualization settings box](Network-and-attributes-visualization#wiki-visualization-settings-box). 
 
 To see the description of each button, put the mouse pointer over and wait momentarily for a tooltip. The following table describes each of the toolbar buttons.
 
