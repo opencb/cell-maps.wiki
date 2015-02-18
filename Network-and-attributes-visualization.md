@@ -19,7 +19,7 @@ If you can not see it, go to Attributes in the menu bar and clic on 'Node/Edge v
 
 ![Display visualization settings](../wiki/images/show_visualizationsettings_box.png) 
 
-It looks like the image below, and contains two boxes, one for nodes and the other for edges:
+Visualization settings box looks like the image below, and contains two boxes, one for nodes and the other for edges:
 
 ![Visualization settings num](../wiki/images/visualizationsettings2.png)
 
