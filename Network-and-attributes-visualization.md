@@ -50,7 +50,7 @@ To make the visualization dependent on a given attribute, click on the third col
 ![Visualization settings default](../wiki/images/visualizationsettings_attr_steps.png)
 
 There are **three ways to assign a visual parameter** to each attribute value (step **4**):
-   *   Assing one per one: In the 'Assign render values to attributes' table, for each parameter value choose a render value by clicing on the render value box.
+   *   Assign one per one: In the 'Assign render values to attributes' table, for each parameter value choose a render value by clicking on the render value box.
 
 ![Visualization settings attr oneXone](../wiki/images/visualizationsettings_attr_oneXone.png)
 
@@ -58,7 +58,7 @@ There are **three ways to assign a visual parameter** to each attribute value (s
 
 ![Visualization settings attr direct](../wiki/images/visualizationsettings_attr_direct.png)
 
-   *   Continuous mapping (that is continuous numeric attributes), you can generate a gradient of render values that will be proportional to your continuous attribute values. Be sure to select continuous in the 'data type' field. Then introduce the range of attribute values to consider and assign a render value to each point in the range. You can add as many intermediate points as you need. The generated gradient  will be previsualized in the 'Gradient' box. Once the gradient is set, click 'apply mapping'
+   *   Continuous mapping (that is continuous numeric attributes), you can generate a gradient of render values that will be proportional to your continuous attribute values. Be sure to select continuous in the 'data type' field. Then introduce the range of attribute values to consider and assign a render value to each point in the range. You can add as many intermediate points as you need. A preview of the generated gradient will be displayed in the 'Gradient' box. Once the gradient is set, click 'apply mapping'
 
 
 ![Visualization settings attr](../wiki/images/visualizationsettings_use2.png)
