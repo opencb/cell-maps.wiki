@@ -74,7 +74,7 @@ Toolbar is located at the top side of CellMaps (green region in the image).
 
 ![overview cellbrowser](../wiki/images/overview.png)
 
-Toolbar includes the commonly used functions for editing and configuring the network (first row), nodes and edges (second row). In the first row, **NOTE** that with the toolbar, actions are only applied to the selected nodes or edges. If you want to assign a default configuration to the whole elements, use the [Visualization settings box](Network-and-attributes-visualization#wiki-visualization-settings-box).
+Toolbar includes the commonly used functions for editing and configuring the network (first row), nodes and edges (second row). In the **first row**, you have all the actions available for the network display such as layouts, rotate, selection, change background color or use an image from file, etc. In the second row you have the actions available for editing the selected nodes or edges. Use the 'node/edge' button to switch between both elements. **NOTE** that with the toolbar, actions are only applied to the selected nodes or edges. If you want to assign a default configuration to the whole elements, use the [Visualization settings box](Network-and-attributes-visualization#wiki-visualization-settings-box). 
 
 ![toolbar sections] (../wiki/images/toolbar_edition_sections.png)
 
