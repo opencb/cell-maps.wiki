@@ -85,7 +85,6 @@ Icon | Name | Description
 ![nodes/edge mode](../wiki/images/selectmode.png) | Nodes/edges mode  | Select any element (node /edge)
 ![network mode](../wiki/images/selectmode.png) | Network mode  | Allows to move the whole network along the canvas
 ![background mode](../wiki/images/backgroundmode.png) | Background image mode  | Select and move the background images
-:--: | :--: | :--:
 ![add](../wiki/images/add.png) | Add mode | Add Nodes
 ![Join](../wiki/images/join.png) | Join mode | Join Nodes by an edge
 ![delete](../wiki/images/deletenode.png) | Delete mode  | Delete the selected node / edge
@@ -93,7 +92,6 @@ Icon | Name | Description
 ![select](../wiki/images/select.png) | Select | Select all nodes, all vertices or both
 ![background](../wiki/images/backgroundbar.png) | Background | Change the color of the background, select a predefined image or upload your own image
 ![Zoom](../wiki/images/zoombar.png) | Zoom | Increase or decrease the network view
----
 ![node name](../wiki/images/nodename.png) | Node Name | Show and edit the name of the selected node
 ![edge name](../wiki/images/edgename.png) | Edge Name | Show and edit the name of the selected edge
 ![node shape](../wiki/images/nodeshape.png) | Node Shape | Change the shape of the selected node(s)
