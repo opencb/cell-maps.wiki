@@ -49,7 +49,7 @@ To make the visualization dependent on a given attribute, click on the third col
 
 ![Visualization settings default](../wiki/images/visualizationsettings_attr_steps.png)
 
-There are three ways to assign a visual parameter to each attribute value (step 4):
+There are **three ways to assign a visual parameter** to each attribute value (step **4**):
    *   Assing one per one: In the 'Assign render values to attributes' table, for each parameter value choose a render value by clicing on the render value box.
 
 ![Visualization settings attr oneXone](../wiki/images/visualizationsettings_attr_oneXone.png)
