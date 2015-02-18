@@ -13,19 +13,20 @@ There are **two ways** of configuring network visualization:
 
 Visualization settings box is located at the right side of CellMaps. 
 
-[[overview cellbrowser]]
-
-It looks like the image below, and contains two boxes, one for nodes and the other for edges:
-
-![Visualization settings num](../wiki/images/visualizationsettings2.png)
+![overview cellbrowser](../wiki/images/overview.png)
 
 If you can not see it, the go to Attributes in the menu bar and clic on 'Node/Edge visualization settings':
 
 ![Display visualization settings](../wiki/images/show_visualizationsettings_box.png) 
 
+It looks like the image below, and contains two boxes, one for nodes and the other for edges:
+
+![Visualization settings num](../wiki/images/visualizationsettings2.png)
+
 In each box, you have the visualisation parameters available for each element. You can configure the visual style by selecting a default value for each parameter (default) or make the visual style dependent on the attribute data (attribute-dependent). See the sections below for more information about each option.
 
 ![Visualization settings info](../wiki/images/visualizationsettings_info.png)
+
 
 
 ### Default
