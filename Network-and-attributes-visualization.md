@@ -60,6 +60,8 @@ There are **three ways to assign a visual parameter** to each attribute value (s
 
    *   Continuous mapping (that is continuous numeric attributes), you can generate a gradient of render values that will be proportional to your continuous attribute values. Be sure to select continuous in the 'data type' field. Then introduce the range of attribute values to consider and assign a render value to each point in the range. You can add as many intermediate points as you need. A preview of the generated gradient will be displayed in the 'Gradient' box. Once the gradient is set, click 'apply mapping'
 
+![Visualization settings attr cont](../wiki/images/visualizationsettings_attr_cont.png)
+
 
 ![Visualization settings attr](../wiki/images/visualizationsettings_use2.png)
 
