@@ -8,7 +8,7 @@
 **Tutorials**
 * [[User Interface| User Interface]]
 * [[Loading Networks and Attributes]]
-* [[Network and attributes visualization]]
+* [[Visualization | Network and attributes visualization]]
 * [[Analysis]]
 
 <!--
