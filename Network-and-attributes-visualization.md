@@ -11,7 +11,11 @@ There are **two ways** of configuring network visualization:
 ##Visualization settings box
 
 
-Visualization settings box is located at the right side of CellMaps. It looks like the image below, and contains two boxes, one for nodes and the other for edges:
+Visualization settings box is located at the right side of CellMaps. 
+
+[overview cellbrowser]
+
+It looks like the image below, and contains two boxes, one for nodes and the other for edges:
 
 ![Visualization settings num](../wiki/images/visualizationsettings2.png)
 
