@@ -73,3 +73,33 @@ There are **three ways to assign a visual parameter** to each attribute value (s
 Toolbar is located at the top side of CellMaps (green region in the image). 
 
 ![overview cellbrowser](../wiki/images/overview.png)
+
+Toolbar includes the commonly used functions for editing and configuring the network, nodes and edges. To see the description of each button, put the mouse pointer over and wait momentarily for a tooltip.
+
+![toolbar] (../wiki/images/toolbar.png)
+
+
+The following table describes each of the toolbar buttons.
+
+Icon | Name | Description
+:--: | :--: | :--:
+![select mode](../wiki/images/selectmode.png) | Select nodes/edges mode  | Select any element (node /edge)
+![background mode](../wiki/images/backgroundmode.png) | Select background image  | Select and move the background images
+![add](../wiki/images/add.png) | Add mode | Add Nodes
+![Join](../wiki/images/join.png) | Join mode | Join Nodes by an edge
+![delete](../wiki/images/deletenode.png) | Delete mode  | Delete the selected node / edge
+![Layout](../wiki/images/layout.png) | Layout  | Render the whole graph using different algorithms. Default: force directed
+![select](../wiki/images/select.png) | Select | Select all nodes, all vertices or both
+![background](../wiki/images/backgroundbar.png) | Background | Change the color of the background, select a predefined image or upload your own image
+![Zoom](../wiki/images/zoombar.png) | Zoom | Increase or decrease the network view
+![node name](../wiki/images/nodename.png) | Node Name | Show and edit the name of the selected node
+![edge name](../wiki/images/edgename.png) | Edge Name | Show and edit the name of the selected edge
+![node shape](../wiki/images/nodeshape.png) | Node Shape | Change the shape of the selected node(s)
+![edge shape](../wiki/images/edgeshape.png) | Edge Shape | Change the shape of the selected edge(s)
+![size](../wiki/images/size.png) | Node fill color & size | Change the color and size of the selected node(s)
+![Stroke size](../wiki/images/strokecolor.png) | Node stroke color & size | Change the border color and size of the selected node(s)
+![Edge size](../wiki/images/linewitdh.png) | Edge fill color & size | Change the color and size of the selected edge(s)
+![Opacity](../wiki/images/opacity.png) | Opacity  | Changes the transparency of the selected node/edge(s)
+![label size](../wiki/images/labelsize.png) | Label size  | Change the font size of the node/edge(s) labels
+![search](../wiki/images/search.png) | Search | Search nodes or edges according an attribute (ex. node name)
+
