@@ -104,4 +104,8 @@ Icon | Name | Description
 ![Opacity](../wiki/images/opacity.png) | Opacity  | Changes the transparency of the selected node/edge(s)
 ![label size](../wiki/images/labelsize.png) | Label size  | Change the font size of the node/edge(s) labels
 ![search](../wiki/images/search.png) | Search | Search nodes or edges according an attribute (ex. node name)
----
+
+
+For example, imagine you want to color a subset on nodes, then select them an just go to the 'color' button and choose one among the grid.
+
+![Toolbar use](../wiki/images/toolbaruse.png)
