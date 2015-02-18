@@ -22,18 +22,18 @@ You can upload your own network from a xlsx, plain text .txt or a network sif fi
 **SIF FILE**
 
 If your network is already in sif format, use this option. See the link for more information about the [SIF format](http://wiki.cytoscape.org/Cytoscape_User_Manual/Network_Formats).  
-1. Browse your file. A preview of your data will be displayed in the table.
-2. Click **ok**,
+  1. Browse your file. A preview of your data will be displayed in the table.
+  2. Click **ok**,
 
 ![importnetworkfile](../wiki/images/importnetworkfile.png)
 See the example file: [example sif](../wiki/examples/network.sif). This example can be found as the first example in the example section at the menu bar.
 
 **XLSX FILE**
 Also, you can upload networks directly from a xlsx file:  
-1. Select the file from your computer 
-2. Indicate in which sheet is your network. 
-3. Indicate which column contains the node source, which one contains the edge type (if any) and the node target. Once you have told CellMaps all these instructions, a preview of your data will be displayed in the table.
-4. Click ok.
+  1. Select the file from your computer 
+  2. Indicate in which sheet is your network. 
+  3. Indicate which column contains the node source, which one contains the edge type (if any) and the node target. Once you have told CellMaps all these instructions, a preview of your data will be displayed in the table.
+  4. Click ok.
 
 ![importnetworkfilexlsx](../wiki/images/importnetworkfilexlsx.png)
 See the example file: [example xlsx](../wiki/examples/network.xlsx). This example can be found as the first example in the example section at the menu bar.
@@ -42,10 +42,10 @@ See the example file: [example xlsx](../wiki/examples/network.xlsx). This exampl
 **TXT FILE**
 
 Finally, you can upload networks directly from a txt file:  
-1. Select the file from your computer 
-2. Indicate which separator are you using to separate the columns/fields. 
-3. Indicate which column contains the node source, which one contains the edge type (if any) and the node target. Once you have told CellMaps all these instructions, a preview of your data will be displayed in the table.
-4. Click ok.
+  1. Select the file from your computer 
+  2. Indicate which separator are you using to separate the columns/fields. 
+  3. Indicate which column contains the node source, which one contains the edge type (if any) and the node target. Once you have told CellMaps all these instructions, a preview of your data will be displayed in the table.
+  4. Click ok.
  
 ![importnetworkfiletxt](../wiki/images/importnetworkfiletxt.png)
 See the example file: [example txt](../wiki/examples/network.txt) This example can be found as the first example in the example section at the menu bar.
