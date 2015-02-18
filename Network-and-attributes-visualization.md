@@ -15,7 +15,7 @@ Visualization settings box is located at the right side of CellMaps.
 
 ![overview cellbrowser](../wiki/images/overview.png)
 
-If you can not see it, the go to Attributes in the menu bar and clic on 'Node/Edge visualization settings':
+If you can not see it, go to Attributes in the menu bar and clic on 'Node/Edge visualization settings':
 
 ![Display visualization settings](../wiki/images/show_visualizationsettings_box.png) 
 
