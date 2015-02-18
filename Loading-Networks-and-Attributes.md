@@ -19,7 +19,7 @@
 
 You can upload your own network from a xlsx, plain text .txt or a network sif file. Just go to **File** > **Import** > **Network from SIF / XLSX / TXT**. Then, browse your file and select the layout you want to apply to the network. Finally, click **ok**.
 
-**SIF FILE**
+####SIF FILE
 
 If your network is already in sif format, use this option. See the link for more information about the [SIF format](http://wiki.cytoscape.org/Cytoscape_User_Manual/Network_Formats).  
   1. Browse your file. A preview of your data will be displayed in the table.
@@ -28,7 +28,8 @@ If your network is already in sif format, use this option. See the link for more
 ![importnetworkfile](../wiki/images/importnetworkfile.png)
 >See the example file: [example sif](../wiki/examples/network.sif). This example can be found as the first example in the example section at the menu bar.
 
-**XLSX FILE**
+####XLSX FILE
+
 Also, you can upload networks directly from a xlsx file:  
   1. Select the file from your computer.
   2. Indicate in which sheet is your network. 
@@ -36,10 +37,10 @@ Also, you can upload networks directly from a xlsx file:
   4. Click ok.
 
 ![importnetworkfilexlsx](../wiki/images/importnetworkfilexlsx.png)
-See the example file: [example xlsx](../wiki/examples/network.xlsx). This example can be found as the first example in the example section at the menu bar.
+>See the example file: [example xlsx](../wiki/examples/network.xlsx). This example can be found as the first example in the example section at the menu bar.
 
 
-**TXT FILE**
+####TXT FILE
 
 Finally, you can upload networks directly from a txt file:  
   1. Select the file from your computer.
@@ -48,7 +49,7 @@ Finally, you can upload networks directly from a txt file:
   4. Click ok.
  
 ![importnetworkfiletxt](../wiki/images/importnetworkfiletxt.png)
-See the example file: [example txt](../wiki/examples/network.txt) This example can be found as the first example in the example section at the menu bar.
+>See the example file: [example txt](../wiki/examples/network.txt) This example can be found as the first example in the example section at the menu bar.
 
 ***
 
