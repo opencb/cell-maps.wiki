@@ -11,7 +11,7 @@ There are **two ways** of configuring network visualization:
 ##Visualization settings box
 
 
-Visualization settings box is located at the right side of CellMaps. 
+Visualization settings box is located at the right side of CellMaps (red region in the image). 
 
 ![overview cellbrowser](../wiki/images/overview.png)
 
@@ -49,3 +49,7 @@ To make the visualization dependent on a given attribute, click on the third col
 ---
 
 ##Toolbar
+
+Toolbar is located at the top side of CellMaps (blue region in the image). 
+
+![overview cellbrowser](../wiki/images/overview.png)
