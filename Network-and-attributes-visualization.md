@@ -83,7 +83,7 @@ To see the description of each button, put the mouse pointer over and wait momen
 Icon | Name | Description
 :--: | :--: | :--:
 ![nodes/edge mode](../wiki/images/selectmode.png) | Nodes/edges mode  | Select any element (node /edge)
-![network mode](../wiki/images/networkmode.png) | Network mode  | Allows to move the whole network along the canvas
+![network mode](../wiki/images/toolbarsymbols/networkmode.png) | Network mode  | Allows to move the whole network along the canvas
 ![background mode](../wiki/images/backgroundmode.png) | Background image mode  | Select and move the background images
 ![add](../wiki/images/add.png) | Add mode | Add Nodes
 ![Join](../wiki/images/join.png) | Join mode | Join Nodes by an edge
