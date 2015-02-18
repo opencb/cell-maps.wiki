@@ -17,7 +17,7 @@
 
 ### Import networks from your file
 
-You can upload your own network from a xlsx, plain text .txt or a network sif file. Just go to **File** > **Import** > **Network from SIF / XLSX / TXT**. Then, browse your file and select the layout you want to apply to the network. Finally, click ok.
+You can upload your own network from a xlsx, plain text .txt or a network sif file. Just go to **File** > **Import** > **Network from SIF / XLSX / TXT**. It is very easy, just browse your file and click ok.
 
 ####SIF FILE
 
