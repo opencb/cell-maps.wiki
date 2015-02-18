@@ -93,7 +93,7 @@ Icon | Name | Description
 ![select](../wiki/images/select.png) | Select | Select all nodes, all vertices or both
 ![background](../wiki/images/backgroundbar.png) | Background | Change the color of the background, select a predefined image or upload your own image
 ![Zoom](../wiki/images/zoombar.png) | Zoom | Increase or decrease the network view
-:--: | :--: | :--:
+---
 ![node name](../wiki/images/nodename.png) | Node Name | Show and edit the name of the selected node
 ![edge name](../wiki/images/edgename.png) | Edge Name | Show and edit the name of the selected edge
 ![node shape](../wiki/images/nodeshape.png) | Node Shape | Change the shape of the selected node(s)
@@ -104,4 +104,4 @@ Icon | Name | Description
 ![Opacity](../wiki/images/opacity.png) | Opacity  | Changes the transparency of the selected node/edge(s)
 ![label size](../wiki/images/labelsize.png) | Label size  | Change the font size of the node/edge(s) labels
 ![search](../wiki/images/search.png) | Search | Search nodes or edges according an attribute (ex. node name)
-:--: | :--: | :--:
+---
