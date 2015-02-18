@@ -74,7 +74,7 @@ Toolbar is located at the top side of CellMaps (green region in the image).
 
 ![overview cellbrowser](../wiki/images/overview.png)
 
-Toolbar includes the commonly used functions for editing and configuring the network (first row), nodes and edges (second row). In the **first row**, you have all the actions available for the network display such as layouts, rotate, selection, change background color or use an image from file, etc. In the second row you have the actions available for editing the selected nodes or edges. Use the 'node/edge' button to switch between both elements. **NOTE** that with the toolbar, actions are only applied to the selected nodes or edges. If you want to assign a default configuration to the whole elements, use the [Visualization settings box](Network-and-attributes-visualization#wiki-visualization-settings-box). 
+Toolbar includes the commonly used functions for editing and configuring the network (first row), nodes and edges (second row). In the **first row**, you have all the actions available for the network display such as layouts, rotate, selection, change background color or use an image from file, etc. In the **second row** you have the actions available for editing the selected nodes or edges. Use the 'node/edge' button to switch between both elements. **NOTE** that with the toolbar, actions are only applied to the selected nodes or edges. If you want to assign a default configuration to the whole elements, use the [Visualization settings box](Network-and-attributes-visualization#wiki-visualization-settings-box). 
 
 ![toolbar sections] (../wiki/images/toolbar_edition_sections.png)
 
@@ -83,7 +83,7 @@ To see the description of each button, put the mouse pointer over and wait momen
 Icon | Name | Description
 :--: | :--: | :--:
 ![nodes/edge mode](../wiki/images/selectmode.png) | Nodes/edges mode  | Select any element (node /edge)
-![network mode](../wiki/images/selectmode.png) | Network mode  | Allows to move the whole network along the canvas
+![network mode](../wiki/images/networkmode.png) | Network mode  | Allows to move the whole network along the canvas
 ![background mode](../wiki/images/backgroundmode.png) | Background image mode  | Select and move the background images
 ![add](../wiki/images/add.png) | Add mode | Add Nodes
 ![Join](../wiki/images/join.png) | Join mode | Join Nodes by an edge
