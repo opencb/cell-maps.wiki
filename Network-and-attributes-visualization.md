@@ -16,8 +16,8 @@ Visualization settings box is located at the right side of CellMaps. It looks li
 ![Visualization settings num](../wiki/images/visualizationsettings2.png)
 
 If you can not see it, the go to Attributes in the menu bar and clic on 'Node/Edge visualization settings':
-![Display visualization settings](../wiki/images/show_visualizationsettings_box.png) 
 
+![Display visualization settings](../wiki/images/show_visualizationsettings_box.png) 
 
 In each box, you have the visualisation parameters available for each element. You can configure the visual style by selecting a default value for each parameter (default) or make the visual style dependent on the attribute data (attribute-dependent). See the sections below for more information about each option.
 
