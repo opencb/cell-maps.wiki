@@ -54,7 +54,7 @@ There are three ways to assign a visual parameter to each attribute value (step 
 
 ![Visualization settings attr oneXone](../wiki/images/visualizationsettings_attr_oneXone.png)
 
-   *   Direct mapping, used the attribute value as render value directly by clicking on the 'Apply attribute value directly' button.
+   *   Direct mapping, used the attribute value as render value directly by clicking on the 'Apply attribute value directly' button. Note that, for this case, the attribute value should match a render value (if color, then colors in html format; if size, then a integer; etc).
 
 ![Visualization settings attr direct](../wiki/images/visualizationsettings_attr_direct.png)
 
