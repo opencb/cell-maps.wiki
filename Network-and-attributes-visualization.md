@@ -50,6 +50,6 @@ To make the visualization dependent on a given attribute, click on the third col
 
 ##Toolbar
 
-Toolbar is located at the top side of CellMaps (blue region in the image). 
+Toolbar is located at the top side of CellMaps (green region in the image). 
 
 ![overview cellbrowser](../wiki/images/overview.png)
