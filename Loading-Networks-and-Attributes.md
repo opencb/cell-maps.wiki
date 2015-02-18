@@ -26,7 +26,7 @@ If your network is already in sif format, use this option. See the link for more
   2. Click ok.
 
 ![importnetworkfile](../wiki/images/importnetworkfile.png)
-See the example file: [example sif](../wiki/examples/network.sif). This example can be found as the first example in the example section at the menu bar.
+>See the example file: [example sif](../wiki/examples/network.sif). This example can be found as the first example in the example section at the menu bar.
 
 **XLSX FILE**
 Also, you can upload networks directly from a xlsx file:  
