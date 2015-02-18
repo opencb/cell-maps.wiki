@@ -46,7 +46,15 @@ See the example file: [example txt](../wiki/examples/network.txt) This example c
 
 ### Import networks from databases
 
-Use a network from an external database by going to **Plugins** > **Import Data** > **Database**. A popup window will appear. First, select the specie you are working with and, second, select the network that you want to use. Click **Enter** and the network will appear in the viewer window.
+Use a network from an external database by going to **Plugins** > **Import Data** > **Database**. A popup window will appear. 
+1. Select the specie you are working with.
+2. Introduce the genes for which you want to get the interactions. Here you can either:
+   *  Use all nodes from the network you are working with
+   *  Use only the selected nodes from the network you are working with
+   *  Introduce a list of gene/proteins directly in the text box.
+   *  Upload a list of gene/proteins from file.
+
+3. Click **Enter** and the network will appear in the viewer window.
 
 ![importnetworkdatabase](../wiki/images/importnetworkdatabase.png)
 
