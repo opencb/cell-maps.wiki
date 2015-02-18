@@ -43,8 +43,8 @@ CellMaps also offers you the possibility of making the visualization dependent o
 To make the visualization dependent on a given attribute, click on the third column box (see in the image the tool button). A window will appear (see the image below). Here you have to select the attribute you want to map and tell CellMaps a little bit of info about the type of data and how you want to use it. It is very easy, just follow these **steps**:
 
 1. Select the attribute name. 
-2. To tell Cellmaps the attribute type (categorical or continuous)
-3. Indicate how the data should be parsed (as string or a list of elements). 
+2. Indicate the attribute type (categorical or continuous)
+3. Indicate how the data should be parsed (as string or a list of elements). If your data is a list of elements, each element should be separated by comma ','.
 4. Assign a visual parameter (also called render value). This can be done in several ways:
    *   Assing one per one: In the 'Assign render values to attributes' table, for each parameter value choose a render value by clicing on the render value box.
    *   Direct mapping, used the attribute value as render value directly by clicking on the 'Apply attribute value directly' button.
