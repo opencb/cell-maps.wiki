@@ -57,7 +57,7 @@ Toolbar includes the commonly used functions for editing and configuring the net
 The following table describes each of the toolbar buttons.
 
 Icon | Name | Description
-:--: | :--: | :--:
+:----: | :--: | :--:
 ![select mode](../wiki/images/selectmode.png) | Select nodes/edges mode  | Select any element (node /edge)
 ![network mode](../wiki/images/networkmode.png) | Network mode  | Allows to move the whole network along the canvas
 ![background mode](../wiki/images/backgroundmode.png) | Select background image  | Select and move the background images
