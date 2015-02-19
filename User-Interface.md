@@ -58,14 +58,14 @@ The following table describes each of the toolbar buttons.
 
 Icon | Name | Description
 :----: | :--: | :--:
-![select mode](../wiki/images/selectmode.png) | Select nodes/edges mode  | Select any element (node /edge)
-![network mode](../wiki/images/networkmode.png) | Network mode  | Allows to move the whole network along the canvas
-![background mode](../wiki/images/backgroundmode.png) | Select background image  | Select and move the background images
-![add](../wiki/images/add.png) | Add mode | Add Nodes
-![Join](../wiki/images/join.png) | Join mode | Join Nodes by an edge
-![delete](../wiki/images/deletenode.png) | Delete mode  | Delete the selected node / edge
+![select mode](../wiki/images/selectmode.png) | Nodes/edges mode  | Select nodes and edges
+![network mode](../wiki/images/networkmode.png) | Network mode  | Move the whole network along the canvas
+![background mode](../wiki/images/backgroundmode.png) | Background mode  | Select and move the background images
+![add](../wiki/images/add.png) | Add mode | Add nodes
+![Join](../wiki/images/join.png) | Join mode | Join nodes by an edge
+![delete](../wiki/images/deletenode.png) | Delete mode  | Delete the selected node / edges
 ![Layout](../wiki/images/layout.png) | Layout  | Render the whole graph using different algorithms. Default: force directed
-![select](../wiki/images/select.png) | Select | Select all nodes, all vertices or both
+![select](../wiki/images/select.png) | Select | Select nodes, vertices or both
 ![background](../wiki/images/backgroundbar.png) | Background | Change the color of the background, select a predefined image or upload your own image
 ![Zoom](../wiki/images/zoombar.png) | Zoom | Increase or decrease the network view
 ![node name](../wiki/images/nodename.png) | Node Name | Show and edit the name of the selected node
