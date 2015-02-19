@@ -85,14 +85,7 @@ To see the description of each button, put the mouse pointer over and wait momen
 
 Icon | Name | Description
 :--: | :--: | :--:
-![nodes/edge mode](../wiki/images/selectmode.png) | Nodes/edges mode  | Select any element (node /edge)
-![network mode](../wiki/images/toolbarsymbols/networkmode.png) | Network mode  | Allows to move the whole network along the canvas
-![background mode](../wiki/images/backgroundmode.png) | Background image mode  | Select and move the background images
-![add](../wiki/images/add.png) | Add mode | Add Nodes
-![Join](../wiki/images/join.png) | Join mode | Join Nodes by an edge
-![delete](../wiki/images/deletenode.png) | Delete mode  | Delete the selected node / edge
 ![Layout](../wiki/images/layout.png) | Layout  | Render the whole graph using different algorithms. Default: force directed
-![select](../wiki/images/select.png) | Select | Select all nodes, all vertices or both
 ![background](../wiki/images/backgroundbar.png) | Background | Change the color of the background, select a predefined image or upload your own image
 ![Zoom](../wiki/images/zoombar.png) | Zoom | Increase or decrease the network view
 ![node name](../wiki/images/nodename.png) | Node Name | Show and edit the name of the selected node
@@ -104,8 +97,7 @@ Icon | Name | Description
 ![Edge size](../wiki/images/linewitdh.png) | Edge fill color & size | Change the color and size of the selected edge(s)
 ![Opacity](../wiki/images/opacity.png) | Opacity  | Changes the transparency of the selected node/edge(s)
 ![label size](../wiki/images/labelsize.png) | Label size  | Change the font size of the node/edge(s) labels
-![search](../wiki/images/search.png) | Search | Search nodes or edges according an attribute (ex. node name)
-
+![search](../wiki/images/search.png) | Search | Search nodes or edges according the node id or an attribute (ex. node name). Also you can choose the color used to highlight your search (orange by default)
 
 For example, imagine you want to color a subset on nodes, select them and then ...
 
