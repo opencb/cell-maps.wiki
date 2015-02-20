@@ -9,6 +9,7 @@
 * [[User Interface| User Interface]]
 * [[Loading Networks and Attributes]]
 * [[Visualization | Network and attributes visualization]]
+* [[Advanced Visualization]]
 * [[Analysis]]
 
 <!--
