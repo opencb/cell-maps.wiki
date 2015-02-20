@@ -15,9 +15,10 @@ There are cases when the information you want to integrate onto your network nod
 ***
 ##Adding attribute data
 
-#### When display nodes as pie charts?
-
-You can display nodes as pie charts as long as the proper node attribute exist. 
 
 ***
 ##Creating pie and donut charts
+
+###### When display nodes as pie charts?
+
+You can display nodes as pie charts as long as the proper node attribute exist. 
