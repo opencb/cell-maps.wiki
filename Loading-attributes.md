@@ -1,13 +1,13 @@
 ***
 
-* [Overview: attributes and types](Loading-Networks-and-Attributes#wiki-Overview-attributes-and-types)
-* [Import attributes from your file](Loading-Networks-and-Attributes#wiki-import-attributes-from-your-file)
-* [Import attributes from databases](Loading-Networks-and-Attributes#wiki-import-attributes-from-databases)
-* [Create your own attributes](Loading-Networks-and-Attributes#wiki-create-your-own-attributes) 
+* [Attributes and types](Loading-Attributes#wiki-Attributes-and-types)
+* [Import attributes from your file](Loading-Attributes#wiki-import-attributes-from-your-file)
+* [Import attributes from databases](Loading-Attributes#wiki-import-attributes-from-databases)
+* [Create your own attributes](Loading-Attributes#wiki-create-your-own-attributes) 
 
 ***
 
-## Overview attributes and types
+## Attributes and types
 
 ###### What are the attributes?
 
