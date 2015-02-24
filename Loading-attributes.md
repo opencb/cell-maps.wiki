@@ -7,9 +7,19 @@
 
 ***
 
-### Overview attributes and types
+## Overview attributes and types
 
-### Import attributes from your file
+###### What are the attributes?
+
+Attributes are information relative to the elements of the network: nodes and edges. For example, if your nodes represents the proteins in a cell, then an **attribute** can be the "cellular location". Each node (protein) would have a different **attribute value** (nucleus, cytoplasm, membrane, etc) for the attribute "cellular location".
+
+###### Attribute types: simple or lists?
+
+When there is only one attribute value per node, then the attribute is simple (or a **string**). But there are cases when the information you want to integrate onto your network elements is not simple but complex. For example, imagine you want to represent the location of a protein. A protein can move among the different cellular organelles and be preset in several places. For example, the *Nuclear RNA export factor 1* protein, involved in the nuclear export of mRNA from the nucleus to the cytoplasm, will be present at both places. In these cases, the attribute is not a simple element but a **list** of elements.
+
+***
+
+## Import attributes from your file
 
 Upload your own attributes by going to **File** > **Import** > **Node / edges attributes**. A window will appear. Browse your file and click OK. Your file must be a **flat text file**, and the different attributes must be separated by a tab. Note that **the first column must contain the name** of the element that will be use to map the attributes.
 
@@ -19,7 +29,7 @@ A preview of your data will appear in the window like a spreadsheet. Select the 
 
 ***
 
-### Import attributes from databases
+## Import attributes from databases
 
 Import attributes from a bunch of databases through [CellBase](http://docs.bioinfo.cipf.es/projects/cellbase) by going to **Attributes** > **Import Attributes from CellBase**. 
 
@@ -28,7 +38,7 @@ Import attributes from a bunch of databases through [CellBase](http://docs.bioin
 
 ***
 
-### Create your own attributes 
+## Create your own attributes 
 
 You can create attributes directly on CellMaps by going to **Attributes** > **Edit Node/Edge**. An editor window will appear. To create an attribute, go to **add attribute** and expand the panel. First, write the name of the attribute, second select the attribute type and, finally, assign a default value. To save the attribute click on the apply button. 
 
