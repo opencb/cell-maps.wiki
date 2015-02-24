@@ -4,7 +4,8 @@
 * [Import attributes from your file](Loading-and-editing-attributes#wiki-import-attributes-from-your-file)
 * [Import attributes from databases](Loading-and-editing-attributes#wiki-import-attributes-from-databases)
 * [Create your own attributes](Loading-and-editing-attributes#wiki-create-your-own-attributes) 
-
+* [Edit your attributes](Loading-and-editing-attributes#wiki-edit-your-attributes) 
+* [Delete attributes](Loading-and-editing-attributes#wiki-delete-attributes) 
 ***
 
 ## Attributes and types
@@ -42,13 +43,32 @@ Import attributes from a bunch of databases through [CellBase](http://docs.bioin
 
 You can create attributes directly on CellMaps by going to **Attributes** > **Edit Node/Edge**. An editor window will appear. To create an attribute, go to **add attribute** and expand the panel. First, write the name of the attribute, second select the attribute type and, finally, assign a default value. To save the attribute click on the apply button. 
 
+![createattributes](../wiki/images/createattributes.png)
+
+
+
+***
+
+## Edit your attributes 
+
+You can edit your attributes directly on CellMaps by going to **Attributes** > **Edit Node/Edge**. An editor window will appear. To modify attributes, go to **Edit** section. First, select the attribute name from the pull-down menu and, secondly, select the rows (nodes or edges) that you want to modify. NOTE that only the values for the **selected nodes** will be modified. To apply the change to all the elements just click on "select all" button.  Finally, introduce the new attribute value and click the blue button. 
+
+Alternatively, you can **modify directly the editable spreadsheet** by double click on the spreadsheet cell and re-write the content. Changes will be automatically saved. 
+
 
 ![createattributes](../wiki/images/createattributes.png)
 
 
-If you want to modify multiple attributes, go to **edit multiple attributes** and expand the panel.  First, select the attribute name from the pull-down menu and, secondly, select the rows (nodes or edges) that you want to modify. Write the new attribute value in the box and click on the apply on selected rows button. Alternatively, you can modify directly the editable spreadsheet by double click on the spreadsheet cell and re-write the content. Changes will be automatically saved. 
 
-To remove an attribute, expand the **remove attribute** panel, select the attribute name and click on the apply button. 
+***
+
+## Delete attributes 
+
+To remove an attribute, go to **Attributes** > **Edit Node/Edge**. Here in the **delete attribute** select the attribute name from the list and click on the apply button. 
+
+
+
+
 
 ***
 
