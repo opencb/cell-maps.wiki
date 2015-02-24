@@ -5,7 +5,7 @@
 * [[Who is using CellMaps]]
 * [[Gallery]]
 
-**Tutorials**
+**Documentation**
 * [[User Interface| User Interface]]
 * [[Loading Networks and Attributes]]
 * [[Visualization | Network and attributes visualization]]
