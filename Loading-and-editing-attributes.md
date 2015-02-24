@@ -15,9 +15,22 @@
 
 Attributes are information relative to the elements of the network: nodes and edges. For example, if your nodes represents the proteins in a cell, then an **attribute** can be the "cellular location". Each node (protein) would have a different **attribute value** (nucleus, cytoplasm, membrane, etc) for the attribute "cellular location".
 
+These attributes can be used to customise the network visualization by integrating onto it a variety of additional data of different nature. For example, use protein location to customise the protein shape and time series of gene expression to display the node as a pie chart representing the gene expression at each measurement point. To learn more about how to use attribute to custom the visualization: go to the sections.
+
+
 ###### Attribute types: simple or lists?
 
 When there is only one attribute value per node, then the attribute is simple (or a **string**). But there are cases when the information you want to integrate onto your network elements is not simple but complex. For example, imagine you want to represent the location of a protein. A protein can move among the different cellular organelles and be preset in several places. For example, the *Nuclear RNA export factor 1* protein, involved in the nuclear export of mRNA from the nucleus to the cytoplasm, will be present at both places. In these cases, the attribute is not a simple element but a **list** of elements.
+
+
+###### How to add attributes?
+
+When you upload a network, by default, it doesn't have any attribute. These attributes should be created or imported by the user. 
+
+Integrating data onto a network in the form of attributes is very easy: you can introduce directly this data going to *Attributes* > *Edit attributes* which offers you the possibility of editing these as if excel program. Alternatively, we offer you the possibility of importing data from other databases. For a faster and customised integration, you can provide them by means of a table or excel with the data you need. Just be sure that the first column of this table contains the *Node or edge id* you used to label these elements when you uploaded the network. 
+
+In the following sections there is a complete explanation on how to enrich your network with attributes by adding,  editing and removing them.
+
 
 ***
 
