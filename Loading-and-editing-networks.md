@@ -1,8 +1,8 @@
 ***
 
-* [Import networks from your file](Loading-Networks-and-Attributes#wiki-import-networks-from-your-file)
-* [Import networks from databases](Loading-Networks-and-Attributes#wiki-import-networks-from-databases)
-* [Create your own network](Loading-Networks-and-Attributes#wiki-create-your-own-network)
+* [Import networks from your file](Loading-and-editing-networks#wiki-import-networks-from-your-file)
+* [Import networks from databases](Loading-and-editing-networks#wiki-import-networks-from-databases)
+* [Create your own network](Loading-and-editing-networks#wiki-create-your-own-network)
 
 ***
 
