@@ -1,13 +1,14 @@
 ***
 
+* [Overview: attributes and types](Loading-Networks-and-Attributes#wiki-Overview-attributes-and-types)
 * [Import attributes from your file](Loading-Networks-and-Attributes#wiki-import-attributes-from-your-file)
 * [Import attributes from databases](Loading-Networks-and-Attributes#wiki-import-attributes-from-databases)
 * [Create your own attributes](Loading-Networks-and-Attributes#wiki-create-your-own-attributes) 
 
 ***
 
+### Overview attributes and types
 
-## Attributes
 ### Import attributes from your file
 
 Upload your own attributes by going to **File** > **Import** > **Node / edges attributes**. A window will appear. Browse your file and click OK. Your file must be a **flat text file**, and the different attributes must be separated by a tab. Note that **the first column must contain the name** of the element that will be use to map the attributes.
