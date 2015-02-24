@@ -7,9 +7,7 @@
 ***
 
 
-##Networks
-
-### Import networks from your file
+## Import networks from your file
 
 You can upload your own network from a xlsx, plain text .txt or a network sif file. Just go to **File** > **Import** > **Network from SIF / XLSX / TXT**. It is very easy, just browse your file and click ok.
 
@@ -47,7 +45,7 @@ Finally, you can upload networks directly from a txt file:
 
 ***
 
-### Import networks from databases
+## Import networks from databases
 
 Use a network from an external database by going to **Plugins** > **Import Data** > **Database**. A popup window will appear.  
 
@@ -63,7 +61,7 @@ Use a network from an external database by going to **Plugins** > **Import Data*
 
 ***
 
-### Create your own network
+## Create your own network
 
 At the toolbar there are the editor buttons that enables you to build and modify networks interactively by adding and removing nodes and edges onto the viewer window. 
 
