@@ -20,7 +20,10 @@ These attributes can be used to customise the network visualization by integrati
 
 ###### Attribute types: simple or lists?
 
-When there is only one attribute value per node, then the attribute is simple (or a **string**). But there are cases when the information you want to integrate onto your network elements is not simple but complex. For example, imagine you want to represent the location of a protein. A protein can move among the different cellular organelles and be preset in several places. For example, the *Nuclear RNA export factor 1* protein, involved in the nuclear export of mRNA from the nucleus to the cytoplasm, will be present at both places. In these cases, the attribute is not a simple element but a **list** of elements.
+When there is only one attribute value per node, then the attribute is simple (or a **string**). But there are cases when the information you want to integrate onto your network elements is not simple but complex. For example, imagine you want to represent the location of a protein. A protein can move among the different cellular organelles and be preset in several places. For example, the *Nuclear RNA export factor 1* protein, involved in the nuclear export of mRNA from the nucleus to the cytoplasm, will be present at both places. In these cases, the attribute is not a simple element but a **list** of elements. Another example could be time series of gene expression, when for each gene you have gene expression measurements at different points. Thus, you can provide an attribute of the type of a list of values per node. Each value in the list would represent the gene expression at a particular point.
+
+See the following downloadable examples:
+
 
 
 ###### How to add attributes?
