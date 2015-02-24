@@ -1,16 +1,16 @@
 **General**
 * [[Home]]
-* [[Goals and Motivation]]
-* [[Releases and Downloads]]
+* [[Goals and motivation]]
+* [[Releases and downloads]]
 * [[Who is using CellMaps]]
 * [[Gallery]]
 
 **Documentation**
-* [[User Interface| User Interface]]
+* [[User interface]]
 * [[Loading networks]]
 * [[Loading attributes]]
 * [[Visualization | Network and attributes visualization]]
-* [[Advanced Visualization]]
+* [[Advanced visualization]]
 * [[Analysis]]
 
 <!--
