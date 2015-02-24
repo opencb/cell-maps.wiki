@@ -1,9 +1,9 @@
 ***
 
-* [Attributes and types](Loading-Attributes#wiki-Attributes-and-types)
-* [Import attributes from your file](Loading-Attributes#wiki-import-attributes-from-your-file)
-* [Import attributes from databases](Loading-Attributes#wiki-import-attributes-from-databases)
-* [Create your own attributes](Loading-Attributes#wiki-create-your-own-attributes) 
+* [Attributes and types](Loading-and-editing-attributes#wiki-Attributes-and-types)
+* [Import attributes from your file](Loading-and-editing-attributes#wiki-import-attributes-from-your-file)
+* [Import attributes from databases](Loading-and-editing-attributes#wiki-import-attributes-from-databases)
+* [Create your own attributes](Loading-and-editing-attributes#wiki-create-your-own-attributes) 
 
 ***
 
