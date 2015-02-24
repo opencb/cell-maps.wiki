@@ -7,7 +7,7 @@
 
 **Documentation**
 * [[User interface]]
-* [[Loading networks]]
+* [[Loading and editing networks]]
 * [[Loading attributes]]
 * [[Visualization | Network and attributes visualization]]
 * [[Advanced visualization]]
