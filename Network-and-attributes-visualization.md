@@ -38,7 +38,7 @@ To configure the default visual style of your network, assign a value to the vis
 
 ### Attribute-dependent
 
-CellMaps also offers you the possibility of making the visualization dependent on other data, that is, by means of integrating external data onto your network. The external data that you can associate to either nodes or edges are called **attributes**. Lear more about attributes [[here | Loading and editing attributes]].
+CellMaps also offers you the possibility of making the visualization dependent on other data, that is, by means of integrating external data onto your network. The external data that you can associate to either nodes or edges are called **attributes**. Lear more about attributes [here](Loading-and-editing-attributes#wiki-Attributes-and-types).
 
 > NOTE: CellMaps allows you to configure either a simple o more complex advanced visualization dependent on your attributes. The following lines give a general overview of this functionality. For more complex cases, go to [[Advanced visualization]] page.
 
