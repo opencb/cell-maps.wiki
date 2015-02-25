@@ -15,7 +15,7 @@
 
 Attributes are information relative to the elements of the network: nodes and edges. For example, if your nodes represents the proteins in a cell, then an **attribute** can be the "cellular location". Each node (protein) would have a different **attribute value** (nucleus, cytoplasm, membrane, etc) for the attribute "cellular location".
 
-These attributes can be used to customise the network visualization by integrating onto it a variety of additional data of different nature. For example, use protein location to customise the protein shape and time series of gene expression to display the node as a pie chart where colors represent the gene expression at each measurement point. 
+These attributes can be used to customise the network visualization by integrating onto it a variety of additional data of different nature. For example, in thee image below use 1) the protein location to customise the node stroke color and 2) time series of gene expression to display the node as a pie chart where pie colors and size represent the gene expression at each measurement point. 
 
 ![attribute function](../wiki/examples/network_with_attributes.png)
 
