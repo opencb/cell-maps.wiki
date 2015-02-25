@@ -2,13 +2,13 @@
 
 There are **two ways** of configuring the network visualization:
 
-* [Visualization settings box](Network-and-attributes-visualization#wiki-visualization-settings-box) to configure the general visual properties of the network elements (either nodes and edges). You can either set a uniform configuration (default) or use the data attributes to create a visual style according them (attribute-dependent).
+1. [Visualization settings box](Network-and-attributes-visualization#wiki-visualization-settings-box) to configure the general visual properties of the network elements (either nodes and edges). You can either set a uniform configuration (default) or use the data attributes to create a visual style according them (attribute-dependent).
     * [Default] (Network-and-attributes-visualization#wiki-default)
     * [Attribute-dependent] (Network-and-attributes-visualization#wiki-attribute-dependent)
          * [Assign one per one] (Network-and-attributes-visualization#wiki-assign-one-per-one)
          * [Direct mapping] (Network-and-attributes-visualization#wiki-direct-mapping)
          * [Continuous mapping] (Network-and-attributes-visualization#wiki-continuous-mapping)
-* [Toolbar](Network-and-attributes-visualization#wiki-toolbar) to configure a subset of selected nodes or edges and also the background.
+2. [Toolbar](Network-and-attributes-visualization#wiki-toolbar) to configure a subset of selected nodes or edges and also the background.
 
 ***
 
