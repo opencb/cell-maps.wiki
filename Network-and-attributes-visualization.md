@@ -71,7 +71,7 @@ With this option you can use the attribute value as render value directly by cli
 
 ![Visualization settings attr direct](../wiki/images/visualizationsettings_attr_direct.png)
 
-###Continuous mapping
+#####Continuous mapping
 
 This case is specific for continuous numeric attributes. Here, you can generate a gradient of render values that will be proportional to your continuous attribute values. Be sure to select continuous in the 'data type' field. Then introduce the range of attribute values to consider and assign a render value to each point in the range. You can add as many intermediate points as you need. A preview of the generated gradient will be displayed in the 'Gradient' box. Once the gradient is set, click 'apply mapping'
 
