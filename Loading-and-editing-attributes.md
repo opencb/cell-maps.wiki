@@ -24,20 +24,18 @@ To learn more about how to use attribute to custom the visualization: go to the 
 
 ###### Attribute types: simple or lists?
 
-When there is only one attribute value per node, then the attribute is simple (or a **string**). But there are cases when the information you want to integrate onto your network elements is not simple but complex. For example, imagine you want to represent the location of a protein. A protein can move among the different cellular organelles and be preset in several places. For example, the *Nuclear RNA export factor 1* protein, involved in the nuclear export of mRNA from the nucleus to the cytoplasm, will be present at both places. In these cases, the attribute is not a simple element but a **list** of elements. Another example could be time series of gene expression, when for each gene you have gene expression measurements at different points. Thus, you can provide an attribute of the type of a list of values per node. Each value in the list would represent the gene expression at a particular point.
-
-See the following example files:
+When there is only one attribute value per node, then the attribute is simple (or a **string**). But there are cases when the information you want to integrate onto your network elements is not simple but complex. For example, imagine you want to represent the expression of a protein in 3 conditions. In these cases, the attribute is not simple but a **list** of values (concretely 3 values, one per condition). See the following example files:
   * [example: Network](../wiki/examples/network_with_attributes.sif) Small network of human proteins.
   * [example: Node attributes](../wiki/examples/attributes.txt) Table with attributes relative to the proteins (nodes). The first column contains the protein identifier, the second the cellular location (as single string) and the third the gene expression measured at three times (as list of numbers separated by ','). 
 
 
 ###### How to add attributes?
 
-When you upload a network, by default, it doesn't have any attribute. These attributes should be created or imported by the user. 
+When you upload a network, by default, it does not have any attribute. These attributes should be created or imported by the user. 
 
-Integrating data onto a network in the form of attributes is very easy: you can introduce directly this data going to *Attributes* > *Edit attributes* which offers you the possibility of editing these as if excel program. Alternatively, we offer you the possibility of importing data from other databases. For a faster and customised integration, you can provide them by means of a table or excel with the data you need. Just be sure that the first column of this table contains the *Node or edge id* you used to label these elements when you uploaded the network. 
+Integrating data onto a network in the form of attributes is very easy: you can introduce directly this data going to *Attributes* > *Edit attributes* which offers you the possibility of editing these as if excel spreadsheet. Alternatively, we offer you the possibility of importing data from other databases by means of CellBase. Also, for a faster and customised integration, you can provide them by uploading a table or excel with the data you need. Just be sure that the first column of this table contains the *Node or edge id* you used to label these elements when you uploaded the network. 
 
-In the following sections there is a complete explanation on how to enrich your network with attributes by adding,  editing and removing them.
+In the following sections there is a complete explanation on how to add, import, edit and remove attributes.
 
 
 ***
