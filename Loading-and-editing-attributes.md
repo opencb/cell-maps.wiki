@@ -11,7 +11,7 @@
 
 ## Attributes and types
 
-###### What are the attributes?
+##### What are the attributes?
 
 Attributes are information relative to the elements of the network: nodes and edges. For example, if your nodes represents the proteins in a cell, then an **attribute** can be the "cellular location". Each node (protein) would have a different **attribute value** (nucleus, cytoplasm, membrane, etc) for the attribute "cellular location". These attributes can be used to customise the network visualization by integrating onto it a variety of additional data of different nature. 
 
@@ -22,14 +22,14 @@ For example, in the image below we use 1) the protein location to customise the 
 To learn more about how to use attribute to custom the visualization: go to the [[Visualization | Network and attributes visualization]] and [[Advanced visualization]] sections.
 
 
-###### Attribute types: simple or lists?
+##### Attribute types: simple or lists?
 
 When there is only one attribute value per node, then the attribute is simple (or a **string**). But there are cases when the information you want to integrate onto your network elements is not simple but complex. For example, imagine you want to represent the expression of a protein in 3 conditions. In these cases, the attribute is not simple but a **list** of values (concretely 3 values, one per condition). See the following example files:
   * [example: Network](../wiki/examples/network_with_attributes.sif) Small network of human proteins.
   * [example: Node attributes](../wiki/examples/attributes.txt) Table with attributes relative to the proteins (nodes). The first column contains the protein identifier, the second the cellular location (as single string) and the third the gene expression measured at three times (as list of numbers separated by ','). 
 
 
-###### How to add attributes?
+##### How to add attributes?
 
 When you upload a network, by default, it does not have any attribute. These attributes should be created or imported by the user. 
 
