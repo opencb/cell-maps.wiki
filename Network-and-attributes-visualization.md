@@ -6,6 +6,8 @@ There are **two ways** of configuring the network visualization:
     * [Default] (Network-and-attributes-visualization#wiki-default)
     * [Attribute-dependent] (Network-and-attributes-visualization#wiki-attribute-dependent)
          * [Assign one per one] (Network-and-attributes-visualization#wiki-assign-one-per-one)
+         * [Direct mapping] (Network-and-attributes-visualization#wiki-direct-mapping)
+         * [Continuous mapping] (Network-and-attributes-visualization#wiki-continuous-mapping)
 * [Toolbar](Network-and-attributes-visualization#wiki-toolbar) to configure a subset of selected nodes or edges and also the background.
 
 ***
@@ -63,11 +65,15 @@ In the 'Assign render values to attributes' table, for each parameter value choo
 
 ![Visualization settings attr oneXone](../wiki/images/visualizationsettings_attr_oneXone.png)
 
-   *   **Direct mapping**, used the attribute value as render value directly by clicking on the 'Apply attribute value directly' button. Note that, for this case, the attribute value should match a render value (if color, then colors in html format; if size, then a integer; etc).
+#####Direct mapping
+
+With this option you can use the attribute value as render value directly by clicking on the 'Apply attribute value directly' button. Note that, for this case, the attribute value should match a render value (if color, then colors in html format; if size, then a integer; etc).
 
 ![Visualization settings attr direct](../wiki/images/visualizationsettings_attr_direct.png)
 
-   *   **Continuous mapping** (that is continuous numeric attributes), you can generate a gradient of render values that will be proportional to your continuous attribute values. Be sure to select continuous in the 'data type' field. Then introduce the range of attribute values to consider and assign a render value to each point in the range. You can add as many intermediate points as you need. A preview of the generated gradient will be displayed in the 'Gradient' box. Once the gradient is set, click 'apply mapping'
+###Continuous mapping
+
+This case is specific for continuous numeric attributes. Here, you can generate a gradient of render values that will be proportional to your continuous attribute values. Be sure to select continuous in the 'data type' field. Then introduce the range of attribute values to consider and assign a render value to each point in the range. You can add as many intermediate points as you need. A preview of the generated gradient will be displayed in the 'Gradient' box. Once the gradient is set, click 'apply mapping'
 
 ![Visualization settings attr cont](../wiki/images/visualizationsettings_attr_cont.png)
 
