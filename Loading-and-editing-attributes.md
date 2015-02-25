@@ -17,7 +17,7 @@ Attributes are information relative to the elements of the network: nodes and ed
 
 These attributes can be used to customise the network visualization by integrating onto it a variety of additional data of different nature. For example, use protein location to customise the protein shape and time series of gene expression to display the node as a pie chart where colors represent the gene expression at each measurement point. 
 
-
+![attribute function](../wiki/examples/network_with_attributes.png)
 
 To learn more about how to use attribute to custom the visualization: go to the [[Visualization | Network and attributes visualization]] and [[Advanced visualization]] sections.
 
