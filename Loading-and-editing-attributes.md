@@ -13,9 +13,9 @@
 
 ###### What are the attributes?
 
-Attributes are information relative to the elements of the network: nodes and edges. For example, if your nodes represents the proteins in a cell, then an **attribute** can be the "cellular location". Each node (protein) would have a different **attribute value** (nucleus, cytoplasm, membrane, etc) for the attribute "cellular location".
+Attributes are information relative to the elements of the network: nodes and edges. For example, if your nodes represents the proteins in a cell, then an **attribute** can be the "cellular location". Each node (protein) would have a different **attribute value** (nucleus, cytoplasm, membrane, etc) for the attribute "cellular location". These attributes can be used to customise the network visualization by integrating onto it a variety of additional data of different nature. 
 
-These attributes can be used to customise the network visualization by integrating onto it a variety of additional data of different nature. For example, in thee image below use 1) the protein location to customise the node stroke color and 2) time series of gene expression to display the node as a pie chart where pie colors and size represent the gene expression at each measurement point. 
+For example, in the image below we use 1) the protein location to customise the node stroke color (green are proteins in the nucleus) and 2) time series of gene expression to display the node as a pie chart where pie colors and size represent the gene expression at each measurement point (gene expression is proportional to blue intensity and size). 
 
 ![attribute function](../wiki/examples/network_with_attributes.png)
 
@@ -27,7 +27,9 @@ To learn more about how to use attribute to custom the visualization: go to the 
 When there is only one attribute value per node, then the attribute is simple (or a **string**). But there are cases when the information you want to integrate onto your network elements is not simple but complex. For example, imagine you want to represent the location of a protein. A protein can move among the different cellular organelles and be preset in several places. For example, the *Nuclear RNA export factor 1* protein, involved in the nuclear export of mRNA from the nucleus to the cytoplasm, will be present at both places. In these cases, the attribute is not a simple element but a **list** of elements. Another example could be time series of gene expression, when for each gene you have gene expression measurements at different points. Thus, you can provide an attribute of the type of a list of values per node. Each value in the list would represent the gene expression at a particular point.
 
 See the following downloadable examples:
-
+(../wiki/examples/network_with_attributes.json)
+(../wiki/examples/network_with_attributes.sif)
+(../wiki/examples/attributes.txt)
 
 
 ###### How to add attributes?
