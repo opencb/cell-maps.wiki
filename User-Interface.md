@@ -101,6 +101,7 @@ The Network Viewer Pane displays all the nodes and edges of the network and it i
 ***
 
 For a detailed tutorial of CellMaps functionalities, see the following sections:
-* [[Loading Networks and Attributes]] Tutorial about how to load or create networks and attributes with examples.
+* [[Loading and editing networks]] Tutorial about how to load or create networks.
+* [[Loading and editing attributes]] Tutorial about how to load or create attributes.
 * [[Network and attributes visualization]] Describes how to configure the visual style of the network and use the network attributes.
 * [[Analysis]] List and description of available analysis
