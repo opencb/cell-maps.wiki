@@ -33,7 +33,7 @@ The Network menu allows you to import networks from external databases such as R
 ### Attributes
 
 The Attributes menu allows the users to add and edit additional information of the network and its elements.  These attributes can be imported from an user file, an external database or can be created through 
-the edition box (more information in the [[Loading Networks and Attributes]] section). The attributes assigned to the network elements can used to custom the network visual parameters. 
+the edition box (more information in the [[Loading and editing attributes]] section). The attributes assigned to the network elements can used to custom the network visual parameters. 
 
 ![attributes menu bar](../wiki/images/attributes.png)
 
