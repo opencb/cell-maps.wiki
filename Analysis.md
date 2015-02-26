@@ -26,7 +26,15 @@ Plugins have been organized into two categories:
 
 Biological networks have observed to be highly hierarchical modular. Molecules are usually arranged forming neighbourhoods of highly interconnected nodes. Such sets of molecules define operational entities, identifiable by network clustering algorithms, to which different elementary functions can be attributed. This tool searches for these groups of nodes densely interconnected between them but sparsely connected to the rest of the nodes to identify the community structure of the network. 
 
-Specifically, the tool allows you to choose between three community detection algorithms implemented in the R igraph package: fastgreedy, randomwalk and infomap. The following table describes and compares them. For a deeper documentation, visit the [R igraph] (http://igraph.org/r/) web page. 
+Specifically, the tool allows you to choose between three community detection algorithms implemented in the R igraph package: fastgreedy, randomwalk and infomap. The following table describes and compares them. 
+
+| Algorithm        | Basis           | Deals with directed networks  |
+| ------------- |:------------------------:| -----:|
+| Fastgreedy      | This function tries to find dense subgraph, also called communities in graphs via directly optimizing a modularity score.  | NO|
+| Randomwalk      |   This function tries to find densely connected subgraphs, also called communities in a graph via random walks. The idea is that short random walks tend to stay in the same community.    |   NO |
+| Infomap | Find community structure that minimizes the expected description length of a random walker trajectory    |  YES |
+
+For a deeper documentation, visit the [R igraph] (http://igraph.org/r/) web page. 
 
 ##### Tutorial 
 
