@@ -20,6 +20,22 @@ Plugins have been organized into two categories:
 
 # Network Analysis
 
+###Communities detection analysis 
+
+##### Overview
+
+Biological networks have observed to be highly hierarchical modular. Molecules are usually arranged forming neighbourhoods of highly interconnected nodes. Such sets of molecules define operational entities, identifiable by network clustering algorithms, to which different elementary functions can be attributed. This tool searches for these groups of nodes densely interconnected between them but sparsely connected to the rest of the nodes to identify the community structure of the network. 
+
+Specifically, the tool allows you to choose between three community detection algorithms implemented in the R igraph package: fastgreedy, randomwalk and infomap. The following table describes and compares them. For a deeper documentation, visit the [R igraph] (http://igraph.org/r/) web page. 
+
+
+
+
+
+###Topological study 
+
+##### Overview
+This tool allows you to calculate basic network topological parameters such as the connection degree, betweenness centrality and clustering coefficient. These parameters are informative of the possible role of the node within the network.
 
 ***
 
