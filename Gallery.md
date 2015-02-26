@@ -1,21 +1,26 @@
 Here you can find some cool visualizations and real uses of CellMaps. More screenshots are welcomed!
 
 ## Human Protein-protein interaction network
-The whole Human PPI network from [IntAct](http://www.ebi.ac.uk/intact/) has been loaded to CellMaps and still being very responsive and smooth
+The curated Human PPI network from [IntAct](http://www.ebi.ac.uk/intact/)
 
-![Human PPI network](images/human_ppi_network.png)
+![Human PPI network](images/galery/3Dinteractome.png)
 
 
 ## Reactome pathways
 The MHC class II antigen presentation subpathway extracted using the Reactome plugin in CellMaps.
 
-![MHC class II antigen presentation pathway](images/reactome_MHC_class_II_antigen_presentation.png)
+![MHC class II antigen presentation pathway](images/galery/reactome.png)
+
+## Cell background
+The MHC class II antigen presentation subpathway extracted using the Reactome plugin in CellMaps.
+
+![cell](images/galery/cell.png)
 
 
 ## Gene expression subnetwork with Gene Ontology functions
 Subnetwork of differentially differentially expressed genes between case and control breast cancer samples. Gene Ontology terms associated to the genes have been represented as donut charts. 
 
-![Gene expression subnetwork with Gene Ontology functions](images/donut_chart_example.png)
+![Gene expression subnetwork with Gene Ontology functions](images/galery/donut.png)
 
 
 ## Hirschsprung's disease network
