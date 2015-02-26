@@ -9,7 +9,7 @@ The curated Human PPI network from [IntAct](http://www.ebi.ac.uk/intact/)
 ## Reactome pathways
 The MHC class II antigen presentation subpathway extracted using the Reactome plugin in CellMaps.
 
-![MHC class II antigen presentation pathway](images/reactome_MHC_class_II_antigen_presentation.png)
+![MHC class II antigen presentation pathway](images/galery/reactome.png)
 
 
 ## Gene expression subnetwork with Gene Ontology functions
