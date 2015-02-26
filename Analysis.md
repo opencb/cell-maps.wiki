@@ -48,7 +48,7 @@ Also, the communities results are available as node attributes. To view them, go
 
 ![comm4](../wiki/images/analysis/comm4.png)
 
-
+>Try with the example file: [example comm](../wiki/examples/communities_network.sif).
 
 ###Topological study 
 
