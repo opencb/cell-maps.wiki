@@ -30,8 +30,8 @@ Specifically, the tool allows you to choose between three community detection al
 
 | Algorithm        | Basis           | Deals with directed networks  |
 | :------: |:------------------------:| :-------------------:|
-| Fastgreedy      | This function tries to find dense subgraph, also called communities in graphs via directly optimizing a modularity score.  | NO|
-| Randomwalk      |   This function tries to find densely connected subgraphs, also called communities in a graph via random walks. The idea is that short random walks tend to stay in the same community.    |   NO |
+| Fastgreedy      | This function tries to find dense communities in graphs via directly optimizing a modularity score.  | NO|
+| Randomwalk      |   This function tries to find densely connected communities via random walks. The idea is that short random walks tend to stay in the same community.    |   NO |
 | Infomap | Find community structure that minimizes the expected description length of a random walker trajectory    |  YES |
 
 For a deeper documentation, visit the [R igraph] (http://igraph.org/r/) web page. 
