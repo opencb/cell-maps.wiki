@@ -34,7 +34,9 @@ Open the tool by going to Analysis > Community detection. Select the algorithm y
 
 ![comm2](../wiki/images/analysis/comm2.png)
 
-The results page looks like the following image. It tells you 
+The results page looks like the following image. It gives you a summary of the overall modularity and the number of communities found in your network. To make more visual the results, a color can be assigned to the top communities. Just click the **Apply** button and the communities will be colored.
+
+Also, the communities results are available as node attributes. To view them, go to Attributes> Edit Node Attributes to view them. To download the results, go to File >Export > Node Attributes. he file will contain several columns and among them, the column 'Community' indicating the community identifier.
 
 ![comm4](../wiki/images/analysis/comm4.png)
 
