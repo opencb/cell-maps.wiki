@@ -43,7 +43,7 @@ The GO Enrichment method (Al-Shahrour et al., 2004) was the first proposal for f
 
 ##### Tutorial
 
-A complete tutorial explaining how to input data and interpret the results form, click [here](https://github.com/babelomics/babelomics/wiki/main-areas.-functional#single-enrichment).
+A complete tutorial explaining how to input data and interpret the results form, click [here](https://github.com/babelomics/babelomics/wiki/Single%20Enrichment).
 
 ##### Citing
 
@@ -54,6 +54,8 @@ A complete tutorial explaining how to input data and interpret the results form,
 
 ### Network Enrichment
 
+##### Overview
+
 The Network Enrichment tool (also known as SNOW) extracts and evaluates the cooperative behaviour of lists of proteins/genes in terms of protein-protein interactions. Thus, this tool complements other Babelomics tools as FatiGO, introducing a new dimension in the functional profiling of high-throughput experiments results, this is, protein-protein interaction data. 
 
 Network Enrichment performs two different and complementary types of analysis to the list of proteins/genes submitted:
@@ -62,18 +64,28 @@ Network Enrichment performs two different and complementary types of analysis to
 
 2. Evaluates the list’s cooperative behaviour as a functional module. Network Enrichment calculates the MCN, the minimum network that connects the proteins/genes in the list using or without using an external nodes (a non-listed protein) to connect nodes in the list. The topology of this network is evaluated by comparing distributions of node parameters of this MCN against a set of random MCNs with same size range. This approach is similar to other’s tools for functional enrichment analysis such as GO Enrichment with the difference of not having pre-annotated functional modules to evaluate, instead Network Enrichment build it using the protein interactome.
 
-##### References
+
+##### Tutorial
+
+A complete tutorial explaining how to input data and interpret the results form, click [here](https://github.com/babelomics/babelomics/wiki/network-enrichment-(snow)).
+
+##### Citing
 
 * Minguez P, Götz S, Montaner D, Al-Shahrour F, Dopazo J. (2009). SNOW, a web-based tool for the statistical analysis of protein-protein interaction networks. Nucleic Acids Res. 37(Web Server issue):W109-14. - [pdf](http://www.bork.embl.de/~paniagua/papers/snow_paper.pdf) - [PubMed](http://www.ncbi.nlm.nih.gov/pubmed/19454602?dopt=Abstract)
 
 
 ### Gene Set Network Enrichment
 
+##### Overview
+
 You have obtained a ranked list of proteins or genes ordered from some particular experiment (e.g. they are the result of a differential expression analysis, from a GWAS, etc). From this list of proteins/genes, you want to use protein-protein interaction data to find out their possible role as a protein complex, as a signalling pathway, etc. Gene Set Network Enrichment tool (also known as Network Miner) looks for **significant subnetworks of protein-protein interactions within a list of ranked genes/proteins** to find out their possible role as a protein complex, as a signalling pathway, etc.
 
 The program also offers the option of defining seed genes. These seed genes are genes known to be associated with the phenotype of interest and therefore you may be interested in including them in your analysis and see the strength of association of the genes in your ranked list with these seed genes.
 
+##### Tutorial
 
-##### References
+A complete tutorial explaining how to input data and interpret the results form, click [here](https://github.com/babelomics/babelomics/wiki/Functional%20Gene%20Set%20Network%20Enrichment).
+
+##### Citing
 
 * García-Alonso L, Alonso R, Vidal E, Amadoz A, de María A, Minguez P, Medina I, Dopazo J. (2012). Discovering the hidden sub-network component in a ranked list of genes or proteins derived from genomic experiments. Nucleic Acids Res. 1;40(20):e158. - [Pubmed](http://www.ncbi.nlm.nih.gov/pubmed/22844098)  - [NAR](http://nar.oxfordjournals.org/content/40/20/e158.long) - [Google Scholar](https://scholar.google.es/scholar?hl=en&q=Discovering+the+hidden+sub-network+component+in+a+ranked+list+of+genes+or+proteins+derived+from+genomic+experiments&btnG=&as_sdt=1%2C5&as_sdtp=)
