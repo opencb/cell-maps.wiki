@@ -30,7 +30,9 @@ Specifically, the tool allows you to choose between three community detection al
 
 ##### Tutorial 
 
+Open the tool by going to Analysis > Community detection. Select the algorithm you want to apply, indicate whether your network is directed or not (only used in Infomap algorithm) and weighted.
 
+![comm2](../wiki/images/analysis/comm2.png)
 
 
 
