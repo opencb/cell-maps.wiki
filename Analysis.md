@@ -27,6 +27,8 @@ Plugins have been organized into two categories:
 
 ### Single Enrichment
 
+##### Overview
+
 The functional interpretation of genomic data is usually performed by studying the enrichment of any type of biologically relevant annotation in the genes or proteins selected by the experiment with respect to the corresponding distribution of the annotation in the background, typically the rest of genes or proteins in the genome. 
 
 Single enrichment analysis is less sensitive than gene set analysis and it is reccommended only in situations in which the genes are selected in the experiment in a categorical way (for example, because they are present in amplified or deleted regions or they are targets of regulatory factors, etc.).
@@ -38,6 +40,10 @@ The GO Enrichment method (Al-Shahrour et al., 2004) was the first proposal for f
 2. These two lists are converted into two lists of functional terms using the corresponding _gene or protein - term_ annotation table.
 3. Then a Fisher's exact test for 2×2 contingency tables is used to check for significant over-representation of functional terms in one of the lists with respect to the other one.
 4. Multiple testing correction to account for the multiple hypothesis tested (one for each functional term) is applied. GO Enrichment uses the FDR B&H method.
+
+##### Tutorial
+
+A complete tutorial explaining how to input data and interpret the results form, click [here](https://github.com/babelomics/babelomics/wiki/main-areas.-functional#single-enrichment).
 
 ##### Citing
 
