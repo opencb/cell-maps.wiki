@@ -114,10 +114,10 @@ Icon | Name | Description
 ![label size](../wiki/images/labelsize.png) | Label size  | Change the font size of the node/edge(s) labels
 ![search](../wiki/images/search.png) | Search | Search nodes or edges according the node id or an attribute (ex. node name). Also you can choose the color used to highlight your search (orange by default)
 
-For example, imagine you want to color a subset on nodes, select them and then ...
+For example, imagine you want to color a subset of nodes. Select them with the mouse and then ...
 
 ![Toolbar use](../wiki/images/toolbaruse.png)
 
-... just go to the 'color' button and choose one among the grid. The same for the rest of features!
+... just go to the 'color' button and choose one among the color grid. The same for the rest of features!
 
 ![Toolbar use](../wiki/images/toolbaruse2.png)
