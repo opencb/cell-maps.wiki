@@ -5,7 +5,7 @@ There are **two ways** of configuring the network visualization:
 1. [Visualization settings box](Network-and-attributes-visualization#wiki-visualization-settings-box) to configure the general visual properties of the network elements (either nodes and edges). You can either set a uniform configuration (default) or use the data attributes to create a visual style according them (attribute-dependent).
     * [Default] (Network-and-attributes-visualization#wiki-default)
     * [Attribute-dependent] (Network-and-attributes-visualization#wiki-attribute-dependent)
-         * [Assign one per one] (Network-and-attributes-visualization#wiki-assign-one-per-one)
+         * [Assign one to one] (Network-and-attributes-visualization#wiki-assign-one-per-one)
          * [Direct mapping] (Network-and-attributes-visualization#wiki-direct-mapping)
          * [Continuous mapping] (Network-and-attributes-visualization#wiki-continuous-mapping)
 2. [Toolbar](Network-and-attributes-visualization#wiki-toolbar) to configure a subset of selected nodes or edges and also the background.
@@ -59,9 +59,9 @@ To make the visualization dependent on a given attribute, click on the third col
 There are **three ways to assign a visual parameter** to each attribute value (step **4**):
 
 
-##### Assign one per one
+##### Assign one to one
 
-In the 'Assign render values to attributes' table, for each parameter value choose a render value by clicking on the render value box.
+You can associate a render value to each attribute value using the 'Assign render values to attributes' table. Here, for each parameter value, choose a render value by clicking on the render value box. A pop up or pull-down menu will appear with the disponible options. 
 
 ![Visualization settings attr oneXone](../wiki/images/visualizationsettings_attr_oneXone.png)
 
