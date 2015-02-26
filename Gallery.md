@@ -3,7 +3,7 @@ Here you can find some cool visualizations and real uses of CellMaps. More scree
 ## Human Protein-protein interaction network
 The curated Human PPI network from [IntAct](http://www.ebi.ac.uk/intact/)
 
-![Human PPI network](images/galery/interactome.png)
+![Human PPI network](images/galery/3Dinteractome.png)
 
 
 ## Reactome pathways
