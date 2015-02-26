@@ -1,9 +1,9 @@
 Here you can find some cool visualizations and real uses of CellMaps. More screenshots are welcomed!
 
 ## Human Protein-protein interaction network
-The whole Human PPI network from [IntAct](http://www.ebi.ac.uk/intact/) has been loaded to CellMaps and still being very responsive and smooth
+The curated Human PPI network from [IntAct](http://www.ebi.ac.uk/intact/)
 
-![Human PPI network](images/human_ppi_network.png)
+![Human PPI network](images/galery/interactome.png)
 
 
 ## Reactome pathways
