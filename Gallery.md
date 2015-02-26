@@ -11,6 +11,11 @@ The MHC class II antigen presentation subpathway extracted using the Reactome pl
 
 ![MHC class II antigen presentation pathway](images/galery/reactome.png)
 
+## Cell background
+The MHC class II antigen presentation subpathway extracted using the Reactome plugin in CellMaps.
+
+![cell](images/galery/cell.png)
+
 
 ## Gene expression subnetwork with Gene Ontology functions
 Subnetwork of differentially differentially expressed genes between case and control breast cancer samples. Gene Ontology terms associated to the genes have been represented as donut charts. 
