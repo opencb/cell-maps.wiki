@@ -49,7 +49,7 @@ The Analysis menu allows users to apply extra functionalities to CellMaps, like 
 
 # Tool bar
 
-Toolbar includes the commonly used functions for editing and configuring the network, nodes and edges. To see the description of each button, put the mouse pointer over and wait momentarily for a tooltip.
+The toolbar includes the commonly used functions for editing and configuring the network, nodes and edges. To see the description of each button, put the mouse pointer over and wait momentarily for a tooltip.
 
 ![toolbar] (../wiki/images/toolbar.png)
 
