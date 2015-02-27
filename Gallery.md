@@ -12,7 +12,7 @@ The MHC class II antigen presentation subpathway extracted using the Reactome pl
 ![MHC class II antigen presentation pathway](images/galery/reactome.png)
 
 ## Cell background
-The MHC class II antigen presentation subpathway extracted using the Reactome plugin in CellMaps.
+A subnetwork on a cell background.
 
 ![cell](images/galery/cell.png)
 
