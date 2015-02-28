@@ -1,7 +1,7 @@
 ***
 
-* [Working with sessions](Saving-sessions-and-exporting-images#Working-with-sessions)
-* [Exporting images]()
+* [Working with sessions](Saving-sessions-and-exporting-images#working-with-sessions)
+* [Exporting images](Saving-sessions-and-exporting-images#exporting-images)
 
 ***
 
