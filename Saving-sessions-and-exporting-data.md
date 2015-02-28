@@ -11,8 +11,8 @@ This section describes how you can save a session, open a previous session, and 
 ### Saving a session
 After working with CellMaps users can save the session just selecting **Save session** from the "File" menu. Users will be asked to give a name to the file an a location. Sessions can be saved without needing to be registered.
 
-[Save session](images/save_session.png)
-[Save session](images/save_session_2.png)
+![Save session](images/save_session.png)
+![Save session](images/save_session_2.png)
 
 
 
