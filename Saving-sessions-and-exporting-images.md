@@ -1,6 +1,6 @@
 ***
 
-* [Working with sessions]()
+* [Working with sessions](Saving-sessions-and-exporting-images#Working-with-sessions)
 * [Exporting images]()
 
 ***
