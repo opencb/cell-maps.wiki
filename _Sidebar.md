@@ -12,6 +12,7 @@
 * [[Visualization | Network and attributes visualization]]
 * [[Advanced visualization]]
 * [[Analysis]]
+* [[Saving sessions and images]]
 
 <!--
 * [[How to embed CellMaps]]
