@@ -1,1 +1,0 @@
-This section describes how you can use the Sessions dialog to save a session, schedule regular saving, and manage your saved sessions.
