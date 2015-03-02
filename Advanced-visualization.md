@@ -25,5 +25,14 @@ To learn more about how to create attributes and the types go to [Attributes and
 
 Once you have the attribute in the correct format, go to the [Visualization settings box](Network-and-attributes-visualization#wiki-visualization-settings-box) and chose the visual parameter to configure and attribute. The visual parameters that work with lists are color, size and area for the pie charts and stroke color, stroke size and stroke area for the donut charts.
 
+#### Pies
+
+See how we configure the size, color and area of a pie chart using the attribute times of the examples showed in the above section. The attribute time is a list of three numbers. Then, wen configuring the visualization you have first to select the attribute, then tell Cellmaps its nature (string or continuous) and finally whether is simple or a list.
+
+###### Size
 
 
+###### Color
+
+
+###### Area
