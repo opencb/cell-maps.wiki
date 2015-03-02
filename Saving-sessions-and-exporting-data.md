@@ -25,4 +25,8 @@ Logged users will be able to store CellMaps sessions in our servers without need
 
 To load an old session just select the desired session from the list of Saved sessions and click **_Load session_**.
 
+![Load session](images/load_session.png)
+
+The same way users can delete sessions.
+
 ## Exporting images
