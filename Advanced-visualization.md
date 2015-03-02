@@ -19,9 +19,11 @@ An example can be the case when you want to represent the expression of a protei
 
 To learn more about how to create attributes and the types go to [Attributes and types](Loading-and-editing-attributes#wiki-Attributes-and-types) section.
 
+***
+
 ##Creating pie and donut charts
 
+Once you have the attribute in the correct format, go to the [Visualization settings box](Network-and-attributes-visualization#wiki-visualization-settings-box) and chose the visual parameter to configure and attribute. 
 
 
-***
 
