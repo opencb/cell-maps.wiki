@@ -13,6 +13,11 @@
 
 You can display nodes as pie charts as long as the proper node attribute exist: a list of elements separated by ´,´.
 
+An example can be the case when you want to represent the expression of a protein in 3 conditions. In these cases, the attribute is not simple but a **list** of values (concretely 3 values, one per condition). See the following example files:
+  * [example: Network](../wiki/examples/network_with_attributes.sif) Small network of human proteins.
+  * [example: Node attributes](../wiki/examples/attributes.txt) Table with attributes relative to the proteins (nodes). The first column contains the protein identifier, the second the cellular location (as single string) and the third the gene expression measured at three times (as list of numbers separated by ','). 
+
+To learn more about how to create attributes and the types go to
 
 ##Creating pie and donut charts
 
