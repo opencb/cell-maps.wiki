@@ -47,3 +47,31 @@ Here you have the final result:
 
 
 ![pie4](../wiki/images/advanced/pie4.png)
+
+
+#### Donut
+
+Now let's repeat the same process to add a donut like shape:
+
+
+###### Size
+
+![donut1](../wiki/images/advanced/donut1.png)
+
+
+###### Color
+
+
+![donut2](../wiki/images/advanced/donut2.png)
+
+###### Area
+
+
+![donut3](../wiki/images/advanced/donut3.png)
+
+
+Here you have the final result:
+
+
+![donut4](../wiki/images/advanced/donut4.png)
+
