@@ -23,7 +23,7 @@ To learn more about how to create attributes and the types go to [Attributes and
 
 ##Creating pie and donut charts
 
-Once you have the attribute in the correct format, go to the [Visualization settings box](Network-and-attributes-visualization#wiki-visualization-settings-box) and chose the visual parameter to configure and attribute. 
+Once you have the attribute in the correct format, go to the [Visualization settings box](Network-and-attributes-visualization#wiki-visualization-settings-box) and chose the visual parameter to configure and attribute. The visual parameters that work with lists are color, size and area for the pie charts and stroke color, stroke size and stroke area for the donut charts.
 
 
 
