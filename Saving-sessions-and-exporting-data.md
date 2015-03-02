@@ -1,7 +1,7 @@
 ***
 
 * [Working with sessions](Saving-sessions-and-exporting-data#working-with-sessions)
-* [Exporting images](Saving-sessions-and-exporting-data#exporting-images)
+* [Exporting data](Saving-sessions-and-exporting-data#exporting-data)
 
 ***
 
@@ -29,4 +29,10 @@ To load an old session just select the desired session from the list of Saved se
 
 The same way users can delete sessions.
 
-## Exporting images
+## Exporting data
+
+CellMaps allow the user to export network-related data in several formats. By going to **_File > Export_**, users can chose between the following formats:
+* **_Network as SIF_**: A file containing the interactions of the current network in [[SIF format]]. This file does not include attributes and user configurations, to download this information go to [[Saving a session | Saving-sessions-and-exporting-data#working-with-sessions#saving_a_session]]
+* **_Network as SVG_**: An image of the current network viewer in [SVG format](http://en.wikipedia.org/wiki/Scalable_Vector_Graphics)
+* **_Node attributes as file_**: A tabular file containing the uploaded and downloaded attributes for the nodes in the current network. The first column in the file indicates the node identifier and the rest of the columns correspond to the used node attributes.
+* **_Edge attributes as file_**: A tabular file containing the uploaded and downloaded attributes for the edges (or connections) in the current network. The first column in the file indicates the edge identifier (generally, nodeA_interactionType_nodeB, e.g: BRCA2_pp_BCL2) and the rest of the columns correspond to the used edge attributes.
