@@ -1,5 +1,5 @@
 ***
-* [When display nodes as pie charts?](Advanced-visualization#wiki-When-display-nodes-as-pie-charts-?)
+* [When display nodes as pie or donut charts?](Advanced-visualization#wiki-When-display-nodes-as-pie-or-donut-charts-?)
 * [Creating pie and donut charts](Advanced-visualization#wiki-Creating-pie-and-donut-charts)
 
 
@@ -7,7 +7,7 @@
 ***
 
 
-## When display nodes as pie charts?
+## When display nodes as pie or donut charts?
 
 You can display nodes as pie charts as long as the proper node attribute exist, that is, an attribute if type list, where the list elements separated by ´,´.
 
