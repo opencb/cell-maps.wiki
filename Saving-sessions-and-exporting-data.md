@@ -36,3 +36,5 @@ CellMaps allow the user to export network-related data in several formats. By go
 * **_Network as SVG_**: An image of the current network viewer in [SVG format](http://en.wikipedia.org/wiki/Scalable_Vector_Graphics)
 * **_Node attributes as file_**: A tabular file containing the uploaded and downloaded attributes for the nodes in the current network. The first column in the file indicates the node identifier and the rest of the columns correspond to the used node attributes.
 * **_Edge attributes as file_**: A tabular file containing the uploaded and downloaded attributes for the edges (or connections) in the current network. The first column in the file indicates the edge identifier (generally, nodeA_interactionType_nodeB, e.g: BRCA2_pp_BCL2) and the rest of the columns correspond to the used edge attributes.
+
+![Export](images/export.png)
