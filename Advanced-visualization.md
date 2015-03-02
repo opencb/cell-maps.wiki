@@ -7,8 +7,6 @@
 ***
 
 
-
-
 ## When display nodes as pie charts?
 
 You can display nodes as pie charts as long as the proper node attribute exist, that is, an attribute if type list, where the list elements separated by ´,´.
@@ -31,8 +29,15 @@ See how we configure the size, color and area of a pie chart using the attribute
 
 ###### Size
 
+![pie1](../wiki/images/advanced/pie1.png)
+
 
 ###### Color
 
 
+![pie2](../wiki/images/advanced/pie2.png)
+
 ###### Area
+
+
+![pie3](../wiki/images/advanced/pie3.png)
