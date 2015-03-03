@@ -29,4 +29,4 @@ Select the output folder in the workspace where the results are going to be save
 
 #### Step 5: Run the analysis
 
-![example34](../wiki/images/examples/example35.png)
+![example35](../wiki/images/examples/example35.png)
