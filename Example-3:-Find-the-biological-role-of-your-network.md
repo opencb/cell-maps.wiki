@@ -27,6 +27,6 @@ Select the output folder in the workspace where the results are going to be save
 
 ![example34](../wiki/images/examples/example34.png)
 
-#### Step 5: Select the output folder 
+#### Step 5: Run the analysis
 
-![example34](../wiki/images/examples/example34.png)
+![example34](../wiki/images/examples/example35.png)
