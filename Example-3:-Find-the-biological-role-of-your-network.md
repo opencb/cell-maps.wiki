@@ -8,8 +8,14 @@ Load your network and open *Analysis > Functional > Single Enrichment*
 ![example31](../wiki/images/examples/example31.png)
 
 
-#### Step 2: Choose the nature of your comparison
+#### Step 2: Choose what you are going to compare
 
-Select compare *a list versus the whole genome analysis*. If instead of using the whole genome as a reference space you have another reference, choose *list 1 versus list 2* and upload the list of genes or proteins from your referente space.
+First, select *compare a list versus the whole genome analysis*. If instead of using the whole genome as a reference space you have another reference, choose *list 1 versus list 2* and upload the list of genes or proteins from your referente space.
+
+Secondly, select the genes you want to study for enrichment. In this case are all the nodes from your network but it can be a subset.
 
 ![example32](../wiki/images/examples/example32.png)
+
+#### Step 3: Select the specie and the GO domain you want to study
+
+![example33](../wiki/images/examples/example33.png)
