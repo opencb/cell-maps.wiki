@@ -2,7 +2,7 @@ Welcome to the **CellMaps** wiki! Here you will find all the documentation neede
 
 [CellMaps](http://cellmaps.babelomics.org/) is an open source HTML5 web-based application that allows researchers to easily **model, visualize, integrate data and analyse biological networks** inside a web browser. It has been designed in a modular fashion to be easily integrated into different web sites, and implemented using modern web technologies to be interactive even when large networks with hundreds of nodes are loaded.
 
-![image cell](wiki/images/cell.png)
+![image cell](images/cell.png)
 
 
 CellMaps implements several networks and functional analysis, but also more and new analysis can be easily integrated through the plugin framework developed. Some of the main features implemented include: importing local or remote files (most common formats are supported), loading and managing attributes files for nodes and edges that allow researchers to filter and select subnetworks, several layouts available from d3js.org, an analysis plugin framework to easily extend the core functionality, an user registration to save and store sessions remotely so users can work from several computers.
