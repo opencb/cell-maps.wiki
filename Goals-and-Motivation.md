@@ -1,6 +1,6 @@
 ***
 
-* [Why CellMaps](Goals and Motivation#why-cellMaps)
+* [Why CellMaps](Goals and Motivation#why-cellmaps)
 * [Goals](Goals and Motivation#goals)
 
 ***
