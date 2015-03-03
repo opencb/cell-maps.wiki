@@ -61,8 +61,10 @@ Explore the GO network. If you put the mouse cursor over a node and click the ri
 
 #### Step 9: Save the GO network as a session and open it the main CellMaps
 
-Finally, you can save each network as a CellMaps session. This sessions can be open in the main CellMaps page for a more efficient exploration.
+Finally, you can save each network as a CellMaps session. 
 
 ![example311](../wiki/images/examples/example311.png)
+
+This sessions can be open in the main CellMaps page for a more efficient exploration. Go to the main menu *File > Manage sessions*, look for the GO network you saved and open it.
 
 ![example312](../wiki/images/examples/example312.png)
