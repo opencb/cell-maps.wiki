@@ -36,3 +36,8 @@ Select the output folder in the workspace where the results are going to be save
 Go to the Jobs button in the upper right side of the blue header and a new panel will appear with all the jobs that you have launched.
 
 ![example36](../wiki/images/examples/example36.png)
+
+When the analysis finished, the job will be labelled as "Ready"
+
+![example37](../wiki/images/examples/example37.png)
+
