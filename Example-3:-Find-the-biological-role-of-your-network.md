@@ -53,10 +53,16 @@ Secondly, there is a table summarising the significant GO functional terms found
 
 The GO results are displayed as GO graphs where the significant functional terms are highlighted in a way that the stronger the color is, the more significant is the GO term in the comparison (red fro over-represented terms and blue for the under-represented). There is a different GO network for each GO domain you are analysing (GO cellular component, GO molecular function, GO biological process).
 
-#### Step 8: Explore the GO significant network and save it as a session
+#### Step 8: Explore the GO significant network
 
 ![example310](../wiki/images/examples/example310.png)
 
 Explore the GO network. If you put the mouse cursor over a node and click the right button, a pop-up box will appear with the pvalue of the GO term.
 
+#### Step 9: Save the GO network as a session and open it the main CellMaps
+
 Finally, you can save each network as a CellMaps session. This sessions can be open in the main CellMaps page for a more efficient exploration.
+
+![example311](../wiki/images/examples/example311.png)
+
+![example312](../wiki/images/examples/example312.png)
