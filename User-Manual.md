@@ -25,7 +25,7 @@ The File menu contains the basic functionality for file management like opening 
 
 ### Network
 
-The Network menu allows you to import networks from external databases such as REACTOME, KEGG and IntAct as well as the functionalities to select network elements or change the network layout. 
+The Network menu allows you to import networks from external databases such as REACTOME, KEGG and IntAct as well as the functionalities to select network elements or change the network layout. Find more information in the [[Loading and editing network]] section.
 
 ![file menu bar](../wiki/images/network.png)
 
