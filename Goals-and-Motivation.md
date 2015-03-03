@@ -1,7 +1,7 @@
 ***
 
-* [Why CellMaps](##Networks)
-* [Goals](##Goals)
+* [Goals and Motivation](##Why CellMaps)
+* [Goals and Motivation](##Goals)
 
 ***
 
