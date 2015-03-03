@@ -16,6 +16,7 @@
 **Working examples**
 * [[Example 1: Changing ids]]
 * [[Example 2: Display nodes as pie or donut chart]]
+* [[Example 3: Find the biological role of your network]]
 
 <!--
 * [[How to embed CellMaps]]
