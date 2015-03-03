@@ -1,7 +1,15 @@
 Some biological analysis tools give a network as a result. The next step in these cases s to identify the biological functions behind it. In the following line we describe how to do a Gene Ontology Enrichment Analysis to gain insight into the function of your network. The network we will study can be downloaded [here](../wiki/examples/network.sif)
 
+
 #### Step 1: Go to Single Enrichment Analysis
 
 Load your network and open *Analysis > Functional > Single Enrichment*
 
 ![example31](../wiki/images/examples/example31.png)
+
+
+#### Step 2: Choose the nature of your comparison
+
+Select compare *a list versus the whole genome analysis*. If instead of using the whole genome as a reference space you have another reference, choose *list 1 versus list 2* and upload the list of genes or proteins from your referente space.
+
+![example32](../wiki/images/examples/example32.png)
