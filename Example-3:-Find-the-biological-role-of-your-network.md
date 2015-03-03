@@ -30,3 +30,9 @@ Select the output folder in the workspace where the results are going to be save
 #### Step 5: Run the analysis
 
 ![example35](../wiki/images/examples/example35.png)
+
+#### Step 6: Check the status of your analysis
+
+Go to the Jobs button in the upper right side of the blue header and a new panel will appear with all the jobs that you have launched.
+
+![example36](../wiki/images/examples/example36.png)
