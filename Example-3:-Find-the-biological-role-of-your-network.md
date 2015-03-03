@@ -19,3 +19,14 @@ Secondly, select the genes you want to study for enrichment. In this case are al
 #### Step 3: Select the specie and the GO domain you want to study
 
 ![example33](../wiki/images/examples/example33.png)
+
+
+#### Step 4: Select the output folder 
+
+Select the output folder in the workspace where the results are going to be saved.
+
+![example34](../wiki/images/examples/example34.png)
+
+#### Step 5: Select the output folder 
+
+![example34](../wiki/images/examples/example34.png)
