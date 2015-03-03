@@ -10,12 +10,12 @@
 * [[Loading and editing networks]]
 * [[Loading and editing attributes]]
 * [[Visualization | Network and attributes visualization]]
-* [[Advanced visualization]]
 * [[Analysis]]
 * [[Saving sessions and exporting data | Saving sessions and exporting data]]
 
 **Working examples**
-* [[Example 1: Changing ids]]
+* [[Example 1: Change ids]]
+* [[Example 2: Display nodes as pie or donut chart]]
 
 <!--
 * [[How to embed CellMaps]]
