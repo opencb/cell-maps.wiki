@@ -43,8 +43,16 @@ When the analysis finished, the job will be labelled as "Ready"
 
 #### Step 7: Explore the results
 
+At the results form, the first section gives you a description of your analysis:
+
 ![example38](../wiki/images/examples/example38.png)
+
+Secondly, there is a table summarising the significant GO functional terms found to be enriched in your network:
 
 ![example39](../wiki/images/examples/example39.png)
 
+The GO results are displayed as GO graphs where the significant functional terms are highlighted in a way that the stronger the color is, the more significant is the GO term in the comparison (red fro over-represented terms and blue for the under-represented). There is a different GO network for each GO domain you are analysing (GO cellular component, GO molecular function, GO biological process).
+
 ![example310](../wiki/images/examples/example310.png)
+
+Explore the GO network. If you put the mouse cursor over a node and click the right button, a pop-up box will appear with the pvalue of the GO term.
