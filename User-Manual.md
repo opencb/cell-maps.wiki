@@ -11,7 +11,6 @@ CellMaps web comprises four components (see image below). From the top to the bo
 
 ***
 
-
 # Menu bar
 
 The menu bar has three elements, which takes the three general function menus. 
@@ -49,7 +48,7 @@ The Analysis menu allows users to apply extra functionalities to CellMaps, like 
 
 # Tool bar
 
-Toolbar includes the commonly used functions for editing and configuring the network, nodes and edges. To see the description of each button, put the mouse pointer over and wait momentarily for a tooltip.
+The toolbar includes the commonly used functions for editing and configuring the network, nodes and edges. To see the description of each button, put the mouse pointer over and wait momentarily for a tooltip.
 
 ![toolbar] (../wiki/images/toolbar.png)
 
@@ -57,14 +56,15 @@ Toolbar includes the commonly used functions for editing and configuring the net
 The following table describes each of the toolbar buttons.
 
 Icon | Name | Description
-:--: | :--: | :--:
-![select mode](../wiki/images/selectmode.png) | Select nodes/edges mode  | Select any element (node /edge)
-![background mode](../wiki/images/backgroundmode.png) | Select background image  | Select and move the background images
-![add](../wiki/images/add.png) | Add mode | Add Nodes
-![Join](../wiki/images/join.png) | Join mode | Join Nodes by an edge
-![delete](../wiki/images/deletenode.png) | Delete mode  | Delete the selected node / edge
+:----: | :--: | :--:
+![select mode](../wiki/images/selectmode.png) | Nodes/edges mode  | Select nodes and edges
+![network mode](../wiki/images/networkmode.png) | Network mode  | Move the whole network along the canvas
+![background mode](../wiki/images/backgroundmode.png) | Background mode  | Select and move the background images
+![add](../wiki/images/add.png) | Add mode | Add nodes
+![Join](../wiki/images/join.png) | Join mode | Join nodes by an edge
+![delete](../wiki/images/deletenode.png) | Delete mode  | Delete the selected node / edges
 ![Layout](../wiki/images/layout.png) | Layout  | Render the whole graph using different algorithms. Default: force directed
-![select](../wiki/images/select.png) | Select | Select all nodes, all vertices or both
+![select](../wiki/images/select.png) | Select | Select nodes, vertices or both
 ![background](../wiki/images/backgroundbar.png) | Background | Change the color of the background, select a predefined image or upload your own image
 ![Zoom](../wiki/images/zoombar.png) | Zoom | Increase or decrease the network view
 ![node name](../wiki/images/nodename.png) | Node Name | Show and edit the name of the selected node
@@ -76,7 +76,7 @@ Icon | Name | Description
 ![Edge size](../wiki/images/linewitdh.png) | Edge fill color & size | Change the color and size of the selected edge(s)
 ![Opacity](../wiki/images/opacity.png) | Opacity  | Changes the transparency of the selected node/edge(s)
 ![label size](../wiki/images/labelsize.png) | Label size  | Change the font size of the node/edge(s) labels
-![search](../wiki/images/search.png) | Search | Search nodes or edges according an attribute (ex. node name)
+![search](../wiki/images/search.png) | Search | Search nodes or edges according the node id or an attribute (ex. node name). Also you can choose the color used to highlight your search (orange by default)
 
 
 ***
@@ -100,6 +100,6 @@ The Network Viewer Pane displays all the nodes and edges of the network and it i
 ***
 
 For a detailed tutorial of CellMaps functionalities, see the following sections:
-* [[Loading Networks and Attributes]] Tutorial about how to load or create networks and attributes with examples.
+* [[Loading and Attributes]] Tutorial about how to load or create networks and attributes with examples.
 * [[Network and attributes visualization]] Describes how to configure the visual style of the network and use the network attributes.
 * [[Analysis]] List and description of available analysis
