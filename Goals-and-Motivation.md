@@ -1,6 +1,6 @@
 ***
 
-* [Why CellMaps](##Why CellMaps)
+* [Why CellMaps](##Networks)
 * [Goals](##Goals)
 
 ***
