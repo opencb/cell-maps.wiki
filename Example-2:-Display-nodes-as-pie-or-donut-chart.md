@@ -76,7 +76,7 @@ Here you have the final result:
 ![donut4](../wiki/images/advanced/donut4.png)
 
 
-NOTE: Although here in the examples we have used always the same attribute to configure all the parameters, you can use different attributes as long as they have the same number of elements in the list. For example you can have one attribute for the gene expression measurements at the three conditions and another attribute where you measure the cell proliferation at the three conditions. Here you would have two different attributes that will represent two different columns in the nodes data, but both attributes would be a list of three elements. 
+NOTE: Although here in the examples we have used always the same attribute to configure all the parameters, you can use different attributes as long as they have the same number of elements in the list. For example you can have one attribute for the gene expression measurements at the three conditions and another attribute where you measure the cell proliferation at the same three conditions. Here you would have two different attributes that will represent two different columns in the nodes data, but both attributes would be a list of three elements. 
 
 In the same way, you don't have to configure all the visual values, but you can choose the one that fits your necessities. Following the example above, you may want the pie colours to represent the gene expression and the stroke size representing the cell proliferation. 
 
