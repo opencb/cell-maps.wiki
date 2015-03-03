@@ -41,3 +41,10 @@ When the analysis finished, the job will be labelled as "Ready"
 
 ![example37](../wiki/images/examples/example37.png)
 
+#### Step 7: Explore the results
+
+![example38](../wiki/images/examples/example38.png)
+
+![example39](../wiki/images/examples/example39.png)
+
+![example310](../wiki/images/examples/example310.png)
