@@ -1,5 +1,4 @@
-**General**
-  * [[Home]]
+[[About CellMaps]]
   * [[Goals and motivation]]
   * [[Releases and downloads]]
   * [[Who is using CellMaps]]
