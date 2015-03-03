@@ -1,4 +1,4 @@
-Here we have done a list of specific tutorials that tell you with examples how to do the most common studies.
+Here we have prepared a list of specific tutorials that describe with examples how to do the most common analysis.
 
   * [[Example 1: Changing ids]]
   * [[Example 2: Display nodes as pie or donut chart]]
