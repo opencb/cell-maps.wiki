@@ -14,6 +14,9 @@
 * [[Analysis]]
 * [[Saving sessions and exporting data | Saving sessions and exporting data]]
 
+**Working examples**
+* [[Example 1: Changing ids]]
+
 <!--
 * [[How to embed CellMaps]]
 
