@@ -1,5 +1,3 @@
-![Downtime](images/downtime.png)
-
 Welcome to CellMaps Documentation! The following links explain you how to use CellMaps and all its functionalities:
 
 
