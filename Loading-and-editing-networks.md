@@ -93,6 +93,6 @@ In the image below describes the how the filter box works:
 
 ![select_byattr](../wiki/images/select_byattr_summary.png)
 
-For example, in the following image we describe how to select nodes with a betweenness greater than 50:
+For example, in the following image we describe how to select nodes with a betweenness greater than 50. Configure your query, click add filter
 
 ![select_byattr2](../wiki/images/select_byattr2.png)
