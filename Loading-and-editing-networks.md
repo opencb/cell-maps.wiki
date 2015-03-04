@@ -86,6 +86,13 @@ Remove nodes and edges by activating the **delete** button and clicking on the e
 
 I you have integrated node or edge attributes (see [[here | Loading and editing attributes]] ), then you can use these to explore and filter your network. Go to *Network > Search > Nodes/edges by attributes*. A box will appear when you can create as many queries as you need.
 
-![delete](../wiki/images/select_byattr1.png)
+![select_byattr1](../wiki/images/select_byattr1.png)
 
 
+In the image below describes the how the filter box works:
+
+![select_byattr](../wiki/images/select_byattr_summary.png)
+
+For example, in the following image we describe how to select nodes with a betweenness greater than 50:
+
+![select_byattr2](../wiki/images/select_byattr2.png)
