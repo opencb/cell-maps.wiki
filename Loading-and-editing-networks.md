@@ -93,7 +93,7 @@ In the image below describes the how the filter box works:
 
 ![select_byattr](../wiki/images/select_byattr_summary.png)
 
-For example, in the following image we describe how to select nodes with a betweenness greater than 50. Configure your query, click *add filter* and then click on select (or in the inverted select). Those nodes matching the criteria will be highlighted. If you want to remove them, then choose remove. If you want to change its visual style, you can use the toolbar. Also, you can create a new attribute and add a specific values for the selected nodes by going to the menu *Attributes>Edin node attributes*. 
+For example, in the following image we describe how to select nodes with a betweenness greater than 50. Configure your query, click *add filter* and then click on select (or in the inverted select). Those nodes matching the criteria will be highlighted. If you want to remove them, then choose remove. If you want to change its visual style, you can use the toolbar. Also, you can create a new attribute and add a specific values for the selected nodes by going to the menu *Attributes>Edit node attributes*. 
 
 ![select_byattr2](../wiki/images/select_byattr2.png)
 
