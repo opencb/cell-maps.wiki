@@ -86,6 +86,6 @@ Remove nodes and edges by activating the **delete** button and clicking on the e
 
 I you have integrated node or edge attributes (see [[here | Loading and editing attributes]] ), then you can use these to explore and filter your network. Go to *Network > Search > Nodes/edges by attributes*. A box will appear when you can create as many queries as you need.
 
-
+![delete](../wiki/images/select_byattr1.png)
 
 
