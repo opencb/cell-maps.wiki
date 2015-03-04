@@ -3,6 +3,7 @@
 * [Import networks from your file](Loading-and-editing-networks#wiki-import-networks-from-your-file)
 * [Import networks from databases](Loading-and-editing-networks#wiki-import-networks-from-databases)
 * [Create your own network](Loading-and-editing-networks#wiki-create-your-own-network)
+* [Search and filter your network](Loading-and-editing-networks#wiki-search-and-filter-your-network)
 
 ***
 
@@ -78,4 +79,13 @@ Then, you can add an edge between two nodes by activating the **join nodes** but
 Remove nodes and edges by activating the **delete** button and clicking on the element you want to remove.
 
 ![delete](../wiki/images/delete.png)
+
+***
+
+## Search and filter your network
+
+I you have integrated node or edge attributes (see [[here | Loading and editing attributes]] ), then you can use these to explore and filter your network. Go to *Network > Search > Nodes/edges by attributes*. A box will appear when you can create as many queries as you need.
+
+
+
 
