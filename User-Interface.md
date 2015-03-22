@@ -14,7 +14,7 @@ CellMaps web comprises four components (see image below). From the top to the bo
 
 # Menu bar
 
-The menu bar has three elements, which takes the three general function menus. 
+The menu bar has four elements, which takes the three general function menus. 
 
 ![menubar image](../wiki/images/menubar.png)
 
@@ -36,7 +36,6 @@ The Attributes menu allows the users to add and edit additional information of t
 the edition box (more information in the [[Loading and editing attributes]] section). The attributes assigned to the network elements can used to custom the network visual parameters. 
 
 ![attributes menu bar](../wiki/images/attributes.png)
-
 
 ### Analysis
 The Analysis menu allows users to apply extra functionalities to CellMaps, like performing analysis on the network and its attributes (more information in the [[Analysis]] section).
