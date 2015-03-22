@@ -1,10 +1,14 @@
 [[About CellMaps]]
+=================
+
   * [[Goals and motivation]]
   * [[Releases and downloads]]
   * [[Who is using CellMaps]]
   * [[Gallery]]
 
 [[Documentation]]
+=================
+
   * [[User interface]]
   * [[Loading and editing networks]]
   * [[Loading and editing attributes]]
@@ -13,6 +17,8 @@
   * [[Saving sessions and exporting data | Saving sessions and exporting data]]
 
 [[Working examples]]
+=================
+
   * [[Example 1: Changing ids]]
   * [[Example 2: Display nodes as pie or donut chart]]
   * [[Example 3: Find the biological role of your network]]
