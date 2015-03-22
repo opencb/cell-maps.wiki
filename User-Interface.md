@@ -14,7 +14,7 @@ CellMaps web comprises four components (see image below). From the top to the bo
 
 # Menu bar
 
-The menu bar has four elements, which takes the three general function menus. 
+The menu bar has four elements, which takes the four general function menus, plus access to a list of examples.
 
 ![menubar image](../wiki/images/menubar.png)
 
