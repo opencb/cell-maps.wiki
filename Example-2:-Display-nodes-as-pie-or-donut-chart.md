@@ -9,7 +9,7 @@
 
 ## When display nodes as pie or donut charts?
 
-You can display nodes as pie charts as long as the proper node attribute exist, that is, an attribute if type list, where the list elements separated by ´,´.
+You can display nodes as pie charts as long as the proper node attribute exist, that is, a column of type list, where the **values are separated by ´,´**.
 
 An example can be the case when you want to represent the expression of a protein in 3 conditions. In these cases, the attribute is not simple but a **list** of values (concretely 3 values, one per condition). See the following files to have an example:
   * [example: Network](../wiki/examples/network_with_attributes.sif) Small network of human proteins.
