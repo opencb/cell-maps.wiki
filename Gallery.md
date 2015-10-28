@@ -16,7 +16,7 @@ A subnetwork on a cell background.
 
 ![cell](images/galery/cell.png)
 
-## Mutation types in cancer driver genes classes
+## Mutation types in cancer driver genes
 Subnetwork of driver genes in cancer that integrates the mutation types frequencies observed in the ICGC cancer consortium. Node color indicates the driver role (oncogene or tumor suppressor gene, according [OncodriveROLE](http://bg.upf.edu/oncodrive-role/)) whereas the stroke indicates the % of mutation types affecting the gene.
 
 ![ICGC driver network](images/galery/driver_genes_icgc.png)
