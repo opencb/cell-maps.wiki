@@ -16,6 +16,10 @@ A subnetwork on a cell background.
 
 ![cell](images/galery/cell.png)
 
+## Mutation types in cancer driver genes classes
+Subnetwork of driver genes in cancer that integrates the mutation types frequencies observed in the ICGC cancer consortium. Node color indicates the driver role (oncogene or tumor suppressor gene, according [OncodriveROLE](http://bg.upf.edu/oncodrive-role/)) whereas the stroke indicates the % of mutation types affecting the gene.
+
+![ICGC driver network](images/galery/driver_genes_icgc.png)
 
 ## Gene expression subnetwork with Gene Ontology functions
 Subnetwork of differentially differentially expressed genes between case and control breast cancer samples. Gene Ontology terms associated to the genes have been represented as donut charts. 
@@ -32,4 +36,3 @@ You can find more info about this image in the publication at http://www.ncbi.nl
 Example of pie chart nodes with donut charts.
 
 ![Pie chart and donut chart visualization](images/galery/pie_and_donut_charts.png)
-
