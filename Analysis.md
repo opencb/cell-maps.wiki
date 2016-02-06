@@ -6,7 +6,7 @@ CellMaps offers you the possibility of performing some additional analysis to ga
 
 Plugins have been organized into three categories:
 
-* Find interactions: 
+* **Find interactions**: This is the basic network functionality. It takes a list of proteins and tries to connect them through the interactome. It finds all the first-degree node neighbors and then extract the corresponding subgraph and all edges that join the proteins in the subgraph. 
 * [Network Analysis](Analysis#wiki-network-analysis): these options enable the analysis network characteristics as topological parameters and to calculate the modular structure of the network using several algorithm.
    * **Communities detection analysis** This option searches for groups of nodes densely interconnected between them but sparsely connected to the rest of the nodes to identify the community structure of the network. Specifically, the tool links you with the most used three community detection algorithms implemented in the [igraph](http://igraph.org/redirect.html) package: [fastgreedy](http://igraph.org/r/doc/fastgreedy.community.html), [randomwalk](http://igraph.org/r/doc/walktrap.community.html) and [infomap](http://igraph.org/r/doc/infomap.html) .
    * **Topological study** This option calculates basic network topological parameters such as the connection degree, betweenness centrality and clustering coefficient. These parameters are informative of the possible role of the node within the network.
