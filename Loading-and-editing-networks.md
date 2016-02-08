@@ -12,6 +12,8 @@
 
 You can upload your own network from a xlsx, plain text .txt or a network sif file. Just go to **File** > **Import** > **Network from SIF / XLSX / TXT**. It is very easy, just browse your file and click ok.
 
+![importnetworkfilemenu](../wiki/images/importnetworkfilemenu.png)
+
 ####SIF FILE
 
 If your network is already in sif format, use this option. See the link for more information about the [SIF format](http://wiki.cytoscape.org/Cytoscape_User_Manual/Network_Formats).  
