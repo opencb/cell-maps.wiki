@@ -60,7 +60,7 @@ Use a network from an external database by going to **Network** > **Import Netwo
    *  Upload a list of gene/proteins from file.
 3. Click **Enter** and the network will appear in the viewer window.
 
-![importnetworkdatabase](../wiki/images/importintact.png)
+![intactmenu](../wiki/images/intactmenu.png)
 
 ![importnetworkdatabase](../wiki/images/importnetworkdatabase.png)
 
