@@ -77,7 +77,8 @@ Icon | Name | Description
 ![Opacity](../wiki/images/opacity.png) | Opacity  | Changes the transparency of the selected node/edge(s)
 ![label size](../wiki/images/labelsize.png) | Label size  | Change the font size of the node/edge(s) labels
 ![search](../wiki/images/search.png) | Search | Search nodes or edges according the node id or an attribute (ex. node name). Also you can choose the color used to highlight your search (orange by default)
-
+![center network](../wiki/images/centernetwork.png) | Center network | Network will be centered in order to see all nodes, the zoom will be modified if needed.
+![undo redo](../wiki/images/undoredo.png) | Undo and redo | Undo and redo actions.
 
 ***
 
