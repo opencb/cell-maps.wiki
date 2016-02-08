@@ -7,7 +7,7 @@ CellMaps web comprises four components (see image below). From the top to the bo
 4. [Visualization settings box](User-Interface#wiki-visualization-settings-box) (on the right), which allows to configure the default network visualization and to integrate attributes information. 
 
 
-![overview cellbrowser](../wiki/images/overview.png)
+![overview cellbrowser](../wiki/images/user_interface0.png)
 
 ***
 
