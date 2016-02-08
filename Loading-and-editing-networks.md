@@ -50,7 +50,7 @@ Finally, you can upload networks directly from a txt file:
 
 ## Import networks from databases
 
-Use a network from an external database by going to **Plugins** > **Import Data** > **Database**. A popup window will appear.  
+Use a network from an external database by going to **Network** > **Import Network** > **IntAct**. A popup window will appear.  
 
 1. Select the specie you are working with.
 2. Introduce the genes for which you want to get the interactions. Here you can either:
@@ -59,6 +59,8 @@ Use a network from an external database by going to **Plugins** > **Import Data*
    *  Introduce a list of gene/proteins directly in the text box.
    *  Upload a list of gene/proteins from file.
 3. Click **Enter** and the network will appear in the viewer window.
+
+![importnetworkdatabase](../wiki/images/importintact.png)
 
 ![importnetworkdatabase](../wiki/images/importnetworkdatabase.png)
 
