@@ -4,7 +4,7 @@
 
 CellMaps offers you the possibility of performing some additional analysis to gain insight and characterize your network. Analysis are mainly developed by us, but third-party developers are invited to add more plugins. In the near future we plan to develop a plugin framework so that other researchers can add new **analysis** to CellMaps.
 
-![analysis](../wiki/images/analysis/analysis.png)
+![analysis](../wiki/images/analysis.png)
 
 Plugins have been organized into three categories:
 
