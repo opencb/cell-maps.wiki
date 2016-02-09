@@ -22,7 +22,7 @@ Visualization settings box is located at the right side of CellMaps (red region 
 
 If you can not see it, go to Attributes in the menu bar and clic on 'Node/Edge visualization settings':
 
-![Display visualization settings](../wiki/images/show_visualizationsettings_box.png) 
+![Display visualization settings](../wiki/images/attributesmenu.png) 
 
 Visualization settings box looks like the image below, and contains two boxes, one for nodes and the other for edges:
 
