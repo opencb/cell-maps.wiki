@@ -18,7 +18,7 @@ There are **two ways** of configuring the network visualization:
 
 Visualization settings box is located at the right side of CellMaps (red region in the image). 
 
-![overview cellbrowser](../wiki/images/overview.png)
+![overview cellbrowser](../wiki/images/user_interface0.png)
 
 If you can not see it, go to Attributes in the menu bar and clic on 'Node/Edge visualization settings':
 
