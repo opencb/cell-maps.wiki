@@ -57,7 +57,7 @@ A preview of your data will appear in the window like a spreadsheet. Select the 
 
 Import attributes from a bunch of databases through [CellBase](http://docs.bioinfo.cipf.es/projects/cellbase) by going to **Attributes** > **Import Attributes from CellBase**. 
 
-![importattributescellbase](../wiki/images/importattributescellbase.png)
+![importattributescellbase](../wiki/images/importexternalreferences.png)
 
 
 ***
@@ -79,7 +79,7 @@ You can edit your attributes directly on CellMaps by going to **Attributes** > *
 Alternatively, you can **modify directly the editable spreadsheet** by double click on the spreadsheet cell and re-write the content. Changes will be automatically saved. 
 
 
-![createattributes](../wiki/images/createattributes.png)
+![createattributes](../wiki/images/editattributes.png)
 
 
 
