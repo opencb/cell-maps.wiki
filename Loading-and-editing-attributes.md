@@ -57,7 +57,8 @@ A preview of your data will appear in the window like a spreadsheet. Select the 
 
 Import attributes from a bunch of databases through [CellBase](http://docs.bioinfo.cipf.es/projects/cellbase) by going to **Attributes** > **Import Attributes from CellBase**. 
 
-![importattributescellbase](../wiki/images/importexternalreferences.png)
+![attributesmenu](../wiki/images/attributesmenu.png)
+![importexternalreferences](../wiki/images/importexternalreferences.png)
 
 
 ***
