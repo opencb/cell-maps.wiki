@@ -50,6 +50,7 @@ A preview of your data will appear in the window like a spreadsheet. Select the 
 
 ![importnodeattributes](../wiki/images/importnodeattributes.png)
 
+
 ***
 
 ## Import attributes from databases
