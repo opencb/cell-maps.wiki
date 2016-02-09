@@ -4,6 +4,8 @@
 
 CellMaps offers you the possibility of performing some additional analysis to gain insight and characterize your network. Analysis are mainly developed by us, but third-party developers are invited to add more plugins. In the near future we plan to develop a plugin framework so that other researchers can add new **analysis** to CellMaps.
 
+![analysis](../wiki/images/analysis/analysis.png)
+
 Plugins have been organized into three categories:
 
 * **Find interactions**: This is the basic network functionality. It takes a list of proteins and tries to connect them through the interactome. It finds all the first-degree node neighbors and then extract the corresponding subgraph and all edges that join the proteins in the subgraph. 
