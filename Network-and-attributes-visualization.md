@@ -87,7 +87,7 @@ This case is specific for continuous numeric attributes. Here, you can generate 
 
 Toolbar is located at the top side of CellMaps (green region in the image). 
 
-![overview cellbrowser](../wiki/images/overview.png)
+![overview cellbrowser](../wiki/images/user_interface0.png)
 
 Toolbar includes the commonly used functions for editing and configuring the network (first row), nodes and edges (second row). 
 
