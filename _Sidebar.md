@@ -22,9 +22,10 @@
   * [[Example 1: Changing ids]]
   * [[Example 2: Display nodes as pie or donut chart]]
   * [[Example 3: Find the biological role of your network]]
-  * [[Example 4: Functional characterization of expression data in Acute myeloid leukaemia]]
 
 <!--
+  * [[Example 4: Functional characterization of expression data in Acute myeloid leukaemia]]
+
 * [[How to embed CellMaps]]
 
 **General**
